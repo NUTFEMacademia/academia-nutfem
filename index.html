@@ -805,6 +805,21 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
 .rd-img{display:block;width:100%;height:auto;position:sticky;top:96px}
 .rd-art .rd-in{max-width:720px;margin:0;padding:0 0 90px}
 @media(max-width:900px){.rd-art:not([hidden]){display:block;padding:24px 20px 0}.rd-img{position:static;max-width:100%;width:auto;margin:0 auto 28px}.rd-art .rd-in{padding:0 0 70px}}
+/* Diplomado compacto */
+.dipl .in{padding-block:52px}
+.dipl h2{font-size:clamp(1.6rem,2.6vw,2.15rem)}
+.dipl .dline{margin-top:20px;padding-top:14px}
+.dipl .dplat{margin-top:6px}
+.dipl .dprice{margin-top:20px;padding:16px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 28px;align-items:center}
+.dipl .dprice>.dp-t,.dipl .dprice>.dp-m,.dipl .dprice>.dp-v{grid-column:1}
+.dipl .dprice>.dcd{grid-column:2;grid-row:1/4;margin:0}
+.dipl .dp-m b{font-size:1.95rem}.dipl .dp-u{display:inline;margin:0 0 0 6px}
+.dipl .dp-v{margin-top:6px;font-size:.86rem}
+.dipl .dcd div{padding:7px 0 5px}.dipl .dcd b{font-size:1.2rem}.dipl .dcd span{font-size:.6rem}
+.dipl .row{margin-top:18px}.dipl .dnote{margin-top:10px}
+.dipl .ph{min-height:0}
+@media(max-width:1100px){.dipl .dprice{grid-template-columns:1fr}.dipl .dprice>.dcd{grid-column:1;grid-row:auto;margin-top:12px}}
+@media(max-width:900px){.dipl .in{padding-block:40px}.dipl .ph{min-height:220px}}
 </style><style>
 .dv{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column}
 .dv[hidden]{display:none!important}
