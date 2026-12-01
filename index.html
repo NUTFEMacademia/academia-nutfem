@@ -795,10 +795,16 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
 .jvid.on .jv-play,.jvid.on figcaption{display:none}
 @media(max-width:1100px){#j1 .jf-main{grid-template-columns:minmax(0,1fr) 230px}#j1 .jvid{grid-column:2;grid-row:1/3}#j1 .jf-r{grid-column:1}}
 @media(max-width:860px){#j1 .jf-main{grid-template-columns:1fr}#j1 .jvid{grid-column:auto;grid-row:auto;width:min(100%,300px);justify-self:center}#j1 .jf-r{grid-column:auto}}
-.dline{display:flex;flex-wrap:wrap;gap:6px 0;margin:30px 0 0;padding-top:18px;border-top:1.5px solid var(--pink);font-size:1.02rem;font-weight:500}
-.dline span+span:before{content:"|";margin:0 12px;color:var(--pink);font-weight:400}
+.dline{display:flex;flex-wrap:wrap;gap:6px 0;margin:30px 0 0;padding-top:18px;border-top:1.5px solid var(--pink);font-size:.95rem;font-weight:500}
+.dline span+span:before{content:"|";margin:0 9px;color:var(--pink);font-weight:400}
 @media(max-width:600px){.dline{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.dline span+span:before{content:none}.dline span{padding-left:10px;border-left:2px solid var(--pink)}}
+.dline span:last-child{flex-basis:100%}.dline span:last-child:before{content:none}
+@media(max-width:600px){.dline span:nth-child(n+3){grid-column:1/-1}}
 .dplat{margin-top:10px;font-size:.92rem;opacity:.85}
+.rd-art:not([hidden]){display:grid;grid-template-columns:400px minmax(0,1fr);gap:56px;max-width:1240px;margin:0 auto;padding:48px max(28px,env(safe-area-inset-right,0px)) 0 max(28px,env(safe-area-inset-left,0px));align-items:start}
+.rd-img{display:block;width:100%;height:auto;position:sticky;top:96px}
+.rd-art .rd-in{max-width:720px;margin:0;padding:0 0 90px}
+@media(max-width:900px){.rd-art:not([hidden]){display:block;padding:24px 20px 0}.rd-img{position:static;max-width:100%;width:auto;margin:0 auto 28px}.rd-art .rd-in{padding:0 0 70px}}
 </style><style>
 .dv{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column}
 .dv[hidden]{display:none!important}
@@ -922,7 +928,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
  <div class="in">
   <span class="eyebrow">DIPLOMADO NUTFEM 2027 · DIRIGIDO A PROFESIONALES DE LA SALUD</span>
   <h2>Diplomado Clínico en Nutrición Hormonal Femenina Integrativa</h2>
-  <p class="dline"><span>100% online</span><span>6 módulos</span><span>+120 horas académicas</span><span>Clases en vivo</span></p>
+  <p class="dline"><span>100% online</span><span>6 módulos</span><span>+120 horas académicas</span><span>Clases en vivo y talleres prácticos</span></p>
   <p class="dplat">Plataforma para revivir clases y acceder a material complementario.</p>
   <div class="dprice" id="dprice">
    <span class="dp-t" data-dp="tramo">Preventa</span>
@@ -1061,7 +1067,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
 <div class="rd" id="reader" role="dialog" aria-modal="true" aria-label="Artículo del blog NUTFEM" hidden>
  <div class="rd-bar"><button class="rd-back" type="button" id="rdClose">← Volver a la academia</button></div>
  <article class="rd-art" id="art-sin-fronteras" data-id="sin-fronteras" hidden>
-  <div class="rd-hero" role="img" aria-label="Mujer sonriente escribe en su cuaderno junto a su computador" style="background-image:url(img/blog-escritura.webp);background-position:center 24%"></div>
+  <img class="rd-img" src="img/blog-escritura.webp" alt="Mujer sonriente escribe en su cuaderno junto a su computador" loading="lazy">
   <div class="rd-in">
    <small class="rd-tag">Comunidad · 9 min de lectura · Academia NUTFEM</small>
    <h2 class="rd-title">La salud menstrual, sin fronteras ni sesgos: ¿qué cambia cuando aprendemos a mirar de otra manera?</h2>
@@ -1131,7 +1137,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
    <div class="rd-react"><span>¿Te sirvió este artículo?</span><button type="button" class="rd-like" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Me gusta</span></button><button type="button" class="rd-sh"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="m8.3 10.8 7.4-4.3M8.3 13.2l7.4 4.3"/></svg><span>Compartir</span></button></div>
   </div>
  </article><article class="rd-art" id="art-dolor-menstrual" data-id="dolor-menstrual" hidden>
-  <div class="rd-hero" role="img" aria-label="Manos sosteniendo una taza de infusión" style="background-image:url(img/tea.webp)"></div>
+  <img class="rd-img" src="img/tea.webp" alt="Manos sosteniendo una taza de infusión" loading="lazy">
   <div class="rd-in">
    <small class="rd-tag">Artículo · 9 min de lectura · Academia NUTFEM</small>
    <h2 class="rd-title">Dolor menstrual: por qué no deberíamos normalizarlo en la consulta</h2>
@@ -1211,7 +1217,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
    <div class="rd-react"><span>¿Te sirvió este artículo?</span><button type="button" class="rd-like" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Me gusta</span></button><button type="button" class="rd-sh"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="m8.3 10.8 7.4-4.3M8.3 13.2l7.4 4.3"/></svg><span>Compartir</span></button></div>
   </div>
  </article><article class="rd-art" id="art-no-peso-centrico" data-id="no-peso-centrico" hidden>
-  <div class="rd-hero" role="img" aria-label="Profesional pensativa frente a sus apuntes" style="background-image:url(img/notes.webp)"></div>
+  <img class="rd-img" src="img/notes.webp" alt="Profesional pensativa frente a sus apuntes" loading="lazy">
   <div class="rd-in">
    <small class="rd-tag">Artículo · 10 min de lectura · Academia NUTFEM</small>
    <h2 class="rd-title">Abordaje no peso-céntrico: ¿qué cambia en la consulta y en cómo acompañamos?</h2>
@@ -1292,7 +1298,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
    <div class="rd-react"><span>¿Te sirvió este artículo?</span><button type="button" class="rd-like" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Me gusta</span></button><button type="button" class="rd-sh"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="m8.3 10.8 7.4-4.3M8.3 13.2l7.4 4.3"/></svg><span>Compartir</span></button></div>
   </div>
  </article><article class="rd-art" id="art-jornadas-clinicas" data-id="jornadas-clinicas" hidden>
-  <div class="rd-hero" role="img" aria-label="Profesional estudiando en su notebook" style="background-image:url(img/study.webp)"></div>
+  <img class="rd-img" src="img/study.webp" alt="Profesional estudiando en su notebook" loading="lazy">
   <div class="rd-in">
    <small class="rd-tag">Noticia · 3 min de lectura · Academia NUTFEM</small>
    <h2 class="rd-title">Llegan las Jornadas Clínicas NUTFEM: de noviembre a marzo</h2>
