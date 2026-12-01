@@ -820,6 +820,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
 .dipl .ph{min-height:0}
 @media(max-width:1100px){.dipl .dprice{grid-template-columns:1fr}.dipl .dprice>.dcd{grid-column:1;grid-row:auto;margin-top:12px}}
 @media(max-width:900px){.dipl .in{padding-block:40px}.dipl .ph{min-height:220px}}
+.dipl .dwho{margin:4px 0 12px;font-size:.95rem;font-weight:400;opacity:.9}
 </style><style>
 .dv{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column}
 .dv[hidden]{display:none!important}
@@ -941,25 +942,25 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
 <section class="dipl" id="diplomado" aria-label="Diplomado NUTFEM"><div class="w">
  <div class="ph" role="img" aria-label="Dos profesionales revisan un modelo anatómico de la pelvis femenina" style="background-image:url(img/diplomado-pelvis.webp);background-position:center 58%"></div>
  <div class="in">
-  <span class="eyebrow">DIPLOMADO NUTFEM 2027 · DIRIGIDO A PROFESIONALES DE LA SALUD</span>
+  <span class="eyebrow">DIPLOMADO NUTFEM 2027</span>
+  <p class="dwho">Dirigido a Profesionales de la Salud</p>
   <h2>Diplomado Clínico en Nutrición Hormonal Femenina Integrativa</h2>
   <p class="dline"><span>100% online</span><span>6 módulos</span><span>+120 horas académicas</span><span>Clases en vivo y talleres prácticos</span></p>
-  <p class="dplat">Plataforma para revivir clases y acceder a material complementario.</p>
+  <p class="dplat">Plataforma exclusiva NUTFEM para acceder a clases grabadas y material complementario.</p>
   <div class="dprice" id="dprice">
-   <span class="dp-t" data-dp="tramo">Preventa</span>
+   <span class="dp-t" data-dp="tramo">Preventa · Hasta el 31 de diciembre de 2026</span>
    <div class="dp-m"><b data-dp="clp">$970.000</b> <span>CLP</span> <span class="dp-u" data-dp="usd">≈ USD 990 (referencial)</span></div>
-   <p class="dp-v"><b data-dp="vence">Hasta el 31 de diciembre</b> <span data-dp="sig">· Desde enero: $1.150.000</span></p>
+   <p class="dp-v"><b data-dp="vence"></b><span data-dp="sig">(Desde el 1 de enero de 2027 cambia a $1.150.000)</span></p>
    <div class="cd dcd" id="dcd"><div><b data-u="d">–</b><span>días</span></div><div><b data-u="h">–</b><span>horas</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>seg</span></div></div>
   </div>
   <div class="row"><a class="btn" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/" data-reserva data-dp="cta">Reservar mi cupo a precio preventa</a><a class="btn o" href="diplomado.html">Ver programa completo</a></div>
-  <p class="dnote">Pago total o en cuotas · Cupos limitados</p>
  </div>
 </div></section>
 <script>
 (function(){
  var T=[
-  {t:"Preventa",clp:"$970.000",usd:"990",fin:"2026-12-31T23:59:59-03:00",v:"Hasta el 31 de diciembre",sig:"· Desde enero: $1.150.000",cta:"Reservar mi cupo a precio preventa"},
-  {t:"Precio intermedio",clp:"$1.150.000",usd:"1.173",fin:"2027-02-28T23:59:59-03:00",v:"Hasta el 28 de febrero",sig:"· Desde marzo: $1.390.000",cta:"Reservar mi cupo"},
+  {t:"Preventa · Hasta el 31 de diciembre de 2026",clp:"$970.000",usd:"990",fin:"2026-12-31T23:59:59-03:00",v:"",sig:"(Desde el 1 de enero de 2027 cambia a $1.150.000)",cta:"Reservar mi cupo a precio preventa"},
+  {t:"Precio intermedio · Hasta el 28 de febrero de 2027",clp:"$1.150.000",usd:"1.173",fin:"2027-02-28T23:59:59-03:00",v:"",sig:"(Desde el 1 de marzo de 2027 cambia a $1.390.000)",cta:"Reservar mi cupo"},
   {t:"Inscripciones abiertas",clp:"$1.390.000",usd:"1.418",fin:null,v:"Inicio: abril 2027",sig:"",cta:"Reservar mi cupo"}
  ];
  var box=document.getElementById("dprice");if(!box)return;
