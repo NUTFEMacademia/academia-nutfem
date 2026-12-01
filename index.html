@@ -158,6 +158,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--crim);outline-offse
 .dstats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px;padding-top:18px;border-top:1.5px solid var(--pink)}
 .dstats b{display:block;font:500 2.1rem/1 var(--head);letter-spacing:-.03em}
 .dstats span{font-size:.8rem;opacity:.8}
+.dport{margin-top:26px;padding-left:14px;border-left:2px solid var(--pink);font-size:.98rem}
+.ddoc{margin-top:16px;font-size:.95rem}.ddoc span{font-size:.84rem;opacity:.8}
+.dprice{margin-top:30px;padding:22px 22px 6px;border:1.5px solid var(--pink)}
+.dp-t{font:600 .74rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+.dp-m{margin-top:6px}.dp-m b{font:500 2.3rem/1 var(--head);letter-spacing:-.03em}.dp-m span{opacity:.8;font-size:.9rem}.dp-u{display:block;margin-top:4px}
+.dp-v{margin-top:10px;font-size:.92rem}.dp-v span{opacity:.8}
+.dipl .dcd div{background:rgba(255,255,255,.1)}.dipl .dcd b{color:inherit}.dipl .dcd span{color:inherit;opacity:.8}
+.dipl .row{margin-top:24px}
 .presale{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-top:30px;font-size:.92rem}
 .presale b{font:500 1.6rem var(--head);letter-spacing:-.02em}
 .presale span{opacity:.8}
@@ -908,15 +916,45 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
 <section class="dipl" id="diplomado" aria-label="Diplomado NUTFEM"><div class="w">
  <div class="ph" role="img" aria-label="Cuatro mujeres abrazadas y sonriendo en un jardín" style="background-image:url(img/garden.webp)"></div>
  <div class="in">
-  <span class="eyebrow">DIRIGIDO A PROFESIONALES DE LA SALUD · INICIAMOS EN ABRIL 2027</span>
+  <span class="eyebrow">DIPLOMADO NUTFEM 2027 · DIRIGIDO A PROFESIONALES DE LA SALUD</span>
   <h2>Diplomado Clínico en Nutrición Hormonal Femenina Integrativa</h2>
-  <p class="lead">Una formación orientada a la actualización clínica y la integración de la salud menstrual en la consulta, comprendiendo el rol de la nutrición como eje modulador de la salud hormonal femenina.</p>
-  <p class="dinv">Si esta mirada resuena contigo y quieres profundizar en estos conocimientos para llevarlos a tu práctica clínica, te invitamos a conocer nuestro Diplomado NUTFEM 2027.</p>
-  <div class="dstats"><div><b>6</b><span>módulos</span></div><div><b>42</b><span>clases</span></div><div><b>+120</b><span>horas académicas</span></div><div><b>100 %</b><span>online y grabado</span></div></div>
-  <div class="row"><a class="btn" href="diplomado.html">Quiero conocer el Diplomado NUTFEM 2027 ↗</a></div>
-  <p class="dnote dclose">Ingresa al link para conocer más detalles.</p>
+  <div class="dstats"><div><b>Abr–Sep</b><span>2027</span></div><div><b>6</b><span>módulos</span></div><div><b>+120</b><span>horas académicas</span></div><div><b>100 %</b><span>online · clases en vivo</span></div></div>
+  <p class="dport"><b>Portafolio:</b> trabajo individual progresivo en cada módulo con casos reales.</p>
+  <p class="ddoc"><b>14 docentes</b> de 5 disciplinas + invitadas/os<br><span>Nutrición · Ginecología y medicina · Matronería · Kinesiología · Psicología</span></p>
+  <div class="dprice" id="dprice">
+   <span class="dp-t" data-dp="tramo">Preventa</span>
+   <div class="dp-m"><b data-dp="clp">$970.000</b> <span>CLP</span> <span class="dp-u" data-dp="usd">≈ USD 990 (referencial)</span></div>
+   <p class="dp-v"><b data-dp="vence">Hasta el 31 de diciembre</b> <span data-dp="sig">· Desde enero: $1.150.000</span></p>
+   <div class="cd dcd" id="dcd"><div><b data-u="d">–</b><span>días</span></div><div><b data-u="h">–</b><span>horas</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>seg</span></div></div>
+  </div>
+  <div class="row"><a class="btn" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/" data-reserva data-dp="cta">Reservar mi cupo a precio preventa</a><a class="btn o" href="diplomado.html">Ver programa completo</a></div>
+  <p class="dnote">Pago total o en cuotas · Cupos limitados</p>
  </div>
 </div></section>
+<script>
+(function(){
+ var T=[
+  {t:"Preventa",clp:"$970.000",usd:"990",fin:"2026-12-31T23:59:59-03:00",v:"Hasta el 31 de diciembre",sig:"· Desde enero: $1.150.000",cta:"Reservar mi cupo a precio preventa"},
+  {t:"Precio intermedio",clp:"$1.150.000",usd:"1.173",fin:"2027-02-28T23:59:59-03:00",v:"Hasta el 28 de febrero",sig:"· Desde marzo: $1.390.000",cta:"Reservar mi cupo"},
+  {t:"Inscripciones abiertas",clp:"$1.390.000",usd:"1.418",fin:null,v:"Inicio: abril 2027",sig:"",cta:"Reservar mi cupo"}
+ ];
+ var box=document.getElementById("dprice");if(!box)return;
+ var q=function(k){return document.querySelector('[data-dp="'+k+'"]')},cd=document.getElementById("dcd");
+ function p2(n){return(n<10?"0":"")+n}
+ function cur(){var n=Date.now();for(var i=0;i<T.length;i++)if(!T[i].fin||n<=Date.parse(T[i].fin))return T[i];return T[T.length-1]}
+ function draw(){
+  var t=cur();q("tramo").textContent=t.t;q("clp").textContent=t.clp;q("usd").textContent="≈ USD "+t.usd+" (referencial)";
+  q("vence").textContent=t.v;q("sig").textContent=t.sig;q("cta").textContent=t.cta;
+  if(!t.fin){cd.style.display="none";return}
+  var s=Math.max(0,Math.floor((Date.parse(t.fin)-Date.now())/1000));
+  cd.querySelector('[data-u="d"]').textContent=Math.floor(s/86400);
+  cd.querySelector('[data-u="h"]').textContent=p2(Math.floor(s%86400/3600));
+  cd.querySelector('[data-u="m"]').textContent=p2(Math.floor(s%3600/60));
+  cd.querySelector('[data-u="s"]').textContent=p2(s%60);
+ }
+ draw();setInterval(draw,1000);
+})();
+</script>
 
 <section class="alt" id="nosotras"><div class="w">
  <div class="us">
