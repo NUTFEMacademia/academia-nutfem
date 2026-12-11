@@ -1313,6 +1313,252 @@ section.mods .mods-dz .btn:hover,section.mods .mods-dz .btn:focus-visible{backgr
 .pm .pm-cw .pm-m{color:#B0173D}.pm .pm-cw .pm-m b{color:#640D14}
 .pm .pm-cw .pm-cta{background:#640D14;color:#fff}
 .pm .pm-cw .pm-cta:hover,.pm .pm-cw .pm-cta:focus-visible{background:#B0173D;color:#fff}
+
+/* ===== FUSIÓN EDITORIAL ===== */
+:root{--sand:#F3E9E5;--rose2:#FBF4F2}
+/* esquinas rectas y líneas finas: calma editorial */
+.pm-i,.m2-c,.dg,.pr-c,.fqN details,section.mods .mods-dz,.pz-ph,.pz-ov,.pzB article,.dzb-cv,.fi-c{border-radius:0!important}
+.btn,.chips li{border-radius:0}
+/* antetítulos uniformes */
+.kx,.kx2,.kick,.mk,.pz-k,.pl-k,.pr-k,.dzb-k{letter-spacing:.2em!important;font-size:.72rem!important}
+/* apertura: una sola pausa blanca, sin banda verde */
+.fb-q{padding-bottom:0!important}
+.fb-sal{background:#fff!important;color:#241C1F!important;padding-top:18px!important}
+.fb-sal p{font-weight:300!important;font-size:clamp(1.05rem,1.7vw,1.3rem)!important;color:#6A5E62}
+.fb-sal em{color:#640D14!important;font-style:normal}
+/* para quién: blanco con línea fina */
+.pqA{background:#fff!important;border-top:1px solid #F0D9E0}
+/* cita de Javiera: franja rosa clara */
+.fb-w{background:var(--rose2)!important;border:0!important}
+/* cómo se vive: fondo arena */
+.cvF{background:var(--sand)!important}
+.cv2-g li{border-color:rgba(100,13,20,.12)!important}
+/* modalidad en blanco, docentes sobre rosa */
+.dcN{background:#FFF6F8!important}
+.dg{background:#fff}
+/* Marcela sobre arena */
+.fuN{background:var(--sand)!important;min-height:0!important}
+/* cierre final: solo texto, centrado */
+.ctr{background:#fff!important;border-top:1px solid #F0D9E0}
+.ctr-g{grid-template-columns:1fr!important;min-height:0!important}
+.ctr-t{align-items:center;text-align:center;padding:clamp(64px,8vw,104px) 24px!important;max-width:820px;margin:0 auto}
+.ctr-a:before{margin-left:auto;margin-right:auto}
+.ctr .btn{width:auto!important}
+
+/* plan de estudios en filas editoriales */
+.xmos{list-style:none;border-top:1.5px solid #640D14;margin-top:8px}
+.xmo{border-bottom:1px solid #F0D9E0;background:#fff}
+.xmo summary:before,.xmo summary:after{content:none!important;display:none!important}
+.xmo summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px 180px minmax(0,1fr) auto;gap:22px;align-items:center;padding:24px 22px}
+.xmo summary::-webkit-details-marker{display:none}
+.xmo .xno{font:300 2rem/1 var(--head);color:#EC96AC;letter-spacing:-.02em}
+.xmo .xme{font:600 .72rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:#640D14}
+.xmo .xti b{display:block;font:600 1.08rem/1.35 var(--head);color:#241C1F}
+.xmo .xti small{display:block;margin-top:4px;color:#6A5E62;font-size:.9rem;line-height:1.5}
+.xmo .xtg{font:600 .74rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:#B0173D;border-bottom:1.5px solid #EC96AC;padding-bottom:3px;white-space:nowrap}
+.xmo summary:hover .xti b{color:#640D14}
+.xmo[open]{background:#FFF6F8}.xmo[open] .xti b{color:#640D14}
+.xmo[open] .xtg{font-size:0;border:0}.xmo[open] .xtg:after{content:"↑";font-size:1.1rem;color:#640D14}
+.xmo ol{margin:0;padding:0 22px 26px 308px;columns:2;column-gap:44px;font-size:.92rem;line-height:1.6;color:#3E3437}
+.xmo li{break-inside:avoid;margin:0 0 9px;padding-left:4px}.xmo li::marker{color:#B0173D;font-weight:600}
+.xcie{display:grid;grid-template-columns:64px 180px minmax(0,1fr) auto;gap:22px;align-items:center;padding:26px 22px;margin-top:16px;background:#640D14;color:#fff}
+.xcie .xno{color:#F6C9D5;display:flex}.xcie .xme{font:500 .72rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:#F6C9D5}.xcie .xme b{font-weight:700}
+.xcie .xti b{display:block;font:600 1.12rem/1.35 var(--head)}.xcie .xti small{display:block;margin-top:4px;font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.82)}
+.xcie .btn{background:#EC96AC;border-color:#EC96AC;color:#241C1F;white-space:nowrap}
+#modulos .pl-dzb{background:none!important;color:#B0173D!important;padding:0 0 3px!important;border-radius:0!important;border-bottom:1.5px solid #EC96AC!important;box-shadow:none!important}
+@media(max-width:900px){
+ .xmo summary,.xcie{grid-template-columns:40px minmax(0,1fr);gap:4px 14px;padding:20px 16px}
+ .xmo .xno,.xcie .xno{grid-row:1/4;align-self:start;font-size:1.6rem}
+ .xmo .xme,.xmo .xti,.xmo .xtg,.xcie .xme,.xcie .xti{grid-column:2}
+ .xmo .xtg{justify-self:start;margin-top:8px}
+ .xcie .btn{grid-column:1/-1;margin-top:14px;text-align:center}
+ .xmo ol{padding:0 16px 22px 70px;columns:1}
+}
+.xmos{border-top:0!important;margin-top:0!important}.xmo:first-child{border-top:1.5px solid #640D14}
+.xmo summary{padding-top:18px!important;padding-bottom:18px!important;min-height:0!important}
+/* títulos: misma identidad, trazo más liviano */
+.fi h2,.pz-h,.pl-t,.dcN h2,.cmN h2,.lg2-h,.cvF-tx h2,.mt,.pr-t2,.fqN h2,.dzb h2,.pq h2{font-weight:500!important;letter-spacing:-.02em}
+.lg-st{font-weight:300!important}
+/* preguntas frecuentes con líneas finas */
+.fqN details{background:none!important;border-bottom:1px solid #F0D9E0!important;margin:0!important}
+.fqN details:first-child{border-top:1.5px solid #640D14!important}
+/* sin sombras */
+.pr-c,.m2-c,.dg,.pm-i{box-shadow:none!important}
+.pr-c{border:1px solid #F0D9E0}
+
+/* franja testimonio con imagen */
+.qtb{position:relative;color:#fff;padding:clamp(88px,11vw,150px) 24px;background:#3a0a10 url(img/bordado.webp) center 45%/cover}
+.qtb:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(60,6,12,.92) 0%,rgba(100,13,20,.82) 55%,rgba(100,13,20,.45) 100%)}
+.qtb-in{position:relative;max-width:1072px;margin:0 auto}.qtb-tx{max-width:640px}
+.qtb-k{margin:0 0 18px;font:600 .74rem var(--body);letter-spacing:.22em;text-transform:uppercase;color:#F6C9D5}
+.qtb blockquote{margin:0;font:400 clamp(1.4rem,2.6vw,2.05rem)/1.4 var(--head);letter-spacing:-.015em;color:#fff}
+.qtb mark{background:#F6C9D5;color:#640D14;font-weight:600;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.qtb-a{display:block;margin-top:20px;font:600 .74rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:#F6C9D5}
+@media(max-width:700px){.qtb:before{background:linear-gradient(180deg,rgba(60,6,12,.9),rgba(100,13,20,.82))}}
+
+/* plan: 6 bloques + invitación destacada */
+.mods .pm{gap:16px}
+.pm-i{border:1px solid #F0D9E0!important;background:#fff}
+.mods .pinv{margin-top:28px;padding:clamp(32px,4vw,48px) clamp(24px,4vw,48px)!important;border-radius:0!important;background:#640D14!important;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center}
+.pinv .mods-dz-k{color:#F6C9D5!important;letter-spacing:.2em!important}
+.pinv .mods-dz-h{font:500 clamp(1.5rem,2.6vw,2.1rem)/1.25 var(--head)!important;color:#fff!important;letter-spacing:-.02em}
+.mods .pinv .mods-dz-h mark{background:#F6C9D5!important;color:#640D14!important;font-weight:600;padding:0 .12em}
+.pinv .mods-dz-s{color:rgba(255,255,255,.85)!important;max-width:58ch;font-size:.98rem!important;line-height:1.6}
+.pinv .btn{background:#EC96AC!important;border-color:#EC96AC!important;color:#241C1F!important;padding:18px 26px}
+@media(max-width:800px){.mods .pinv{grid-template-columns:1fr}.pinv .btn{text-align:center}}
+
+.dzc{margin-top:28px;background:#fff;border-top:3px solid #640D14;display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:30px;align-items:center;padding:40px 48px;overflow:hidden}
+.dzc-k{margin:0 0 10px;font:600 .72rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:#B0173D}
+.dzc-h{margin:0;font:500 clamp(1.5rem,2.8vw,2.2rem)/1.2 var(--head);letter-spacing:-.02em;color:#241C1F}
+.dzc-h mark{background:#F6C9D5;color:#640D14;font-weight:600;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.dzc-s{margin:12px 0 22px;color:#6A5E62;font-size:1rem}
+.dzc-b{background:#640D14!important;border-color:#640D14!important;color:#fff!important}
+.dzc .fan{position:relative;height:250px;width:380px;justify-self:end}
+.dzc .fan i{position:absolute;aspect-ratio:1157/1638;background:center/cover;box-shadow:0 8px 22px rgba(60,10,16,.22);border:1px solid #eee}
+.dzc .fan .cv{width:150px;left:115px;top:6px;z-index:5;background-image:url(img/dz-cover.webp);box-shadow:0 16px 36px rgba(60,10,16,.35)}
+.dzc .fan .p1{width:96px;left:0;top:60px;transform:rotate(-10deg);background-image:url(img/dz-p12.webp)}
+.dzc .fan .p2{width:104px;left:50px;top:36px;z-index:2;transform:rotate(-5deg);background-image:url(img/dz-p10.webp)}
+.dzc .fan .p3{width:104px;left:226px;top:36px;z-index:2;transform:rotate(5deg);background-image:url(img/dz-p16.webp)}
+.dzc .fan .p4{width:96px;left:284px;top:60px;transform:rotate(10deg);background-image:url(img/dz-p09.webp)}
+@media(max-width:760px){.dzc{grid-template-columns:minmax(0,1fr);padding:32px 24px;text-align:center}.dzc .fan{order:-1;justify-self:start;left:50%;transform:translateX(-50%) scale(.8);transform-origin:top center;height:205px}.dzc-b{width:100%;box-sizing:border-box}}
+
+/* franja flexibilidad + clases reales */
+.flex1{background:#3B4C2E;color:#fff;padding:clamp(56px,7vw,96px) 0}
+.flex1-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.flex1-k{margin:0 0 14px;font:600 .72rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:#DCE8CC}
+.flex1 h2{margin:0;font:500 clamp(1.6rem,3vw,2.35rem)/1.25 var(--head);letter-spacing:-.02em;color:#fff}
+.flex1 mark{background:#DCE8CC;color:#2A3820;font-weight:600;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.flex1-s{margin:18px 0 0;font-size:1.08rem;line-height:1.6;color:rgba(255,255,255,.86)}
+.flex1-n{margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(220,232,204,.35);font:600 .68rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:#DCE8CC}
+.flex1-c{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.flex1-c figure{position:relative;margin:0;aspect-ratio:16/10;background:center top/cover;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.flex1-c figure:nth-child(2){background-position:center 30%}
+.flex1-c figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;background:linear-gradient(transparent,rgba(20,28,14,.85));font:600 .66rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.flex1-c.one{grid-template-columns:1fr;justify-items:end}.flex1-c.one figure{aspect-ratio:736/920;width:min(100%,420px);background-position:center}
+@media(max-width:860px){.flex1-c.one{justify-items:stretch}.flex1-c.one figure{width:100%;aspect-ratio:4/3;background-position:center 40%}}
+@media(max-width:860px){.flex1-g{grid-template-columns:1fr}.flex1-c{gap:8px}}
+
+.dzb-real{background:none!important;padding:0!important;aspect-ratio:1157/1638!important;width:240px!important;box-shadow:none!important}
+.dzb-real .pg{position:absolute;inset:0;z-index:1;background:center/cover;box-shadow:0 10px 24px rgba(60,10,16,.2)}
+.dzb-real .pg1{background-image:url(img/dz-p10.webp);transform:translate(46px,14px) rotate(8deg)}
+.dzb-real .pc{z-index:3;background-image:url(img/dz-cover-l.webp);transform:rotate(-3deg);box-shadow:0 22px 44px rgba(60,10,16,.32)}
+.dzb-real .pg2{background-image:url(img/dz-p16.webp);transform:translate(-40px,18px) rotate(-7deg)}
+.dzb-s2{margin-top:10px!important;font-weight:600;color:#640D14!important}
+
+/* precios e inscripción */
+.prx{background:#640D14!important;color:#fff;padding:clamp(64px,8vw,104px) 0!important}
+.prx-h{text-align:center;max-width:720px;margin:0 auto clamp(36px,4vw,52px)}
+.prx .pr-k{color:#F6C9D5!important}
+.prx .pr-t2{color:#fff!important;margin:0!important}.prx .pr-t2 span{color:#F6C9D5!important}
+.prx .pr-sub{color:rgba(255,255,255,.78)!important;margin:12px 0 0!important}
+.prx-g{display:grid;grid-template-columns:1.15fr 1fr 1fr;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22);align-items:stretch}
+.prx-c{padding:34px 30px;display:flex;flex-direction:column;border-left:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.62)}
+.prx-c:first-child{border-left:0}
+.prx-tag{margin:0 0 16px;align-self:flex-start;font:600 .64rem var(--body);letter-spacing:.18em;text-transform:uppercase;border:1px solid rgba(255,255,255,.35);padding:5px 9px}
+.prx-c small{font:600 .78rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:#F6C9D5}
+.prx-c span{margin:6px 0 20px;font-size:.92rem}
+.prx-c b{font:400 clamp(2rem,3.2vw,2.6rem)/1 var(--head);letter-spacing:-.03em;color:rgba(255,255,255,.78)}
+.prx-c em{font-style:normal;margin-top:8px;font-size:.88rem}
+.prx-c.on{background:#fff;color:#6A5E62;margin:-14px 0;padding:48px 34px;box-shadow:0 24px 50px rgba(0,0,0,.28);border:0;position:relative;z-index:1}
+.prx-c.on .prx-tag{background:#640D14;border-color:#640D14;color:#fff}
+.prx-c.on small{color:#B0173D}.prx-c.on b{color:#640D14;font-weight:500;font-size:clamp(2.4rem,3.8vw,3.2rem)}
+.prx-d{margin:18px 0 24px;font-size:.95rem;line-height:1.55;color:#3E3437}
+.prx-c.on .btn{margin-top:auto;background:#640D14;border-color:#640D14;color:#fff;text-align:center;padding:17px 22px}
+.prx-c.on .btn:hover{background:#B0173D;border-color:#B0173D}
+.prx-c.off{opacity:.45}.prx-c.off b{text-decoration:line-through}
+.prx-n{list-style:none;padding:0;margin:34px auto 0;max-width:820px;display:block;line-height:1.7;font-size:.8rem;color:rgba(255,255,255,.66);text-align:center}
+.prx-n li{display:inline}.prx-n li+li:before{content:" · "}
+@media(max-width:860px){.prx-g{grid-template-columns:1fr;border:0;gap:0}.prx-c{border-left:0;border-top:1px solid rgba(255,255,255,.22);padding:26px 4px}.prx-c.on{margin:0 0 10px;padding:32px 24px;order:-1}.prx-n{text-align:left;display:grid;justify-content:start}}
+.prx-h{max-width:780px!important;text-align:center!important}.prx-h .pr-k,.prx-h .prx-tl{text-align:center!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important}
+.prx .pr-t2{font-size:clamp(1.9rem,3.4vw,2.8rem)!important;line-height:1.15!important}
+.prx .pr-sub{font-size:1.02rem!important;line-height:1.6!important;max-width:640px;margin:18px auto 0!important}
+.prx-tl{margin:22px 0 0;font:500 .95rem var(--body);letter-spacing:.02em;color:#F6C9D5}.prx-tl b{font-weight:700;letter-spacing:.08em}
+.prx-ft{margin:26px auto 0;text-align:center;font:italic 400 .95rem var(--body);color:#F6C9D5;max-width:640px}
+.prx{position:relative;overflow:hidden}.prx>.w{position:relative;z-index:1}
+.prx-photo{position:absolute;inset:0;background:url(img/bordado.webp) center 40%/cover;opacity:.16;mix-blend-mode:screen;z-index:0}
+.prx-photo:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(100,13,20,.2),rgba(100,13,20,.85) 75%)}
+.prx .pr-t2{color:#F6C9D5!important}
+.prx-tl{display:inline-block;background:#F6C9D5;color:#640D14!important;padding:10px 18px}
+.prx .prx-open{display:inline-flex!important;align-items:center;gap:9px;background:#F2C14E;color:#3A0A10!important;padding:8px 16px 8px 13px;font-size:.74rem!important;letter-spacing:.18em!important;margin-bottom:20px!important}
+.prx-open i{width:8px;height:8px;border-radius:50%;background:#640D14;box-shadow:0 0 0 0 rgba(100,13,20,.5);animation:prxp 1.8s infinite}
+@keyframes prxp{70%{box-shadow:0 0 0 8px rgba(100,13,20,0)}100%{box-shadow:0 0 0 0 rgba(100,13,20,0)}}
+.prx-photo{opacity:.13!important}.prx-photo:after{background:radial-gradient(ellipse at center,rgba(100,13,20,.25),rgba(92,10,17,.92) 72%)!important}
+.prx .prx-open{background:none!important;padding:0!important;color:#F2C14E!important;font-size:.8rem!important;letter-spacing:.22em!important;font-weight:700!important;gap:14px}.prx-open i{display:none}.prx .prx-open:before,.prx .prx-open:after{content:"";width:36px;height:1.5px;background:#F2C14E}
+/* fondo blanco */
+.prx{background:#fff!important;color:#241C1F}
+.prx-photo{opacity:.07!important;mix-blend-mode:multiply!important}.prx-photo:after{background:radial-gradient(ellipse at center,rgba(255,255,255,0),#fff 70%)!important}
+.prx .prx-open{color:#B8860B!important}.prx .prx-open:before,.prx .prx-open:after{background:#D9A93A!important}
+.prx .pr-t2{color:#640D14!important}
+.prx .pr-sub{color:#5A4E52!important}
+.prx-tl{background:#640D14!important;color:#fff!important}
+.prx-g{border-color:#F0D9E0!important}
+.prx-c{border-color:#F0D9E0!important;color:#7A6E71}
+.prx-c small{color:#B0173D}.prx-c b{color:#9B8E91}.prx-tag{border-color:#E3CDD3!important;color:#9B8E91}
+.prx-c.on{background:#640D14!important;color:rgba(255,255,255,.85)!important;box-shadow:0 24px 50px rgba(100,13,20,.28)!important}
+.prx-c.on .prx-tag{background:#F2C14E!important;border-color:#F2C14E!important;color:#3A0A10!important}
+.prx-c.on small{color:#F6C9D5!important}.prx-c.on b{color:#fff!important}.prx-c.on span,.prx-c.on em{color:rgba(255,255,255,.8)}
+.prx-d{color:rgba(255,255,255,.88)!important}
+.prx-c.on .btn{background:#F6C9D5!important;border-color:#F6C9D5!important;color:#640D14!important}
+.prx-n{color:#7A6E71!important}.prx-ft{color:#B0173D!important}
+.qx{background:#fff;padding:clamp(64px,8vw,104px) 0;color:#241C1F}
+.qk{display:flex;align-items:center;gap:14px;margin:0 0 18px;font:700 .78rem var(--body);letter-spacing:.22em;text-transform:uppercase;color:#B8860B}
+.qk:before,.qk:after{content:"";width:34px;height:1.5px;background:#D9A93A}
+.qh{margin:0;font:500 clamp(1.9rem,3.4vw,2.8rem)/1.15 var(--head);letter-spacing:-.02em;color:#640D14}
+.qp{margin:18px 0 0;font-size:1.02rem;line-height:1.65;color:#5A4E52}
+.qt{margin:20px 0 0;font-size:.98rem;color:#640D14}.qt b{letter-spacing:.06em}
+.qn{margin:28px auto 0;max-width:820px;font-size:.78rem;line-height:1.7;color:#8A7E81;text-align:center}
+.qf{margin:16px auto 0;text-align:center;font:italic 400 .98rem var(--body);color:#B0173D}
+.qb{display:block;text-align:center;background:#640D14;color:#fff;text-decoration:none;font:700 .86rem var(--body);letter-spacing:.14em;padding:19px 24px}
+.qb:hover{background:#B0173D}
+.qcd{display:flex;gap:8px}.qcd div{flex:1;text-align:center;padding:9px 4px;border:1px solid rgba(255,255,255,.3)}.qcd b{display:block;font:500 1.35rem var(--head)}.qcd span{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.qcen{text-align:center;max-width:780px;margin:0 auto 46px}.qcen .qk{justify-content:center}.qcen .qp{max-width:640px;margin-left:auto;margin-right:auto}
+.qB-r{border:1px solid #F0D9E0;padding:40px clamp(20px,4vw,48px) 36px}
+.qB-line{height:3px;background:#F0D9E0;margin:0 16.6%}.qB-line i{display:block;height:100%;width:22%;background:#640D14}
+.qB-g{display:grid;grid-template-columns:repeat(3,1fr);margin-top:-9px}
+.qB-c{text-align:center;padding:0 12px;color:#9B8E91}
+.qB-c:before{content:"";display:block;width:15px;height:15px;border-radius:50%;margin:0 auto 18px;background:#fff;border:2px solid #E3CDD3}
+.qB-c.on:before{background:#640D14;border-color:#640D14;box-shadow:0 0 0 6px #FBE7EC}
+.qB-tag{margin:0 0 10px;font:700 .62rem var(--body);letter-spacing:.16em;text-transform:uppercase}.qB-c.on .qB-tag{color:#B8860B}
+.qB-c small{display:block;font:700 .78rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:#B0173D}
+.qB-c span{display:block;margin:4px 0 12px;font-size:.86rem}
+.qB-c b{display:block;font:400 clamp(1.7rem,2.8vw,2.2rem)/1 var(--head);letter-spacing:-.02em}
+.qB-c.on b{color:#640D14;font-weight:600;font-size:clamp(2.2rem,3.6vw,2.9rem)}
+.qB-c em{display:block;font-style:normal;margin-top:6px;font-size:.82rem}
+.qB-a{max-width:420px;margin:34px auto 0;text-align:center}.qB-a p{margin:0 0 10px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#640D14}
+.qB .qcd{color:#640D14;margin-bottom:14px}.qB .qcd div{border-color:#F0D9E0}
+@media(max-width:760px){.qB-line{display:none}.qB-g{grid-template-columns:1fr;gap:22px;margin:0}.qB-c:before{display:none}.qB-c.on{order:-1}}
+.qB .qcen,.qB .qcen *{text-align:center}
+.qB .qt{display:block}
+.qB-r{max-width:1040px;margin:0 auto}
+.qB-g{align-items:stretch}
+.qB-c{padding:22px 16px 26px}
+.qB-c.on{background:#FBE7EC;padding-top:22px}
+.qB-c.on:before{box-shadow:0 0 0 6px #fff}
+.qB-a{margin:36px auto 0}
+.qb2{display:block;margin-top:12px;text-align:center;background:#fff;border:1.5px solid #EC96AC;color:#640D14;text-decoration:none;font:700 .8rem var(--body);letter-spacing:.14em;padding:16px 24px}
+.qb2:hover{background:#FBE7EC}
+.qcd div{border-color:#F0D9E0!important}
+.qn,.qf{margin-left:auto;margin-right:auto}
+.qB .qcen .qt{display:block!important;max-width:none!important;width:100%;margin:20px auto 0!important;padding:0!important;text-align:center!important}
+.qB-line{display:none}
+.qB-g{position:relative;margin-top:0}
+.qB-g:before{content:"";position:absolute;left:16.6%;right:16.6%;top:29px;height:3px;background:linear-gradient(90deg,#640D14 0 18%,#F0D9E0 18%)}
+.qB-c{position:relative;z-index:1}
+@media(max-width:760px){.qB-g:before{display:none}}
+.qB .qk{max-width:none!important;width:100%;margin-left:auto!important;margin-right:auto!important}.qB .qn,.qB .qf{max-width:820px!important}
+.qB-c.on{background:none!important}
+.qB-c.on:before{box-shadow:0 0 0 6px #FBE7EC!important}
+.qB-c.on small{display:inline-block;background:#F6C9D5;color:#640D14;padding:6px 14px;font-size:.84rem;letter-spacing:.16em}
+.qB-cuo{margin:10px 0 0;font:600 .8rem var(--body);color:#B0173D}
+.qpay{margin:26px auto 0;padding-top:20px;border-top:1px solid #F0D9E0}
+.qpay>p{margin:0 0 12px!important;font:700 .68rem var(--body);letter-spacing:.18em;text-transform:uppercase;color:#8A7E81}
+.qpay ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qpay li{display:flex;align-items:center;gap:10px;text-align:left;padding:10px 12px;background:#FBF4F2}
+.qpay svg{width:24px;height:24px;flex:none;fill:none;stroke:#640D14;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.qpay span{font:600 .84rem/1.25 var(--body);color:#640D14}.qpay small{display:block;font-weight:400;font-size:.76rem;color:#6A5E62}
+@media(max-width:420px){.qpay ul{grid-template-columns:1fr}}
+.qB-g:before{background:linear-gradient(90deg,#640D14 0 var(--qp,18%),#F0D9E0 var(--qp,18%))!important}
+.qB-c.off b{text-decoration:line-through}
 </style><script>/* detecta si el sistema dibuja banderas en color */
 (function(){try{var c=document.createElement('canvas');c.width=c.height=32;var x=c.getContext('2d');x.textBaseline='top';x.font='28px sans-serif';x.fillText('\uD83C\uDDE8\uD83C\uDDF1',0,0);var d=x.getImageData(0,0,32,32).data,col=0;for(var i=0;i<d.length;i+=4){if(d[i+3]>40&&(Math.abs(d[i]-d[i+1])>40||Math.abs(d[i+1]-d[i+2])>40))col++}if(col<20)document.documentElement.classList.add('no-flags')}catch(e){}})();</script>
 </head>
@@ -1347,7 +1593,6 @@ section.mods .mods-dz .btn:hover,section.mods .mods-dz .btn:focus-visible{backgr
 
 </div></section>
 
-<section class="cjA" role="img" aria-label="Cuatro mujeres diversas recostadas con las cabezas juntas" style="background-image:url(img/dip-915fd596.webp)"><div class="w"><div class="cjA-t"><p class="kx2">Una mirada integral</p><h2>La salud hormonal femenina se comprende en su conjunto</h2><p>Ciclo, dolor, inflamación, metabolismo y salud mental conviven en cada consulta. NUTFEM ofrece un lenguaje clínico común para profesionales de distintas disciplinas.</p></div></div></section>
 
 <section class="pq pqA" id="para-quien"><div class="w pqA-g"><figure class="pqA-ph" role="img" aria-label="Profesional de la salud sonriendo en su consulta" style="background-image:url(img/dip-3616347d.webp)"></figure><div><p class="kx">Para quién</p><h2>¿Para quién es NUTFEM?</h2>
 <p class="lead pq-l">Una formación <strong>para profesionales de la salud</strong> que quieren comprender la complejidad de la salud hormonal femenina.</p>
@@ -1367,16 +1612,16 @@ section.mods .mods-dz .btn:hover,section.mods .mods-dz .btn:focus-visible{backgr
 
 
 
-<div class="fband fb-w"><div class="w"><p>«…hoy no concibo abordar la salud de una mujer <mark>sin considerar su ciclo menstrual</mark>, independientemente del motivo de consulta.»</p><span class="fb-a">Javiera Castro Gómez · Nutricionista · Chile</span></div></div>
+<section class="qtb" aria-label="Testimonio"><div class="qtb-in"><div class="qtb-tx"><p class="qtb-k">Testimonio</p><blockquote>«…hoy no concibo abordar la salud de una mujer <mark>sin considerar su ciclo menstrual</mark>, independientemente del motivo de consulta.»</blockquote><span class="qtb-a">Javiera Castro Gómez · Nutricionista · Chile</span></div></div></section>
 <section id="modulos" class="fband fb-plan"><div class="w">
 <p class="pl-k">Plan de estudios</p>
 <p class="pl-t">Seis módulos con <em>progresión clínica.</em></p>
-<p class="pl-s">Formación progresiva e interdisciplinaria, con la nutrición clínica como eje articulador de la salud hormonal femenina.</p><p class="pl-dz"><a class="pl-dzb" href="https://dossier-nutfem2027.subscribepage.io/" target="_blank" rel="noopener"><em>Revisa el programa completo de cada módulo aquí</em> <span aria-hidden="true">→</span></a></p>
+<p class="pl-s">Formación progresiva e interdisciplinaria, con la nutrición clínica como eje articulador de la salud hormonal femenina.</p>
 </div></section>
 
 <section class="mods"><div class="w">
-<div class="pm"><div class="pm-i"><div class="pm-s"><span class="pm-n">01</span><span class="pm-m"><b>Módulo 1</b> · Abril</span><span class="pm-tx"><h3>Bases Clínicas e Integrativas de la Nutrición Hormonal</h3><em>Mirada clínica integrativa en salud femenina</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">02</span><span class="pm-m"><b>Módulo 2</b> · Mayo</span><span class="pm-tx"><h3>Fisiología Hormonal y Evaluación Clínica del Ciclo Menstrual</h3><em>El ciclo menstrual como indicador clínico de salud</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">03</span><span class="pm-m"><b>Módulo 3</b> · Junio</span><span class="pm-tx"><h3>Alteraciones Menstruales y Trastornos Gineco-Endocrinos</h3><em>Alteraciones del ciclo: razonamiento clínico, hipótesis y criterios de derivación</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">04</span><span class="pm-m"><b>Módulo 4</b> · Julio</span><span class="pm-tx"><h3>Inflamación, Neuroinmunidad y Dolor</h3><em>Dolor e inflamación en salud menstrual: abordaje biopsicosocial</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">05</span><span class="pm-m"><b>Módulo 5</b> · Agosto</span><span class="pm-tx"><h3>Nutrición y Salud Hormonal: Evaluación e Interpretación Clínica</h3><em>El componente nutricional como modulador de los ejes metabólico, inflamatorio e inmune</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">06</span><span class="pm-m"><b>Módulo 6</b> · Septiembre</span><span class="pm-tx"><h3>Nutrición y Salud Hormonal: Integración y Decisión Clínica</h3><em>Del mecanismo al abordaje interdisciplinario en cada cuadro clínico</em></span></div></div><div class="pm-i pm-c pm-cw"><div class="pm-cs"><span class="pm-n pm-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M7 8h7M7 11h5"/><circle cx="16.5" cy="13.5" r="2.5"/><path d="M15.2 15.6 14.5 20l2-1.2 2 1.2-.7-4.4"/></svg></span><div class="pm-cb"><span class="pm-m"><b>Presentación y cierre</b> · Septiembre</span><span class="pm-tx"><h3>Presentación final del Portafolio Clínico</h3><em>Trabajo individual y progresivo: aplicación, en casos reales, de la teoría que se aborda en cada módulo.</em></span></div></div></div></div><p class="mods-n">* Las fechas y los temas de las clases pueden estar sujetos a modificaciones.</p>
-<div class="mods-dz"><div class="mods-dz-t"><p class="mods-dz-k">Dossier NUTFEM 2027</p><p class="mods-dz-h">Conoce el programa completo en el <mark>Dossier</mark></p><p class="mods-dz-s">Clases, talleres, horarios en vivo y valores, en un solo documento.</p></div><a class="btn" href="https://dossier-nutfem2027.subscribepage.io/" target="_blank" rel="noopener"><span class="dz-b">REVISAR DOSSIER<small>(Programa académico)</small></span></a></div></div></section>
+<div class="pm"><div class="pm-i"><div class="pm-s"><span class="pm-n">01</span><span class="pm-m"><b>Módulo 1</b> · Abril</span><span class="pm-tx"><h3>Bases Clínicas e Integrativas de la Nutrición Hormonal</h3><em>Mirada clínica integrativa en salud femenina</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">02</span><span class="pm-m"><b>Módulo 2</b> · Mayo</span><span class="pm-tx"><h3>Fisiología Hormonal y Evaluación Clínica del Ciclo Menstrual</h3><em>El ciclo menstrual como indicador clínico de salud</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">03</span><span class="pm-m"><b>Módulo 3</b> · Junio</span><span class="pm-tx"><h3>Alteraciones Menstruales y Trastornos Gineco-Endocrinos</h3><em>Alteraciones del ciclo: razonamiento clínico, hipótesis y criterios de derivación</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">04</span><span class="pm-m"><b>Módulo 4</b> · Julio</span><span class="pm-tx"><h3>Inflamación, Neuroinmunidad y Dolor</h3><em>Dolor e inflamación en salud menstrual: abordaje biopsicosocial</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">05</span><span class="pm-m"><b>Módulo 5</b> · Agosto</span><span class="pm-tx"><h3>Nutrición y Salud Hormonal: Evaluación e Interpretación Clínica</h3><em>El componente nutricional como modulador de los ejes metabólico, inflamatorio e inmune</em></span></div></div><div class="pm-i"><div class="pm-s"><span class="pm-n">06</span><span class="pm-m"><b>Módulo 6</b> · Septiembre</span><span class="pm-tx"><h3>Nutrición y Salud Hormonal: Integración y Decisión Clínica</h3><em>Del mecanismo al abordaje interdisciplinario en cada cuadro clínico</em></span></div></div></div><p class="mods-n">* Las fechas y los temas de las clases pueden estar sujetos a modificaciones.</p>
+<div class="dzc"><div><p class="dzc-k">Dossier NUTFEM 2027</p><h3 class="dzc-h">Revisa el <mark>programa completo</mark></h3><p class="dzc-s">Detalle de cada módulo, equipo docente y más.</p><a class="btn dzc-b" href="https://dossier-nutfem2027.subscribepage.io/" target="_blank" rel="noopener"><span class="dz-b">REVISAR DOSSIER<small>(Programa académico)</small></span></a></div><div class="fan" aria-hidden="true"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i><i class="cv"></i></div></div></div></section>
 
 
 
@@ -1416,7 +1661,14 @@ section.mods .mods-dz .btn:hover,section.mods .mods-dz .btn:focus-visible{backgr
 </div>
 <div class="m2-f"><div class="mtz"><span class="mtz-q">Consulta cuál será tu horario de clases según tu país:</span><div class="tz" role="group" aria-label="Ver los horarios en tu país"><button type="button" data-tz="America/Santiago"><span class="fl" aria-hidden="true">🇨🇱</span> Chile</button><button type="button" data-tz="America/Argentina/Buenos_Aires"><span class="fl" aria-hidden="true">🇦🇷</span> Argentina</button><button type="button" data-tz="America/Montevideo"><span class="fl" aria-hidden="true">🇺🇾</span> Uruguay</button><button type="button" data-tz="America/Lima"><span class="fl" aria-hidden="true">🇵🇪</span> Perú</button><button type="button" data-tz="America/Bogota"><span class="fl" aria-hidden="true">🇨🇴</span> Colombia</button><button type="button" data-tz="America/Guayaquil"><span class="fl" aria-hidden="true">🇪🇨</span> Ecuador</button><button type="button" data-tz="America/Mexico_City"><span class="fl" aria-hidden="true">🇲🇽</span> México</button><button type="button" data-tz="Europe/Madrid"><span class="fl" aria-hidden="true">🇪🇸</span> España</button></div><p class="tzn" id="tzn">El diplomado se realiza en horario de Chile.</p></div>
 </div></section>
-<div class="m2-rest" role="img" aria-label="Mujer estudiando en su casa con su computador"></div>
+<section class="flex1" aria-label="Flexibilidad y clases reales"><div class="w flex1-g">
+<div class="flex1-tx"><p class="flex1-k">Tu tiempo, tu ritmo</p>
+<h2>100&nbsp;% online, autónomo, sin trabajos grupales, para organizar tu tiempo <mark>con plena libertad.</mark></h2>
+</div>
+<div class="flex1-c one">
+<figure role="img" aria-label="Profesional participando en una clase en vivo desde su escritorio" style="background-image:url(img/ritmo.webp)"></figure>
+</div></div></section>
+
 
 
 
@@ -1448,10 +1700,7 @@ section.mods .mods-dz .btn:hover,section.mods .mods-dz .btn:focus-visible{backgr
 </div></section>
 <section class="tsR"><div class="w"><div class="tsN-h"><p class="kx">Testimonios</p><h3>¿Qué es lo que más valoras de tu experiencia en NUTFEM?</h3></div>
 <div class="tsR-g"><article class="tsR-i"><div class="tsR-w"><b>Alana Marrero González</b><span>Nutricionista/Dietista</span><span><span class="tflag" role="img" aria-label="Bandera de Puerto Rico"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#ED0000"/><rect y="4" width="30" height="4" fill="#fff"/><rect y="12" width="30" height="4" fill="#fff"/><polygon points="0,0 17,10 0,20" fill="#0050F0"/><polygon points="5.70,6.80 6.42,9.01 8.74,9.01 6.86,10.38 7.58,12.59 5.70,11.22 3.82,12.59 4.54,10.38 2.66,9.01 4.98,9.01" fill="#fff"/></svg></span>Puerto Rico</span></div><p class="tsR-k">«…ha sido mucho más que una experiencia académica; ha sido una oportunidad de crecimiento, reflexión y reafirmación de mi pasión…»</p><p class="tsR-t">Lo que más valoro de mi experiencia en NUTFEM es que ha sido mucho más que una experiencia académica<span class="tsR-e">…</span><span class="tsR-r">; ha sido una oportunidad de crecimiento, reflexión y reafirmación de mi pasión por la nutrición y la salud de la mujer. A lo largo de mi trayectoria profesional he tenido el privilegio de acompañar a muchas mujeres en diferentes etapas de sus vidas, y este diplomado me ha permitido mirar cada historia con una perspectiva aún más amplia, integrar nuevos conocimientos y fortalecer mi compromiso con una atención nutricional más individualizada, empática y basada en evidencia científica.</span></p><button type="button" class="tsR-m" aria-expanded="false">Leer más</button></article><article class="tsR-i"><div class="tsR-w"><b>Javiera Castro Gómez</b><span>Nutricionista</span><span><span class="tflag" role="img" aria-label="Bandera de Chile"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.80 5.72,4.01 8.04,4.01 6.16,5.38 6.88,7.59 5.00,6.22 3.12,7.59 3.84,5.38 1.96,4.01 4.28,4.01" fill="#fff"/></svg></span>Chile</span></div><p class="tsR-k">«…comprender la salud menstrual desde una perspectiva amplia y multidimensional.»</p><p class="tsR-t">Recomendaría el diplomado de NUTFEM por la coherencia y articulación con la que están estructurados sus módulos<span class="tsR-e">…</span><span class="tsR-r">, donde cada uno se complementa con el siguiente, permitiendo integrar progresivamente los conocimientos y comprender la salud menstrual desde una perspectiva amplia y multidimensional. Otro aspecto que destaco es la calidad humana y profesional del equipo docente. Cada profesional demuestra un profundo dominio de su área, pero también comparte una mirada común sobre la salud de las mujeres, transmitiendo no solo conocimientos basados en evidencia, sino también vocación, compromiso y pasión por lo que realiza.</span></p><button type="button" class="tsR-m" aria-expanded="false">Leer más</button></article><article class="tsR-i"><div class="tsR-w"><b>Carolina Andrea Fuica Maldonado</b><span>Matrona</span><span><span class="tflag" role="img" aria-label="Bandera de Chile"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.80 5.72,4.01 8.04,4.01 6.16,5.38 6.88,7.59 5.00,6.22 3.12,7.59 3.84,5.38 1.96,4.01 4.28,4.01" fill="#fff"/></svg></span>Chile</span></div><p class="tsR-k">«Este diplomado ha sido una gran oportunidad para ampliar mi mirada clínica…»</p><p class="tsR-t">Ha sido una experiencia excelente y muy enriquecedora<span class="tsR-e">…</span><span class="tsR-r">. Destaco el compromiso, la motivación y la dedicación tanto de los expositores como de mis compañeras, quienes han aportado valiosas experiencias y reflexiones clase a clase. Este diplomado ha sido una gran oportunidad para ampliar mi mirada clínica, integrar distintas áreas de la salud y comprender cómo abordar de manera más integral las diversas condiciones que afectan la salud femenina y ginecológica.</span></p><button type="button" class="tsR-m" aria-expanded="false">Leer más</button></article><article class="tsR-i"><div class="tsR-w"><b>Valentina Illanes Machuca</b><span>Matrona</span><span><span class="tflag" role="img" aria-label="Bandera de Chile"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.80 5.72,4.01 8.04,4.01 6.16,5.38 6.88,7.59 5.00,6.22 3.12,7.59 3.84,5.38 1.96,4.01 4.28,4.01" fill="#fff"/></svg></span>Chile</span></div><p class="tsR-k">«…me permitió darme cuenta de la matrona que quiero ser y de la que no quiero ser…»</p><p class="tsR-t">El cambio es transversal, desde una como profesional hasta una como mujer<span class="tsR-e">…</span><span class="tsR-r">. Haber podido escuchar a las docentes y las experiencias de mis compañeras, me permitió darme cuenta de la matrona que quiero ser y de la que no quiero ser, dejar atrás el sistema tan castigador y punitivo hacia la salud de las mujeres, y poder transformarlo en un espacio seguro, amoroso e íntimo. Eso se nota desde el primer módulo.</span></p><button type="button" class="tsR-m" aria-expanded="false">Leer más</button></article><article class="tsR-i"><div class="tsR-w"><b>Sofía Donetch García</b><span>Nutricionista</span><span><span class="tflag" role="img" aria-label="Bandera de Chile"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.80 5.72,4.01 8.04,4.01 6.16,5.38 6.88,7.59 5.00,6.22 3.12,7.59 3.84,5.38 1.96,4.01 4.28,4.01" fill="#fff"/></svg></span>Chile</span></div><p class="tsR-k">«…tengo más herramientas para conectar los distintos factores que influyen en su salud…»</p><p class="tsR-t">NUTFEM me permitió ampliar muchísimo mi mirada clínica<span class="tsR-e">…</span><span class="tsR-r"> y comprender la salud hormonal femenina desde una perspectiva mucho más integral, considerando no solo lo biológico, sino también el contexto emocional, social y los hábitos de vida de cada mujer. Hoy siento que tengo más herramientas para conectar los distintos factores que influyen en su salud, identificar necesidades que antes podían pasar desapercibidas y ofrecer un acompañamiento más personalizado y cercano.</span></p><button type="button" class="tsR-m" aria-expanded="false">Leer más</button></article><article class="tsR-i"><div class="tsR-w"><b>Pía Bustos Jofré</b><span>Kinesióloga</span><span><span class="tflag" role="img" aria-label="Bandera de Chile"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.80 5.72,4.01 8.04,4.01 6.16,5.38 6.88,7.59 5.00,6.22 3.12,7.59 3.84,5.38 1.96,4.01 4.28,4.01" fill="#fff"/></svg></span>Chile</span></div><p class="tsR-k">«…tener acceso a docentes de referencia en estos temas con información totalmente actualizada e integrativa.»</p><p class="tsR-t">Me gustó conocer a otras profesionales con el mismo interés por la salud integral femenina<span class="tsR-e">…</span><span class="tsR-r"> y además tener acceso a docentes de referencia en estos temas con información totalmente actualizada e integrativa.</span></p><button type="button" class="tsR-m" aria-expanded="false">Leer más</button></article></div></div></section>
-<section class="tsQ"><div class="w"><figure class="tsN-f"><blockquote>NUTFEM me recuerda que detrás de cada diagnóstico hay una mujer, una historia y <span>una oportunidad de impactar positivamente su calidad de vida.</span> Y eso, para mí, es lo más valioso.</blockquote><figcaption><b>Alana Marrero González</b>Nutricionista/Dietista · Puerto Rico</figcaption></figure><figure class="tsN-f"><blockquote>Todo lo que no me hacía sentido, por qué los planes funcionaban tan bien en los hombres, pero no en mujeres, <span>¡NO ES NORMAL SENTIR DOLOR!</span>, como nos han hecho creer toda nuestra vida, qué es lo que ocurre realmente en nuestro cuerpo. Es una experiencia tanto a nivel profesional como personal.</blockquote><figcaption><b>Carla Soto</b>Nutricionista · Deporte y Salud Hormonal Femenina · Chile</figcaption></figure>
-</div></section>
 
-<div class="fband fb-w"><div class="w"><p>«…seguir aprendiendo también <mark>es una forma de cuidar mejor</mark>, y no hay nada más gratificante que sentir que puedes marcar una diferencia real en la vida de otra mujer.»</p><span class="fb-a">Sofía Donetch García · Nutricionista · Chile</span></div></div>
 <section class="fuN"><figure class="fuN-ph" role="img" aria-label="Nut. Marcela Calderón Giroz, fundadora de NUTFEM" style="background-image:url(img/dip-8c9684b1.webp)"></figure>
 <div class="fuN-tx"><p class="kx">Quién está detrás de NUTFEM</p>
 <p class="fuN-q">«Creo en una práctica clínica más humana, cercana y con enfoque de género, que se atreva a cuestionar los sesgos instalados, especialmente la visión peso-céntrica.»</p>
@@ -1464,29 +1713,24 @@ section.mods .mods-dz .btn:hover,section.mods .mods-dz .btn:focus-visible{backgr
 
 
 
-<div class="fband fb-pink" id="inscripcion"><div class="w"><p class="lt">Tu próxima etapa de formación clínica <mark>comienza aquí.</mark></p></div></div>
 
-<section class="ins2 pr" id="precios"><div class="w">
-<p class="pr-k">Inscripciones abiertas</p>
-<h2 class="pr-t2">Sé parte de <span>NUTFEM 2027</span></h2>
-<p class="pr-sub">Valores y modalidades de inscripción</p>
-<div class="pr-g">
-<div class="pr-c on"><small>Preventa</small><span>Hasta el 31 de diciembre de 2026</span><b>$970.000</b><em>≈ USD 990</em><p>Accede al valor preferencial de lanzamiento de la generación 2027.</p><a class="btn" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/" data-reserva>RESERVAR MI CUPO</a></div>
-<div class="pr-c"><small>Valor intermedio</small><span>Enero y febrero de 2027</span><b>$1.150.000</b><em>≈ USD 1.173</em><i>Próximamente</i></div>
-<div class="pr-c"><small>Valor final</small><span>Desde el 1 de marzo de 2027</span><b>$1.390.000</b><em>≈ USD 1.418</em><i>Próximamente</i></div>
-</div>
-<ul class="pr-n pr-nl"><li>Valores en pesos chilenos (CLP).</li><li>Los valores expresados en dólares son referenciales y pueden variar según el tipo de cambio vigente al momento del pago.</li><li>Las opciones de pago en cuotas dependerán del medio de pago seleccionado.</li><li>Consulta por opciones especiales de pago.</li></ul>
-</div></section>
+<section class="qx qB" id="precios"><div class="w"><div class="qcen"><p class="qk">Inscripciones abiertas</p><h2 class="qh">Transforma tu mirada clínica y la experiencia en consulta</h2><p class="qp">Profundiza tus conocimientos, integra nuevas herramientas y fortalece tu razonamiento clínico para abordar la salud hormonal femenina desde una mirada integrativa e interdisciplinaria.</p><p class="qt"><b>NUTFEM 2027</b> | Da el siguiente paso en tu desarrollo profesional.</p></div>
+<div class="qB-r"><div class="qB-line"><i></i></div>
+<div class="qB-g"><div class="qB-c on"><p class="qB-tag">Vigente</p><small>Preventa</small><span>Hasta el 31 de diciembre de 2026</span><b>$970.000</b><em>≈ USD 990</em><p class="qB-cuo">Pago total o en cuotas</p></div>
+<div class="qB-c"><p class="qB-tag">Próximamente</p><small>Valor intermedio</small><span>Enero y febrero de 2027</span><b>$1.150.000</b><em>≈ USD 1.173</em></div>
+<div class="qB-c"><p class="qB-tag">Próximamente</p><small>Valor final</small><span>Desde el 1 de marzo de 2027</span><b>$1.390.000</b><em>≈ USD 1.418</em></div></div>
+<div class="qB-a"><p>La preventa termina en</p><div class="qcd" data-cd="2026-12-31T23:59:59-03:00"><div><b>--</b><span>días</span></div><div><b>--</b><span>horas</span></div><div><b>--</b><span>min</span></div></div><a class="qb" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/">RESERVAR MI CUPO</a><a class="qb2" href="mailto:academianutfem@gmail.com?subject=Consulta%20Diplomado%20NUTFEM%202027">QUIERO RESOLVER DUDAS</a><div class="qpay"><p>Opciones de pago</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg><span>Tarjeta de crédito<small>en cuotas</small></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg><span>Transferencia<small>pago total o en cuotas</small></span></li></ul></div></div></div><p class="qn">Valores en CLP. El valor en dólares es referencial. Consulta por opciones especiales de pago.</p><p class="qf">Ya estamos construyendo una nueva mirada clínica junto a profesionales de más de 5 países de habla hispana.</p></div></section>
 
-<section class="fqN"><div class="w fqN-g"><div class="fqN-h"><p class="kx">Antes de inscribirte</p><h2>Preguntas <span>frecuentes</span></h2><p>¿Tienes otra duda? <a href="https://contacto-nutfem.subscribepage.io/" target="_blank" rel="noopener" style="color:var(--deep);font-weight:600">Escríbenos aquí</a> y te contactamos.</p></div><div class="fqN-l"><details><summary>¿A quién está dirigido el diplomado?</summary><p>A profesionales y estudiantes de último año de carreras del área de la salud que buscan integrar nutrición y salud hormonal femenina en su práctica: nutricionistas, médicas, matronas, kinesiólogas, psicólogas, enfermeras y otras disciplinas clínicas.</p></details><details><summary>¿Qué formación previa se requiere?</summary><p>Título profesional de una carrera del área de la salud, reconocido por el Ministerio de Salud de tu país, o un certificado que acredite ser estudiante regular, en el caso de estudiantes de último año. La experiencia clínica potencia la formación, y el programa acoge también a recién egresadas.</p></details><details><summary>¿Puedo participar desde otro país?</summary><p>Sí. Al ser 100 % online, puedes cursarlo desde cualquier lugar. Las clases en vivo son en horario de Chile; en <a href="#metodologia" style="color:var(--deep);font-weight:600">Cómo se vive cada módulo</a> puedes verlas en tu hora local. Todo queda grabado.</p></details><details><summary>¿Cómo es la modalidad?</summary><p>100 % online, de abril a septiembre de 2027. Cada mes hay dos encuentros en vivo los miércoles (19:00 a 20:15 y 19:00 a 21:00, hora de Chile) y una jornada el sábado (9:00 a 15:30, con almuerzo de 13:00 a 14:00). Todo queda grabado para verlo en diferido; la única instancia obligatoria en vivo es la presentación final del Portafolio Clínico.</p></details><details><summary>¿Cómo se desarrolla el Portafolio Clínico?</summary><p>Con dos casos reales de tu consulta, acompañados por una tutoría mensual hasta su presentación final ante el equipo docente.</p></details><details><summary>¿Cómo se evalúa?</summary><p>Con 6 evaluaciones de módulo basadas en viñetas clínicas, actividades formativas por módulo y el Portafolio Clínico con su presentación final.</p></details><details><summary>¿Qué necesito para certificarme?</summary><p>Visualizar todas las clases, en vivo o en diferido; aprobar las seis evaluaciones de módulo; entregar las actividades formativas; cumplir los hitos del Portafolio Clínico y aprobar su presentación final.</p></details><details><summary>¿Qué certificación entrega?</summary><p>Al finalizar recibes un diploma digital en Nutrición Hormonal Femenina Integrativa, otorgado por la Academia NUTFEM.</p></details><details><summary>¿Cuáles son las modalidades de pago?</summary><p>Según el medio de pago, puedes pagar el valor total o en cuotas. En casos particulares se pueden evaluar otras opciones de pago. Encontrarás el detalle en el dossier del programa. Si quieres conocer las opciones en cuotas, <a href="https://contacto-nutfem.subscribepage.io/" target="_blank" rel="noopener" style="color:var(--deep);font-weight:600">escríbenos</a>.</p></details><details><summary>¿Dónde encuentro más detalles?</summary><p>En el dossier del programa, con la malla completa, el calendario, la evaluación y los valores. <a href="https://dossier-nutfem2027.subscribepage.io/" target="_blank" rel="noopener" style="color:var(--deep);font-weight:600">Solicítalo aquí</a>.</p></details></div></div></section>
+<section class="fqN"><div class="w fqN-g"><div class="fqN-h"><p class="kx">Antes de inscribirte</p><h2>Preguntas <span>frecuentes</span></h2><p>¿Tienes otra duda? <a href="https://contacto-nutfem.subscribepage.io/" target="_blank" rel="noopener" style="color:var(--deep);font-weight:600">Escríbenos aquí</a> y te contactamos.</p></div><div class="fqN-l"><details><summary>¿A quién está dirigido el diplomado?</summary><p>A profesionales y estudiantes de último año de carreras del área de la salud que buscan integrar nutrición y salud hormonal femenina en su práctica: nutricionistas, médicas, matronas, kinesiólogas, psicólogas, enfermeras y otras disciplinas clínicas.</p></details><details><summary>¿Puedo participar desde otro país?</summary><p>Sí. Al ser 100 % online, puedes cursarlo desde cualquier lugar. Las clases en vivo son en horario de Chile; en <a href="#metodologia" style="color:var(--deep);font-weight:600">Cómo se vive cada módulo</a> puedes verlas en tu hora local. Todo queda grabado.</p></details><details><summary>¿Cómo es la modalidad?</summary><p>100 % online, de abril a septiembre de 2027. Cada mes hay dos encuentros en vivo los miércoles (19:00 a 20:15 y 19:00 a 21:00, hora de Chile) y una jornada el sábado (9:00 a 15:30, con almuerzo de 13:00 a 14:00). Todo queda grabado para verlo en diferido; la única instancia obligatoria en vivo es la presentación final del Portafolio Clínico.</p></details><details><summary>¿Qué certificación entrega?</summary><p>Al finalizar recibes un diploma digital en Nutrición Hormonal Femenina Integrativa, otorgado por la Academia NUTFEM.</p></details><details><summary>¿Cuáles son las modalidades de pago?</summary><p>Según el medio de pago, puedes pagar el valor total o en cuotas. En casos particulares se pueden evaluar otras opciones de pago. Encontrarás el detalle en el dossier del programa. Si quieres conocer las opciones en cuotas, <a href="https://contacto-nutfem.subscribepage.io/" target="_blank" rel="noopener" style="color:var(--deep);font-weight:600">escríbenos</a>.</p></details></div></div></section>
 
 <section class="dzb" id="dossier"><div class="w dzb-g">
-<div class="dzb-doc" aria-hidden="true"><div class="dzb-cv"><small>DOSSIER</small><b>NUTFEM<br>2027</b><span>Diplomado Clínico en Nutrición Hormonal Femenina Integrativa</span></div></div>
+<div class="dzb-doc" aria-hidden="true"><div class="dzb-cv dzb-real" role="img" aria-label="Portada del Dossier NUTFEM 2027"><i class="pg pc"></i></div></div>
 <div>
 <p class="dzb-k">Dossier NUTFEM 2027</p>
-<h2>Todo el programa, <mark>en un solo documento</mark></h2>
-<p class="dzb-s">Revisa con calma cada detalle antes de decidir. Te lo enviamos al correo al instante.</p>
-<ul class="dzb-l"><li>Malla completa, módulo por módulo</li><li>Calendario y horarios en vivo</li><li>Portafolio Clínico y evaluación</li><li>Equipo docente y valores</li></ul>
+<h2>Conoce el programa <mark>en detalle</mark></h2>
+<p class="dzb-s">Toda la información del Diplomado Clínico en Nutrición Hormonal Femenina Integrativa, reunida en un solo documento para que puedas conocer su propuesta académica y tomar una decisión informada.</p>
+<p class="dzb-s dzb-s2">Solicita el dossier y recíbelo directamente en tu correo.</p>
+<ul class="dzb-l"><li>Malla académica completa, módulo por módulo.</li><li>Calendario y horarios de las clases en vivo.</li><li>Portafolio Clínico, metodología y evaluación.</li><li>Equipo docente y valores del programa.</li></ul>
 <div class="row"><a class="btn" href="https://dossier-nutfem2027.subscribepage.io/" target="_blank" rel="noopener"><span class="dz-b">REVISAR DOSSIER<small>(Programa académico)</small></span></a><a class="btn o" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/" data-reserva>RESERVAR MI CUPO</a></div>
 </div>
 </div></section>
@@ -1497,7 +1741,7 @@ section.mods .mods-dz .btn:hover,section.mods .mods-dz .btn:focus-visible{backgr
 
 
 
-<section class="ctr"><div class="ctr-g"><figure class="ctr-ph" role="img" aria-label="Cuatro mujeres abrazadas y sonriendo en un jardín" style="background-image:url(img/dip-2adcff56.webp)"></figure><div class="ctr-t"><p class="ctr-a">Porque un programa formativo te entrega herramientas y conocimiento.</p><p class="ctr-b">Un programa <mark>transformativo</mark>, como NUTFEM, construye contigo una mirada clínica distinta, integrando conocimiento con evidencia, aplicando las nuevas herramientas en compañía de una red de especialistas para que puedas ir más allá en cada consulta.</p><div class="row"><a class="btn" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/" data-reserva>RESERVAR MI CUPO</a></div></div></div></section>
+<section class="ctr"><div class="ctr-g"><div class="ctr-t"><p class="ctr-a">Porque un programa formativo te entrega herramientas y conocimiento.</p><p class="ctr-b">Un programa <mark>transformativo</mark>, como NUTFEM, construye contigo una mirada clínica distinta, integrando conocimiento con evidencia, aplicando las nuevas herramientas en compañía de una red de especialistas para que puedas ir más allá en cada consulta.</p><div class="row"><a class="btn" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/" data-reserva>RESERVAR MI CUPO</a></div></div></div></section>
 <footer class="ft" id="contacto"><div class="w">
 <div class="ft-g">
 <div><p class="ft-b">NUTFEM</p><p class="ft-d">Nutrición femenina estratégica, especializada en salud hormonal: ciclo menstrual y salud gineco-endocrina.</p></div>
@@ -1562,5 +1806,13 @@ document.querySelectorAll('.tsN-c').forEach(function(c){var x=c.querySelector('.
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||window.top===window)return;var u=a.getAttribute('href');
  if(/^(https?:|mailto:|tel:)/i.test(u)||/\.pdf$/i.test(u)){a.setAttribute('target','_blank');a.setAttribute('rel','noopener');}});
 </script><script>document.querySelectorAll(".tsR-m").forEach(function(b){b.addEventListener("click",function(){var i=b.closest(".tsR-i"),o=i.classList.toggle("open");b.textContent=o?"Leer menos":"Leer más";b.setAttribute("aria-expanded",o)})})</script>
-</body>
+<script>(function(){var cs=[].slice.call(document.querySelectorAll('.prx-c')),now=Date.now(),act=null;
+cs.forEach(function(c){var f=Date.parse(c.dataset.fin);if(now>f){c.classList.add('off');c.classList.remove('on');c.querySelector('.prx-tag').textContent='Finalizado'}else if(!act){act=c}});
+if(act&&!act.classList.contains('on')){var o=document.querySelector('.prx-c.on');var btn=o&&o.querySelector('.btn'),d=o&&o.querySelector('.prx-d');if(o)o.classList.remove('on');act.classList.add('on');act.querySelector('.prx-tag').textContent='Vigente';if(d)act.appendChild(d);if(btn)act.appendChild(btn);}})();</script>
+<script>(function(){var cs=[].slice.call(document.querySelectorAll('.qB-c'));if(!cs.length)return;var fins=['2026-12-31T23:59:59-03:00','2027-02-28T23:59:59-03:00','2099-12-31T23:59:59-03:00'],now=Date.now(),act=-1;
+cs.forEach(function(c,i){if(now>Date.parse(fins[i])){c.classList.remove('on');c.classList.add('off');c.querySelector('.qB-tag').textContent='Finalizado'}else if(act<0){act=i}});
+if(act>0){var c=cs[act];c.classList.add('on');c.querySelector('.qB-tag').textContent='Vigente';var cu=document.querySelector('.qB-cuo');if(cu)c.appendChild(cu);
+var l=document.querySelector('.qB-a>p');var cd=document.querySelector('.qB .qcd');if(act<2){if(l)l.textContent='El valor intermedio termina en';if(cd)cd.dataset.cd=fins[act]}else{if(l)l.style.display='none';if(cd)cd.style.display='none'}
+var ln=document.querySelector('.qB-g');if(ln)ln.style.setProperty('--qp',act==1?'50%':'100%')}})();</script>
+<script>(function(){document.querySelectorAll('.qcd').forEach(function(el){var f=Date.parse(el.dataset.cd);function t(){var d=Math.max(0,f-Date.now()),b=el.querySelectorAll('b');b[0].textContent=Math.floor(d/864e5);b[1].textContent=String(Math.floor(d/36e5)%24).padStart(2,'0');b[2].textContent=String(Math.floor(d/6e4)%60).padStart(2,'0')}t();setInterval(t,3e4)})})();</script></body>
 </html>
