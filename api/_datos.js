@@ -52,12 +52,12 @@ export async function todos(cambiar) {
   }
   return filas;
 }
-// Una fila por correo: conserva la primera fecha y la última respuesta sobre novedades.
+// Una fila por correo, con la primera y la última fecha.
 export function unicos(filas) {
   const m = new Map();
   for (const f of [...filas].sort((a, b) => a.fecha.localeCompare(b.fecha))) {
     const v = m.get(f.correo);
-    m.set(f.correo, v ? { ...v, nombre: f.nombre || v.nombre, novedades: f.novedades, ultima: f.fecha, veces: v.veces + 1 } : { correo: f.correo, nombre: f.nombre, novedades: f.novedades, fecha: f.fecha, ultima: f.fecha, veces: 1 });
+    m.set(f.correo, v ? { ...v, ultima: f.fecha, veces: v.veces + 1 } : { correo: f.correo, fecha: f.fecha, ultima: f.fecha, veces: 1 });
   }
   return [...m.values()].reverse();
 }

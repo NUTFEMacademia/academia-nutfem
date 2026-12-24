@@ -13,12 +13,12 @@ export async function POST(req) {
   if (frena((req.headers.get('x-forwarded-for') || '').split(',')[0])) return json({ error: 'Hay muchos intentos seguidos. Prueba en unos minutos.' }, 429);
   let d; try { const t = await req.text(); if (t.length > 2000) throw 0; d = JSON.parse(t); } catch { return json({ error: 'No se pudo leer el formulario.' }, 400); }
   if (d.web) return json({ error: 'No se pudo registrar.' }, 400);
-  const correo = String(d.correo || '').trim().toLowerCase(), nombre = String(d.nombre || '').replace(/[\u0000-\u001f<>]/g, ' ').trim().slice(0, 80);
+  const correo = String(d.correo || '').trim().toLowerCase();
   if (correo.length > 120 || !/^[^\s@<>",;]+@[^\s@<>",;]+\.[a-z]{2,}$/.test(correo)) return json({ error: 'Revisa tu correo.' }, 400);
-  if (d.acepto !== true) return json({ error: 'Marca la autorización para continuar.' }, 400);
+  if (d.acepto !== true) return json({ error: 'No se pudo registrar.' }, 400);
   try {
     const s = await secreto(); if (!s) return json({ error: 'La descarga aún no está disponible.' }, 503);
-    await guardar({ correo, nombre, novedades: d.novedades === true, acepto: true, fecha: new Date().toISOString() });
+    await guardar({ correo, acepto: true, fecha: new Date().toISOString() });
     return json({ enlace: '/api/minuta?p=' + pase(s) });
   } catch (e) { console.error('registro', e?.name); return json({ error: 'No se pudo guardar tu registro. Prueba de nuevo.' }, 503); }
 }

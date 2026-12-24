@@ -27,7 +27,7 @@ export async function POST(req) {
       return json({ borrados: n, filas: unicos(f) });
     }
     const filas = unicos(await todos());
-    if (accion === 'excel') return new Response(xlsx([['Correo', 'Nombre', 'Acepta novedades', 'Primer registro', 'Último registro', 'Registros'], ...filas.map(f => [f.correo, f.nombre, f.novedades ? 'Sí' : 'No', hora(f.fecha), hora(f.ultima), f.veces])]), { headers: { 'content-type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'cache-control': 'no-store' } });
+    if (accion === 'excel') return new Response(xlsx([['Correo', 'Primera descarga', 'Última descarga', 'Descargas'], ...filas.map(f => [f.correo, hora(f.fecha), hora(f.ultima), f.veces])]), { headers: { 'content-type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'cache-control': 'no-store' } });
     return json({ filas, pdf: !!(await secreto()) });
   } catch (e) { console.error('correos', e?.name); return json({ error: 'No se pudo abrir el almacenamiento. Revisa que esté conectado en Vercel y prueba de nuevo.' }, 503); }
 }
