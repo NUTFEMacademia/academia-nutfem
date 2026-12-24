@@ -6,7 +6,7 @@ const frena = ip => { const t = Date.now(), a = (vistos.get(ip) || []).filter(x 
 export async function GET() {
   let listo = false;
   try { listo = !!(await secreto()); } catch (e) { console.error('almacenamiento', e?.name); }
-  return json({ listo });
+  return json({ listo, almacen: !!(process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_TOKEN), clave: (process.env.CLAVE_CORREOS || '').length >= 12 });
 }
 export async function POST(req) {
   if (!origenValido(req)) return json({ error: 'No se pudo registrar.' }, 403);
