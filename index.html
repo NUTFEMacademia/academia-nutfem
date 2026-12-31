@@ -52,10 +52,11 @@ nav a{padding-bottom:3px;border-bottom:1px solid transparent}nav a:hover{border-
 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .tile{position:relative;aspect-ratio:3/4;overflow:hidden;background:#eee}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}.tile:hover img{transform:scale(1.04)}
-.tile:after{content:"";position:absolute;inset:0;background:rgba(30,15,18,.26)}
-.tile span{position:absolute;z-index:1;left:0;right:0;bottom:45%;text-align:center;color:#fff;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase}
-.tile span:after{content:" →"}
-.tile small{position:absolute;z-index:1;left:0;right:0;bottom:38%;text-align:center;color:rgba(255,255,255,.85);font-size:.66rem;letter-spacing:.12em}
+.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(40,10,14,.9))}
+.tile .t{position:absolute;z-index:1;left:26px;right:26px;bottom:28px;color:#fff}
+.tile .t span{display:block;font-size:1.7rem;font-weight:700;line-height:1.1}
+.tile .t small{display:block;margin-top:8px;font-size:.92rem;color:rgba(255,255,255,.9)}
+.tile .t em{display:inline-block;margin-top:16px;font-style:normal;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #F6C9D5;padding-bottom:3px;color:#F6C9D5}
 /* diplomado destacado en burdeo */
 .dp{display:grid;grid-template-columns:1.1fr 1fr;background:#640D14}
 .dp .ph{aspect-ratio:4/5;overflow:hidden}.dp .ph img{width:100%;height:100%;object-fit:cover}
@@ -211,9 +212,9 @@ footer{margin-top:120px;border-top:1px solid var(--line)}
  <div class="row"><a class="b f" href="/diplomado">Diplomado NUTFEM 2027</a><a class="b" href="#agenda">Jornadas clínicas</a></div>
 </section>
 <div class="w"><div class="tri">
- <a class="tile" href="/diplomado"><img src="img/dip-hero-consulta.webp" alt="" style="object-position:68% center"><span>Diplomado 2027</span><small>Abril a septiembre</small></a>
- <a class="tile" href="#agenda"><img src="img/bordado.webp" alt=""><span>Jornadas clínicas</span><small>Acceso liberado</small></a>
- <a class="tile" href="#blog"><img src="img/hierro/acuarela.jpg" alt=""><span>Blog</span><small>Divulgación y noticias</small></a>
+ <a class="tile" href="/diplomado"><img src="img/dip-hero-consulta.webp" alt="" style="object-position:68% center"><div class="t"><span>Diplomado 2027</span><small>Abril a septiembre</small><em>Ver más →</em></div></a>
+ <a class="tile" href="#agenda"><img src="img/bordado.webp" alt=""><div class="t"><span>Jornadas clínicas</span><small>Acceso liberado</small><em>Ver más →</em></div></a>
+ <a class="tile" href="#blog"><img src="img/hierro/acuarela.jpg" alt=""><div class="t"><span>Blog</span><small>Divulgación y noticias</small><em>Ver más →</em></div></a>
 </div></div>
 
 <section class="sp" id="propuesta"><div class="w">
