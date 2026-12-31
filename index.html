@@ -1,589 +1,153 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Inicio Academia NUTFEM</title>
-<link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Academia NUTFEM · Nutrición femenina desde la mirada clínica</title>
+<meta name="description" content="Academia NUTFEM: formación clínica en nutrición y salud hormonal femenina para profesionales de la salud. Jornadas Clínicas, blog y Diplomado NUTFEM 2027.">
+<link rel="canonical" href="https://nutfem.cl/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
 <meta property="og:site_name" content="Academia NUTFEM">
 <meta property="og:title" content="Academia NUTFEM · Nutrición femenina desde la mirada clínica">
 <meta property="og:description" content="Academia NUTFEM: formación clínica en nutrición y salud hormonal femenina para profesionales de la salud. Jornadas Clínicas, blog y Diplomado NUTFEM 2027.">
 <meta property="og:url" content="https://nutfem.cl/">
-<link rel="canonical" href="https://nutfem.cl/">
 <meta property="og:image" content="https://nutfem.cl/og.jpg">
-<meta name="twitter:image" content="https://nutfem.cl/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-
-<meta name="description" content="Academia NUTFEM: formación clínica en nutrición y salud hormonal femenina para profesionales de la salud. Jornadas Clínicas, blog y Diplomado NUTFEM 2027.">
+<meta name="twitter:image" content="https://nutfem.cl/og.jpg">
 <meta name="theme-color" content="#640D14">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <style>
-/* Layout: sitio madre en franjas a todo el ancho; el anillo del logo (4 cuadrantes + corazón) organiza la escala de productos */
-:root{
- --bg:#FFFFFF;--bg2:#FFF6F8;--ink:#241C1F;--mut:#6A5E62;--line:#F0D9E0;
- --pink:#EC96AC;--pale:#F6CED7;--deep:#640D14;--crim:#B0173D;--coral:#E8584C;
- --sage:#3B4C2E;--sage2:#E7ECE2;--card:#FFFFFF;--on-deep:#FFFFFF;--mark:#FBD3DD;
- --q1:#F6CED7;--q2:#EC96AC;--q3:#E8584C;--q4:#B0173D;--q-ink:#241C1F;
- --head:'Inter Tight','Helvetica Neue',Arial,sans-serif;--body:'Inter','Helvetica Neue',Arial,sans-serif;
-}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1A0F11;--bg2:#261619;--ink:#F5EDEF;--mut:#BBAAB0;--line:#3A2D32;--deep:#F2B6C6;--crim:#F28FA8;--card:#211A1D;--on-deep:#241C1F;--sage:#C9D6BD;--sage2:#232A1E;--mark:#5A2230;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1A0F11;--bg2:#261619;--ink:#F5EDEF;--mut:#BBAAB0;--line:#3A2D32;--deep:#F2B6C6;--crim:#F28FA8;--card:#211A1D;--on-deep:#241C1F;--sage:#C9D6BD;--sage2:#232A1E;--mark:#5A2230;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
-h1,h2,h3,h4{font-family:var(--head);font-weight:500;line-height:1.08;letter-spacing:-.025em;margin:0;text-wrap:balance}
-h1{font-size:clamp(2.5rem,6vw,4.4rem)}h2{font-size:clamp(1.9rem,4vw,2.9rem)}h3{font-size:1.25rem;font-weight:600;letter-spacing:-.01em}
-p{margin:0;max-width:62ch}
-a{color:inherit}
-img{max-width:100%;display:block}
-mark{background:linear-gradient(transparent 55%,var(--mark) 55%);color:inherit;padding:0 .08em}
-.kw{color:var(--crim)}
-.w{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-section{padding-block:100px}
-.alt{background:var(--bg2)}
-.eyebrow{font:600 .78rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--crim);display:block;margin-bottom:18px}
-.lead{font-size:1.12rem;color:var(--mut)}
-.shead{display:grid;grid-template-columns:1fr 1fr;gap:24px 56px;align-items:end;margin-bottom:52px}
-.shead p{color:var(--mut)}
-@media(max-width:820px){.shead{grid-template-columns:1fr}section{padding-block:72px}}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:#241C1F;font:600 .84rem var(--body);letter-spacing:.05em;text-transform:uppercase;padding:16px 26px;border-radius:2px;text-decoration:none;border:1.5px solid var(--pink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn:hover,.btn:focus-visible{background:var(--deep);border-color:var(--deep);color:var(--on-deep);outline:none}
-.btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn.o:hover,.btn.o:focus-visible{background:var(--ink);color:var(--bg)}
-.btn.sm{padding:10px 16px;font-size:.74rem}
-a:focus-visible,button:focus-visible{outline:2px solid var(--crim);outline-offset:3px}
-.tag{display:inline-block;font:600 .7rem var(--body);letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:2px;border:1px solid currentColor}
-
-/* aviso */
-.proto{background:var(--sage2);color:var(--sage);font-size:.82rem;text-align:center;padding-block:8px}
-.proto b{font-weight:600}
-.next-bar{background:var(--deep);color:var(--on-deep);font-size:.88rem}
-.next-bar .w{display:flex;gap:10px 18px;align-items:center;justify-content:center;flex-wrap:wrap;padding-block:10px}
-.next-bar a{font-weight:600;text-underline-offset:3px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--pink);flex:none;animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.35}}
-
-/* nav */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav .w{display:flex;align-items:center;gap:24px;padding-block:12px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 .92rem var(--head);letter-spacing:.14em;color:var(--deep);flex:none}
-.logo img{width:30px;height:30px}
-.logo small{font:500 .7rem var(--body);letter-spacing:.1em;color:var(--mut);display:block;line-height:1}
-.links{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;align-items:center}
-.links a{text-decoration:none;font-size:.9rem;color:var(--ink);opacity:.85}
-.links a:hover{color:var(--crim);opacity:1}
-.links .dip{background:var(--deep);color:var(--on-deep);opacity:1;padding:8px 14px;border-radius:2px;font-weight:600;font-size:.82rem;display:inline-flex;gap:8px;align-items:center}
-.links .dip:hover{background:var(--crim);color:#fff}
-.links .camp{border:1.5px solid var(--line);padding:7px 12px;border-radius:2px;font-size:.82rem;font-weight:600}
-.menu{display:none;margin-left:auto;background:none;border:1.5px solid var(--ink);color:var(--ink);font:600 .78rem var(--body);letter-spacing:.06em;padding:8px 12px;border-radius:2px;cursor:pointer}
-@media(max-width:980px){
- .menu{display:block}
- .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(20px,env(safe-area-inset-right,0px)) 18px max(20px,env(safe-area-inset-left,0px))}
- .links.open{display:flex}
- .links li{border-bottom:1px solid var(--line)}
- .links a{display:block;padding:13px 0}
- .links .dip,.links .camp{margin-top:12px;justify-content:center}
- .links li:has(.dip),.links li:has(.camp){border:0}
-}
-
-/* hero */
-.hero{padding-block:72px 90px}
-.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.hero h1 .kw{display:inline}
-.hero .lead{margin-top:26px;max-width:46ch}
-.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:44px;padding-top:20px;border-top:1.5px solid var(--ink);font-size:.9rem;color:var(--mut)}
-.facts b{color:var(--ink);font:500 1.5rem/1 var(--head);display:block;letter-spacing:-.02em;margin-bottom:4px}
-.hero-ph{position:relative;min-width:0}
-.hero-ph .ph{aspect-ratio:4/5;width:100%;max-width:100%;background:var(--bg2) center/cover;border-radius:2px}
-.next{position:absolute;left:-36px;bottom:32px;width:min(330px,88%);background:var(--card);color:var(--ink);padding:22px 22px 20px;border:1.5px solid var(--ink);box-shadow:10px 10px 0 var(--pink)}
-.next .tag{color:var(--crim)}
-.next h3{font-size:1.15rem;margin:12px 0 6px}
-.next p{font-size:.88rem;color:var(--mut)}
-.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:16px 0;font-variant-numeric:tabular-nums}
-.cd div{background:var(--bg2);text-align:center;padding:8px 0 6px}
-.cd b{display:block;font:500 1.45rem/1 var(--head);color:var(--deep)}
-.cd span{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-@media(max-width:900px){.hero .w{grid-template-columns:1fr}.next{position:relative;left:auto;bottom:auto;margin:-60px 0 0 16px}}
-
-/* franja frase */
-.band{background:var(--pink);color:#241C1F}
-.band .w{padding-block:34px;display:flex;justify-content:space-between;gap:16px 40px;align-items:center;flex-wrap:wrap}
-.band p{font:500 clamp(1.35rem,3vw,2.1rem)/1.2 var(--head);letter-spacing:-.02em;max-width:none}
-.band span{font-size:.85rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-
-/* ruta / anillo */
-.ruta{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
-@media(max-width:860px){.ruta{grid-template-columns:1fr;gap:36px}}
-.ring{width:100%;max-width:440px;margin:0 auto;display:block}
-.ring path.q{cursor:pointer;stroke:var(--bg);stroke-width:5;transition:transform .25s,opacity .25s;transform-origin:150px 150px}
-.ring path.q:hover,.ring path.q.on{transform:scale(1.04)}
-.ring.has-on path.q:not(.on){opacity:.45}
-.ring text{font:600 12px var(--body);pointer-events:none;letter-spacing:.02em}
-.ring .heart{cursor:pointer;fill:var(--crim);transition:transform .25s;transform-origin:150px 150px}
-.ring .heart:hover,.ring .heart.on{transform:scale(1.1)}
-.ring .ctr{fill:var(--bg)}
-.ring-hint{text-align:center;font-size:.82rem;color:var(--mut);margin:12px auto 0}
-.tiers{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
-.tier{border-bottom:1px solid var(--line)}
-.tier button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:20px 1fr auto;gap:16px;align-items:center;padding:18px 0;cursor:pointer}
-.tier button:focus-visible{outline:2px solid var(--crim);outline-offset:2px}
-.sw{width:16px;height:16px;border-radius:50%}
-.tier h3{font-size:1.15rem}
-.tier .price{font-size:.82rem;color:var(--mut);font-weight:600;text-align:right}
-.tier .body{display:none;padding:0 0 22px 36px}
-.tier.on .body{display:block}
-.tier.on h3{color:var(--crim)}
-.tier .body p{color:var(--mut);font-size:.95rem}
-.tier dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 28px;margin:14px 0 16px;font-size:.85rem}
-.tier dt{color:var(--mut);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
-.tier dd{margin:0;font-weight:600}
-@media(max-width:520px){.tier dl{grid-template-columns:1fr 1fr}}
-
-/* diplomado */
-.dipl{background:var(--deep);color:var(--on-deep);padding-block:0}
-.dipl .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;align-items:stretch;padding-left:0;padding-right:0;max-width:none}
-.dipl .ph{background:center/cover;min-height:420px}
-.dipl .in{padding-block:84px;padding-left:clamp(24px,5vw,72px);padding-right:max(20px,env(safe-area-inset-right,0px));max-width:720px}
-.dipl .eyebrow{color:var(--pink)}
-.dipl h2{max-width:16em}
-.dipl .lead{color:inherit;opacity:.82;margin-top:18px}
-.dstats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px;padding-top:18px;border-top:1.5px solid var(--pink)}
-.dstats b{display:block;font:500 2.1rem/1 var(--head);letter-spacing:-.03em}
-.dstats span{font-size:.8rem;opacity:.8}
-.dport{margin-top:26px;padding-left:14px;border-left:2px solid var(--pink);font-size:.98rem}
-.ddoc{margin-top:16px;font-size:.95rem}.ddoc span{font-size:.84rem;opacity:.8}
-.dprice{margin-top:30px;padding:22px 22px 6px;border:1.5px solid var(--pink)}
-.dp-t{font:600 .74rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
-.dp-m{margin-top:6px}.dp-m b{font:500 2.3rem/1 var(--head);letter-spacing:-.03em}.dp-m span{opacity:.8;font-size:.9rem}.dp-u{display:block;margin-top:4px}
-.dp-v{margin-top:10px;font-size:.92rem}.dp-v span{opacity:.8}
-.dipl .dcd div{background:rgba(255,255,255,.1)}.dipl .dcd b{color:inherit}.dipl .dcd span{color:inherit;opacity:.8}
-.dipl .row{margin-top:24px}
-.presale{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-top:30px;font-size:.92rem}
-.presale b{font:500 1.6rem var(--head);letter-spacing:-.02em}
-.presale span{opacity:.8}
-.dipl .btn{background:var(--pink);border-color:var(--pink);color:#241C1F}
-.dipl .btn:hover,.dipl .btn:focus-visible{background:var(--on-deep);border-color:var(--on-deep);color:var(--bg)}
-.dipl .btn.o{background:transparent;color:var(--on-deep);border-color:var(--on-deep)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .dipl{background:#3A0A10;color:#F5EDEF}}
-:root[data-theme="dark"] .dipl{background:#3A0A10;color:#F5EDEF}
-@media(max-width:900px){.dipl .w{grid-template-columns:1fr}.dipl .ph{min-height:260px}.dipl .in{padding-block:56px;padding-left:max(20px,env(safe-area-inset-left,0px))}.dstats{grid-template-columns:repeat(2,1fr)}}
-
-/* catalogo */
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
-.chip{background:transparent;border:1.5px solid var(--line);color:var(--ink);font:500 .86rem var(--body);padding:8px 16px;border-radius:40px;cursor:pointer}
-.chip:hover{border-color:var(--pink)}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);padding:24px;min-width:0;position:relative}
-.card .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:22px}
-.card .fmt{display:flex;align-items:center;gap:8px;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.card .fmt i{width:10px;height:10px;border-radius:50%;display:block}
-.card h3{font-size:1.18rem;line-height:1.2;margin-bottom:10px}
-.card p{font-size:.92rem;color:var(--mut)}
-.card .meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.82rem;color:var(--mut);margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
-.card .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:20px}
-.card .cost{font:500 1.1rem var(--head)}
-.card .cost.free{color:var(--sage)}
-.card a.go{font-weight:600;font-size:.86rem;color:var(--crim);text-decoration:none}
-.card a.go:hover{text-decoration:underline;text-underline-offset:3px}
-.card.star{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
-.card.star p,.card.star .meta,.card.star .fmt{color:inherit;opacity:.82}
-.card.star .meta{border-color:rgba(236,150,172,.4)}
-.card.star a.go{color:var(--pink)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .card.star{background:#3A0A10;color:#F5EDEF;border-color:#3A0A10}}
-:root[data-theme="dark"] .card.star{background:#3A0A10;color:#F5EDEF;border-color:#3A0A10}
-.free-tag{color:var(--sage);background:var(--sage2);border-color:var(--sage2)}
-.soon{color:var(--crim)}
-.card[hidden]{display:none}
-
-
-/* agenda + carrusel */
-.agwrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
-@media(max-width:900px){.agwrap{grid-template-columns:1fr;gap:32px}.carw{order:-1}}
-.ag{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
-.ag li{border-bottom:1px solid var(--line)}
-.agi{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:76px 1fr;gap:16px;padding:16px 10px 16px 0;align-items:center;transition:background .2s}
-.agi:hover{background:var(--bg2)}.agi:focus-visible{outline:2px solid var(--crim);outline-offset:2px}
-.agi.on{background:var(--bg2);box-shadow:inset 3px 0 0 var(--crim);padding-left:10px}
-.ag .milestone{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:14px 0;align-items:center;opacity:.85}
-.ag .date{font-variant-numeric:tabular-nums}
-.ag .date b{display:block;font:500 2rem/1 var(--head);letter-spacing:-.04em;color:var(--deep)}
-.ag .date span{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.ag .milestone .date b{color:var(--mut)}
-.agt{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
-.agt small{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--crim)}
-.agt strong{font:600 1rem/1.3 var(--head)}
-.agt a{font-size:.84rem;font-weight:600;color:var(--crim);text-decoration:none}
-.carw{min-width:0}
-.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:none;outline:none}
-.car::-webkit-scrollbar{display:none}
-.jc{flex:0 0 100%;scroll-snap-align:start;background:var(--card);border:1.5px solid var(--ink);padding:28px;display:flex;flex-direction:column;min-width:0}
-.jc.first{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .jc.first{background:#3A0A10;color:#F5EDEF;border-color:#3A0A10}}
-:root[data-theme="dark"] .jc.first{background:#3A0A10;color:#F5EDEF;border-color:#3A0A10}
-.jtop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
-.jn{font:300 clamp(4rem,9vw,6rem)/.85 var(--head);letter-spacing:-.05em;color:var(--pink)}
-.jd{text-align:right;font-size:.86rem;font-weight:600;line-height:1.5}
-.jmod{font-size:.76rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--crim)}
-.jc.first .jmod{color:var(--pink)}
-.jc h3{font-size:clamp(1.35rem,2.6vw,1.75rem);font-weight:500;letter-spacing:-.02em;margin:8px 0 20px;line-height:1.15}
-.jtemas{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.jc.first .jtemas,.jc.first .jtemas li{border-color:rgba(236,150,172,.4)}
-.jtemas li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.94rem;line-height:1.4}
-.jtemas i{font-style:normal;font-size:.8rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--mut);padding-top:2px}
-.jc.first .jtemas i{color:inherit;opacity:.7}
-.jtemas li.cl{font-size:.86rem;opacity:.8}
-.jfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:22px}
-.jc .cost{font:500 1.05rem var(--head)}
-.jc.first .cost.free{color:var(--pink)}
-.jc.first .btn{background:var(--pink);border-color:var(--pink);color:#241C1F}
-.jc.first .btn:hover,.jc.first .btn:focus-visible{background:var(--on-deep);border-color:var(--on-deep);color:var(--bg)}
-.carnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
-.cb{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:1.1rem;cursor:pointer}
-.cb:hover:not(:disabled){background:var(--ink);color:var(--bg)}.cb:disabled{opacity:.3;cursor:default}
-.dots{display:flex;gap:8px}
-.dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer;transition:width .25s}
-.dots button.on{background:var(--crim);width:28px;border-radius:6px}
-/* recursos */
-.res{background:var(--sage2)}
-.res .eyebrow{color:var(--sage)}
-.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:2px;background:color-mix(in srgb,var(--sage) 25%,transparent);border:2px solid color-mix(in srgb,var(--sage) 25%,transparent)}
-.rgrid a{display:flex;flex-direction:column;gap:10px;background:var(--sage2);padding:24px;text-decoration:none;min-width:0}
-.rgrid a:hover{background:var(--bg)}
-.rgrid small{font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--sage)}
-.rgrid h3{font-size:1.08rem;line-height:1.25}
-.rgrid span{margin-top:auto;font-size:.84rem;font-weight:600;color:var(--sage)}
-
-/* divulgación */
-.posts{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
-@media(max-width:900px){.posts{grid-template-columns:1fr}}
-.post{min-width:0;text-decoration:none;display:flex;flex-direction:column;gap:12px}
-.post .ph{aspect-ratio:4/3;background:var(--bg2) center/cover;max-width:100%}
-.post:first-child .ph{aspect-ratio:5/4}
-.post small{font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--crim)}
-.post h3{font-size:1.2rem;line-height:1.22}
-.post:first-child h3{font-size:1.5rem}
-.post p{font-size:.92rem;color:var(--mut)}
-.post:hover h3{color:var(--crim)}
-
-/* nosotras */
-.us{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-@media(max-width:860px){.us{grid-template-columns:1fr}}
-.us .ph{aspect-ratio:4/5;background:var(--bg2) center/cover;max-width:420px;width:100%}
-.us blockquote{margin:0 0 20px;font:500 clamp(1.3rem,2.6vw,1.75rem)/1.3 var(--head);letter-spacing:-.015em;color:var(--deep)}
-.us .who{font-weight:600}.us .who span{display:block;font-weight:400;color:var(--mut);font-size:.92rem}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px;margin-top:44px;border-top:1.5px solid var(--ink)}
-.pillars div{padding-top:18px}
-.pillars small{font-size:.74rem;font-weight:600;letter-spacing:.08em;color:var(--crim)}
-.pillars h4{font-size:1.08rem;margin:6px 0 8px;line-height:1.2}
-.pillars p{font-size:.88rem;color:var(--mut)}
-@media(max-width:700px){.pillars{grid-template-columns:1fr;gap:20px}}
-.team{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.team span{border:1.5px solid var(--line);padding:8px 14px;font-size:.86rem;border-radius:2px}
-.team b{color:var(--crim);font-family:var(--head);margin-right:6px}
-
+:root{--ink:#2A2224;--mut:#7A6E71;--line:#ECE4E2;--sand:#EBDDD8;--rose:#F7EEEB;--deep:#640D14;--f:'Helvetica Neue',Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+html,body{margin:0;background:#fff;color:var(--ink);font-family:var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1320px;margin:0 auto;padding:0 28px}
+.k{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin:0 0 14px}
+.h2{margin:0;font-weight:300;font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:.1em;text-transform:uppercase}
+.lead{max-width:560px;margin:14px auto 0;font-size:.92rem;line-height:1.75;color:var(--mut)}
+.sh{text-align:center;margin-bottom:44px}
+.b{display:inline-block;border:1px solid var(--ink);padding:11px 18px;font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;transition:.2s}
+.b:hover{background:var(--ink);color:#fff}
+.b.f{background:var(--deep);border-color:var(--deep);color:#fff}.b.f:hover{background:var(--ink);border-color:var(--ink)}
+.lk{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:3px}
+.sp{margin-top:120px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* menú */
+header{position:sticky;top:0;z-index:9;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nv{max-width:1320px;margin:0 auto;padding:16px 28px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.lg{display:flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.3em;font-weight:600}.lg img{width:26px;height:26px}
+nav{display:flex;gap:28px;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase}
+nav a{padding-bottom:3px;border-bottom:1px solid transparent}nav a:hover{border-color:var(--ink)}
+.ic{justify-self:end;display:flex;gap:18px;align-items:center;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase}
+/* portada */
+.hd{text-align:center;padding:70px 24px 44px}
+.hd .t1{margin:0;font-weight:600;font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:.24em;padding-left:.24em}
+.hd .t2{margin:8px 0 0;font-weight:300;font-size:clamp(.9rem,1.4vw,1.05rem);letter-spacing:.42em;padding-left:.42em;text-transform:uppercase;color:var(--deep)}
+.hd .row{display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{position:relative;aspect-ratio:3/4;overflow:hidden;background:#eee}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}.tile:hover img{transform:scale(1.04)}
+.tile:after{content:"";position:absolute;inset:0;background:rgba(30,15,18,.26)}
+.tile span{position:absolute;z-index:1;left:0;right:0;bottom:45%;text-align:center;color:#fff;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase}
+.tile span:after{content:" →"}
+.tile small{position:absolute;z-index:1;left:0;right:0;bottom:38%;text-align:center;color:rgba(255,255,255,.85);font-size:.66rem;letter-spacing:.12em}
+/* diplomado destacado en burdeo */
+.dp{display:grid;grid-template-columns:1.1fr 1fr;background:#640D14}
+.dp .ph{aspect-ratio:4/5;overflow:hidden}.dp .ph img{width:100%;height:100%;object-fit:cover}
+.dp .tx{padding:60px clamp(28px,5vw,72px);display:flex;flex-direction:column;justify-content:center;color:#fff}
+.dp h2{margin:0;font-weight:300;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.25}
+.dp p{color:rgba(255,255,255,.8);font-size:.92rem;line-height:1.75;margin:16px 0 0}
+.dp p.dr{font-size:.7rem;font-style:italic;letter-spacing:.14em;text-transform:uppercase;color:#F2B6C6;margin-top:12px}
+.st{display:grid;grid-template-columns:repeat(4,1fr);margin:32px 0 0;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22)}
+.st div{padding:18px 6px;text-align:center;border-left:1px solid rgba(255,255,255,.22)}.st div:first-child{border-left:0}
+.st b{display:block;font-weight:300;font-size:1.5rem}.st small{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.pr{margin-top:28px;font-size:.82rem}.pr s{color:rgba(255,255,255,.55);margin-right:8px}.pr b{font-weight:600;font-size:1.05rem}.pr small{display:block;margin-top:4px;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:#F2B6C6}
+.dp .row{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.dp .b{border-color:#fff;color:#fff}.dp .b:hover{background:#fff;color:#640D14}
+.dp .b.f{background:#F6C9D5;border-color:#F6C9D5;color:#640D14}.dp .b.f:hover{background:#fff;border-color:#fff}
+/* jornadas */
+.jr{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.jr article{padding:34px 26px;border-left:1px solid var(--line);display:flex;flex-direction:column;text-align:center;align-items:center}
+.jr article:first-child{border-left:0}
+.jr .d{font-weight:300;font-size:2rem;letter-spacing:.06em}.jr .m{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+.jr h3{margin:22px 0 6px;font-weight:400;font-size:.86rem;line-height:1.5;flex:1}.jr .tp{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--deep);margin-bottom:6px}
+.jr .b{margin-top:18px}
+.jr article.on{background:var(--rose)}
+.jr article.on .d{font-weight:700;color:#B0173D}
+.jr article.on .tp{color:#B0173D;font-weight:600}
+.jr article.past{opacity:.55}.jr article.past s{text-decoration-thickness:1px}
+.jr .done{margin-top:18px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.nt{text-align:center;margin-top:18px;font-size:.78rem;color:var(--mut)}
+/* franja jornada */
+.jb{margin:0 0 56px;border:1px solid var(--line)}
+.jb-img{display:block;overflow:hidden}.jb-img img{width:100%;height:auto;transition:transform 1.2s ease}.jb-img:hover img{transform:scale(1.02)}
+.jb-bar{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;padding:26px 30px;background:var(--rose)}
+.jb-k{margin:0;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#B0173D;font-weight:600}
+.jb-t{margin:8px 0 0;font-size:1.05rem;font-weight:600}
+.jb-s{margin:6px 0 0;max-width:640px;font-size:.88rem;line-height:1.6;color:var(--mut)}
+@media(max-width:600px){.jb-bar{padding:22px 18px}.jb-bar .b{width:100%;text-align:center}}
+/* propuesta */
+.ed{display:grid;grid-template-columns:1fr 1.5fr;gap:56px;align-items:center}
+.ed h2{margin:0;font-weight:300;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.3}
+.ed p{color:var(--mut);font-size:.92rem;line-height:1.75}
+.ed .ph{aspect-ratio:16/10;overflow:hidden}.ed .ph img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.words{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.pl{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--line)}
+.pl div{padding:34px 30px 0;border-left:1px solid var(--line)}.pl div:first-child{border-left:0;padding-left:0}
+.pl small{font-size:.62rem;letter-spacing:.2em;color:var(--mut)}.pl h3{margin:12px 0 8px;font-weight:400;font-size:1.08rem;line-height:1.4}.pl p{margin:0;color:var(--mut);font-size:.86rem;line-height:1.7}
+/* marcela */
+.mc{display:grid;grid-template-columns:1fr 1.1fr;background:var(--rose)}
+.mc .ph{aspect-ratio:1;overflow:hidden}.mc .ph img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.mc .tx{padding:60px clamp(28px,5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.mc blockquote{margin:0;font-weight:300;font-size:clamp(1.15rem,1.9vw,1.45rem);line-height:1.55}
+.mc .n{margin-top:22px;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase}.mc .n span{display:block;color:var(--mut);margin-top:4px;letter-spacing:.12em}
+.mc p{color:var(--mut);font-size:.88rem;line-height:1.75;margin:18px 0 0}
 /* comunidad */
-.comm{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-@media(max-width:860px){.comm{grid-template-columns:1fr}}
-.comm .ph{aspect-ratio:3/2;background:center/cover;max-width:100%}
-.countries{display:flex;flex-wrap:wrap;gap:6px 14px;margin:20px 0 34px;color:var(--mut);font-size:.95rem}
-.countries span:not(:last-child)::after{content:"·";margin-left:14px;color:var(--pink)}
-.testi{border-left:3px solid var(--pink);padding-left:22px}
-.testi p{font:500 1.15rem/1.45 var(--head);letter-spacing:-.01em}
-.testi cite{display:block;margin-top:12px;font-style:normal;font-size:.88rem;color:var(--mut)}
-.testi cite b{color:var(--ink)}
-
-/* newsletter */
-.nl{background:var(--pink);color:#241C1F}
-.nl .w{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;align-items:center}
-@media(max-width:860px){.nl .w{grid-template-columns:1fr}}
-.nl .eyebrow{color:#640D14}
-.nl p{color:#3f2a30;margin-top:14px}
-.nl form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.nl label{font-size:.78rem;font-weight:600;letter-spacing:.04em;display:grid;gap:6px}
-.nl input,.nl select{font:inherit;font-size:.95rem;padding:13px 14px;border:1.5px solid #241C1F;background:#FFF6F8;color:#241C1F;border-radius:2px;width:100%;min-width:0}
-.nl .full{grid-column:1/-1}
-.nl fieldset{border:0;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.86rem}
-.nl fieldset legend{font-size:.78rem;font-weight:600;margin-bottom:6px;padding:0}
-.nl fieldset label{display:flex;gap:6px;align-items:center;font-weight:500;letter-spacing:0;font-size:.88rem}
-.nl fieldset input{width:auto;accent-color:#640D14}
-.nl button{background:#640D14;color:#fff;border-color:#640D14}
-.nl button:hover,.nl button:focus-visible{background:#241C1F;border-color:#241C1F;color:#fff}
-.nl .ok{grid-column:1/-1;background:#FFF6F8;border:1.5px solid #241C1F;padding:16px;font-weight:500}
-@media(max-width:520px){.nl form{grid-template-columns:1fr}}
-
-footer{background:var(--bg2);padding-block:64px 32px;font-size:.9rem}
-.fgrid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:36px}
-@media(max-width:820px){.fgrid{grid-template-columns:1fr 1fr}}
-footer h4{font:600 .76rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-footer a{text-decoration:none}footer a:hover{color:var(--crim)}
-footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:.8rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.sel{user-select:all}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-
-/* v3 */
-.hero h1{font-size:clamp(2.6rem,6.4vw,4.8rem)}
-.hero .tagline{font:500 clamp(1.1rem,2vw,1.35rem)/1.35 var(--head);color:var(--deep);margin-top:18px;letter-spacing:-.01em}
-.prop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
-@media(max-width:860px){.prop{grid-template-columns:1fr;gap:36px}}
-.prop .ill{background:var(--bg2);aspect-ratio:1/1;max-width:100%;overflow:hidden;border-radius:2px}
-.prop .ill img{width:100%;height:100%;object-fit:cover;display:block}
-
-
-.mirada{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:28px 0 0}
-.mirada li{border:1.5px solid var(--deep);color:var(--deep);padding:6px 14px;font-size:.86rem;font-weight:500;border-radius:2px}
-.pillars{margin-top:56px}
-.pillars p{font-size:.92rem}
-.verbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;list-style:none;padding:0;margin:40px 0 0;font:500 clamp(1rem,1.8vw,1.2rem) var(--head);color:var(--mut)}
-.verbs li:not(:last-child)::after{content:"→";margin-left:10px;color:var(--pink)}
-.verbs li:last-child{color:var(--crim)}
-.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
-.sc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);padding:24px;min-width:0}
-.sc .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:20px;flex-wrap:wrap}
-.sc .fmt{display:flex;align-items:center;gap:8px;font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.sc .fmt i{width:10px;height:10px;border-radius:50%;display:block}
-.sc h3{font-size:1.2rem;line-height:1.22;margin-bottom:10px}
-.sc p{font-size:.92rem;color:var(--mut)}
-.sc .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:22px;border-top:1px solid var(--line);margin-top:auto}
-.sc .foot{margin-top:22px}
-.sc .cost{font:500 1.2rem var(--head);font-variant-numeric:tabular-nums}
-.sc .cost small{font-size:.7rem;font-weight:600;color:var(--mut)}
-.sc .cost em{font-style:normal;font-size:.85rem;color:var(--mut)}
-.sc.soon{background:var(--bg2);border-style:dashed}
-.post{display:flex;flex-direction:column;gap:12px}.post .pl{display:flex;flex-direction:column;gap:12px;text-decoration:none}
-.post .pl:hover h3{color:var(--crim)}
-.share{align-self:flex-start;background:none;border:0;border-bottom:1.5px solid var(--pink);padding:2px 0;font:600 .8rem var(--body);color:var(--ink);cursor:pointer}
-.share:hover{color:var(--crim)}
-.jfor{font-size:.86rem;opacity:.75;margin:-10px 0 16px}
-[hidden]{display:none!important}
-.dl .rgrid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.jinfo{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:-24px 0 40px}
-.jinfo li{background:var(--card);border:1px solid var(--line);padding:7px 14px;font-size:.86rem;font-weight:500;border-radius:40px}
-.jinfo li:first-child{background:var(--sage2);color:var(--sage);border-color:var(--sage2);font-weight:600}
-.jdesc{font-size:.95rem;line-height:1.55;opacity:.85;margin:-6px 0 20px}
-.jtemas i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--pink);color:var(--crim);font-size:.78rem;padding:0}
-.jc.first .jtemas i{color:var(--pink);opacity:1}
-.jtemas li{grid-template-columns:26px 1fr;align-items:center}
-.ag .soonj{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:16px 0;align-items:center;border-bottom:1px dashed var(--line);cursor:default}
-.ag .soonj .date b{color:var(--mut);font-size:1.6rem}
-.ag .soonj strong{color:var(--mut)}
-.ag .soonj small{color:var(--mut)}
-.modal .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:480px){.modal .two{grid-template-columns:1fr}}
-.modal .rad{border:0;padding:0;margin:0;display:flex;gap:18px;flex-wrap:wrap}
-.modal .rad legend{font-size:.78rem;font-weight:600;letter-spacing:.04em;margin-bottom:8px;padding:0;width:100%}
-.modal .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;font-size:.92rem;font-weight:500;letter-spacing:0}
-.modal .rad input{width:auto;accent-color:var(--crim)}
-.soon-tag{color:var(--mut);border-color:var(--line)}
-.ag li.is-soon .date b{color:var(--mut)}
-.jc.later{border-style:dashed;border-color:var(--mut)}
-.jc.later .jn{color:var(--line)}
-.jc .cost.soonc{color:var(--mut);font-size:.95rem}
-.next .cdl{margin:16px 0 0;font:600 .78rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--crim)}
-.next .cdl+.cd{margin-top:8px}
-.paid-tag{color:var(--crim);border-color:var(--pink)}
-.jc.prac{border-color:var(--sage);box-shadow:inset 0 6px 0 var(--sage)}
-.jc.prac .jn{color:var(--sage2)}
-.jc.prac .jmod{color:var(--sage)}
-.jinc{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:16px 0 0}
-.jinc li{background:var(--sage2);color:var(--sage);font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:2px}
-.jexcl{font-size:.82rem;color:var(--mut);margin-top:10px}
-.jc .cost .price{font:500 1.5rem var(--head);letter-spacing:-.02em;color:var(--ink)}
-.jc .cost small{display:block;font:600 .78rem var(--body);color:var(--sage);margin-top:4px}
-.ag li.is-prac{border-bottom-color:var(--sage2)}
-.ag li.is-prac .agi{background:var(--sage2);box-shadow:inset 3px 0 0 var(--sage);padding-left:10px}
-.ag li.is-prac .agi:hover,.ag li.is-prac .agi.on{background:var(--sage2);box-shadow:inset 6px 0 0 var(--sage)}
-.ag li.is-prac .date b,.ag li.is-prac .agt small{color:var(--sage)}
-.ag li.is-prac .date span{color:var(--sage);opacity:.8}
-.ag li.is-prac .paid-tag{color:#fff;background:var(--sage);border-color:var(--sage)}
-.clead{color:var(--mut);margin-top:18px}
-.thead{margin-top:64px;padding-top:28px;border-top:1.5px solid var(--ink)}.thead .eyebrow{margin-bottom:8px}.thead h3{font-size:clamp(1.3rem,2.4vw,1.7rem);font-weight:500}
-.testis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
-.testis blockquote:before{content:"\201C";display:block;font:500 3rem/.6 var(--head);color:var(--pink);margin-bottom:10px}
-@media(max-width:860px){.testis{grid-template-columns:1fr;gap:24px}}
-.testis .testi{margin:0;display:flex;flex-direction:column;gap:14px}
-.testis blockquote{margin:0;font:500 1.05rem/1.5 var(--head);letter-spacing:-.01em}
-.testis figcaption{margin-top:auto;font-size:.86rem;color:var(--mut)}
-.testis figcaption b{display:block;color:var(--ink);font-weight:600}
-.tact{display:inline-block;font:600 .7rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--crim);margin-bottom:6px}
-.tdoc{display:block;font-size:.78rem;font-weight:500;opacity:.7;margin-top:3px;font-style:normal}
-.dl{margin-top:64px}.dl>h3{font-size:1.1rem;margin-bottom:16px;padding-bottom:12px;border-bottom:1.5px solid var(--ink)}
-.dl .rgrid{background:var(--line);border-color:var(--line)}.dl .rgrid a{background:var(--sage2)}.dl .rgrid a:hover{background:var(--bg2)}
-.sc.soon h3{color:var(--mut)}
-.sinfo{display:flex;flex-wrap:wrap;gap:8px 28px;margin:-24px 0 36px;font-size:.9rem;color:var(--mut)}
-.sinfo b{color:var(--ink)}
-.dipl .in .lead{max-width:52ch}
-.dnote{font-size:.85rem;opacity:.75;margin-top:22px}
-/* modal */
-.mod-bg{position:fixed;inset:0;z-index:50;background:rgba(36,28,31,.55);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));overflow-y:auto}
-.modal{background:var(--bg);color:var(--ink);width:min(520px,100%);padding:30px;border-top:6px solid var(--pink);position:relative;max-height:100%;overflow-y:auto}
-.modal h3{font-size:1.4rem;font-weight:500;margin:6px 0 4px;padding-right:30px}
-.modal .msub{color:var(--mut);font-size:.9rem;margin-bottom:20px}
-.modal .x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-size:1.1rem;cursor:pointer}
-.modal form{display:grid;gap:12px}
-.modal label{display:grid;gap:6px;font-size:.78rem;font-weight:600;letter-spacing:.04em}
-.modal input,.modal select{font:inherit;font-size:.95rem;padding:12px 14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:2px;width:100%;min-width:0}
-.modal input:focus,.modal select:focus{border-color:var(--crim);outline:none}
-.modal .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;letter-spacing:0;font-size:.84rem;color:var(--mut)}
-.modal .chk input{width:auto;margin-top:3px;accent-color:var(--crim)}
-.modal .msg{background:var(--bg2);padding:14px;font-size:.92rem}
-.nl h2{font-size:clamp(2.2rem,5vw,3.4rem)}
-.nl form{grid-template-columns:1fr 1fr auto;align-items:end}
-@media(max-width:700px){.nl form{grid-template-columns:1fr}}
-
-/* jornadas v2 */
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;border-top:1.5px solid var(--ink);margin-bottom:56px}
-.why>div{padding-top:22px}
-.why small{font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--crim)}
-.why h3{font-size:1.2rem;line-height:1.25;margin:8px 0 8px}
-.why p{font-size:.94rem;color:var(--mut)}
-@media(max-width:860px){.why{grid-template-columns:1fr;gap:22px}}
-.jfeat{border:1.5px solid var(--deep);background:var(--card);scroll-margin-top:90px}
-@media(max-width:900px){.jfeat{grid-template-columns:1fr}}
-.jf-main{background:var(--deep);color:#fff;padding:clamp(26px,4vw,52px);min-width:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
-@media(max-width:860px){.jf-main{grid-template-columns:1fr}}
-.jf-r{padding-top:6px}
-.jf-r .jf-lab{display:block;margin-bottom:12px}
-.jf-r .jf-part{margin-top:28px}
-.pslots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.pslot{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
-.pimg{width:100%;max-width:110px;aspect-ratio:1/1;border-radius:50%;border:1.5px dashed rgba(236,150,172,.7);display:grid;place-items:center;color:rgba(236,150,172,.85);background:rgba(255,255,255,.04)}
-.pname{font-size:.8rem;opacity:.7}
-.j2f{margin-top:20px;border-color:var(--ink)}
-.j2f .jf-main{background:var(--card);color:var(--ink)}
-.j2f .jf-main h3{color:var(--ink)}
-.j2f .jf-lab{color:var(--crim)}
-.j2f .jf-desc{opacity:1;color:var(--mut)}
-.j2f .jf-tag{background:var(--bg2);color:var(--deep)}
-.j2f .jtemas,.j2f .jtemas li{border-color:var(--line)}
-.j2f .jtemas i{color:var(--crim)}
-.j2f .jf-main .btn{background:var(--pink);border-color:var(--pink);color:#241C1F}
-.j2f .jf-main .btn:hover,.j2f .jf-main .btn:focus-visible{background:var(--deep);border-color:var(--deep);color:#fff}
-.j2f .jf-cta span{color:var(--mut);opacity:1}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .jf-main{background:#3A0A10}}
-:root[data-theme="dark"] .jf-main{background:#3A0A10}
-.jf-tag{display:inline-block;background:var(--pink);color:#241C1F;font:600 .74rem var(--body);letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:2px}
-.jf-date{display:flex;align-items:center;gap:18px;margin:26px 0 22px}
-.jf-date b{font:300 clamp(4rem,8vw,5.6rem)/.85 var(--head);letter-spacing:-.05em;color:var(--pink)}
-.jf-date span{font-size:.92rem;line-height:1.5;opacity:.9}
-.jf-lab{font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--pink)}
-.jf-main h3{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:500;letter-spacing:-.02em;margin:8px 0 14px;color:#fff}
-.jf-desc{font-size:.98rem;line-height:1.6;opacity:.85;margin-bottom:22px}
-.jf-main .jtemas,.jf-main .jtemas li{border-color:rgba(236,150,172,.4)}
-.jf-main .jtemas i{color:var(--pink)}
-.jf-cta{display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap;margin-top:26px}
-.jf-cta span{font-size:.85rem;opacity:.8}
-.jf-main .btn{background:var(--pink);border-color:var(--pink);color:#241C1F}
-.jf-main .btn:hover,.jf-main .btn:focus-visible{background:#fff;border-color:#fff;color:#640D14}
-.jf-mod{padding:clamp(26px,4vw,44px);background:var(--bg2);display:flex;flex-direction:column;min-width:0}
-.jf-mod small{font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
-.jf-mod h4{font:500 clamp(1.5rem,2.6vw,1.9rem)/1.1 var(--head);letter-spacing:-.02em;margin:6px 0 6px;color:var(--crim)}
-.jf-mname{font:600 1.02rem/1.35 var(--head)}
-.jf-mname span{font-weight:500;color:var(--mut)}
-.jf-into{font-size:.9rem;color:var(--mut);margin:22px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
-.jf-mod ul{list-style:none;margin:0;padding:0}
-.jf-mod li{position:relative;padding:8px 0 8px 22px;font-size:.92rem;line-height:1.45;border-bottom:1px solid var(--line)}
-.jf-mod li:before{content:"";position:absolute;left:0;top:17px;width:10px;height:2px;background:var(--pink)}
-.jf-link{margin-top:22px;align-self:flex-start;font-weight:600;font-size:.9rem;color:var(--crim);text-decoration:none;border-bottom:1.5px solid var(--pink);padding-bottom:2px}
-.jf-link:hover{color:var(--deep)}
-.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 40px;flex-wrap:wrap;margin:72px 0 24px;padding-top:22px;border-top:1.5px solid var(--ink)}
-.rhead h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:500;letter-spacing:-.02em}
-.rhead p{color:var(--mut);font-size:.95rem}
-.route{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
-.rr{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:18px 24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
-.rdate{display:flex;flex-direction:column;font-variant-numeric:tabular-nums}
-.rdate b{font:500 2.1rem/1 var(--head);letter-spacing:-.04em;color:var(--deep)}
-.rdate span{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:3px}
-.rr.later .rdate b{color:var(--mut)}
-.rbody{min-width:0}
-.rbody small{font-size:.74rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--crim)}
-.rbody h4{font:500 1.15rem/1.3 var(--head);letter-spacing:-.01em;margin:4px 0 4px}
-.rmod{font-size:.86rem;color:var(--mut)}
-.rmod b{color:var(--ink);font-weight:600}
-.st{font-size:.82rem;font-weight:600;color:var(--mut)}
-.st2{color:var(--crim);text-align:right;display:block;line-height:1.35}
-@media(max-width:640px){.st2{text-align:left}.st2 br{display:none}}
-.route .rimg{list-style:none;padding:28px 0 0;border:0}
-.route .rimg .ph{width:100%;max-width:100%;aspect-ratio:21/8;background:var(--bg2) center 40%/cover;border-radius:2px}
-@media(max-width:640px){.route .rimg .ph{aspect-ratio:4/3}}
-.rr.dip{background:var(--deep);color:#fff;padding:22px 20px;margin-top:14px;border:0}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .rr.dip{background:#3A0A10}}
-:root[data-theme="dark"] .rr.dip{background:#3A0A10}
-.rr.dip .rdate b,.rr.dip small{color:var(--pink)}
-.rr.dip .rdate span,.rr.dip .rmod{color:rgba(255,255,255,.78)}
-.rr.dip .btn{background:var(--pink);border-color:var(--pink);color:#241C1F}
-.rr.dip .btn:hover{background:#fff;border-color:#fff;color:#640D14}
-@media(max-width:640px){.rr{grid-template-columns:62px minmax(0,1fr);align-items:start}.rdate{padding-top:22px}.ract{grid-column:2}.rdate b{font-size:1.7rem}}
-.dipl .dinv{margin-top:14px;opacity:.9;max-width:52ch}.dipl .dstart{font:600 .8rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);opacity:1;margin-top:20px}.us .who span{display:block;margin-top:4px}.us .form{margin-top:16px;font-size:.8rem;line-height:1.5;color:var(--mut)}.us .form small{display:block;font:600 .68rem var(--body);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}.us .form ul{margin:0;padding-left:16px}.us .form li{padding:1px 0}.cmod .btn{width:100%;justify-content:center;margin-top:6px}.cnote{font-size:.8rem;color:var(--mut);margin-top:10px;text-align:center}.calt{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);display:grid;gap:10px}.calt small{font:600 .72rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}.crow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.crow .sel{font-weight:600}.ha{padding-block:clamp(40px,6vw,76px)}
-.ha1{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
-.ha1 h1{font-size:clamp(2.5rem,6vw,4.6rem);margin:14px 0 20px}
-.ha1 .lead{max-width:46ch}
-.hchips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:26px 0 0}
-.hchips li{border:1.5px solid var(--deep);color:var(--deep);font-size:.84rem;font-weight:500;padding:6px 13px;border-radius:2px}
-.ha1 .row{margin-top:30px;align-items:center}
-.ha1 .ph{aspect-ratio:4/5;max-width:100%;background:var(--bg2) center/cover;border-radius:2px}
-.hlnk{font-weight:600;font-size:.9rem;color:var(--crim);text-decoration:none;border-bottom:1.5px solid var(--pink);padding-bottom:2px}
-.hlnk:hover{color:var(--deep)}
-@media(max-width:860px){.ha1{grid-template-columns:1fr;gap:32px}.ha1 .ph{aspect-ratio:16/10}}
-.ha2{background:var(--deep);color:#fff;padding-block:0}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ha2{background:#3A0A10}}
-:root[data-theme="dark"] .ha2{background:#3A0A10}
-.ha2in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px 44px;align-items:center;padding-block:clamp(28px,4vw,44px)}
-.ha2-date{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.5px solid var(--pink);padding:14px 22px;min-width:124px}
-.ha2-date b{font:300 3.8rem/.9 var(--head);color:var(--pink);letter-spacing:-.05em}
-.ha2-date span{font:600 .78rem var(--body);letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
-.ha2 .eyebrow{color:var(--pink);margin-bottom:8px}
-.ha2 h2{font-size:clamp(1.4rem,2.7vw,2rem);color:#fff;margin:0 0 8px}
-.ha2-mid p{opacity:.85;font-size:.96rem}
-.ha2-r{display:flex;flex-direction:column;gap:12px;min-width:270px}
-.ha2-r small{font:600 .72rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
-.ha2 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0;font-variant-numeric:tabular-nums}
-.ha2 .cd div{background:rgba(255,255,255,.08);text-align:center;padding:8px 0 6px}
-.ha2 .cd b{display:block;font:500 1.45rem/1 var(--head);color:#fff}
-.ha2 .cd span{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.ha2 .row{display:flex;gap:12px 16px;align-items:center;flex-wrap:wrap;margin:0}
-.ha2 .hlnk{color:#fff}
-.ha2 .btn{background:var(--pink);border-color:var(--pink);color:#241C1F}
-.ha2 .btn:hover,.ha2 .btn:focus-visible{background:#fff;border-color:#fff;color:#640D14}
-@media(max-width:940px){.ha2in{grid-template-columns:auto minmax(0,1fr)}.ha2-r{grid-column:1/-1;min-width:0}}
-@media(max-width:520px){.ha2in{grid-template-columns:1fr}.ha2-date{flex-direction:row;gap:10px;align-self:start;min-width:0}.ha2-date b{font-size:2.6rem}}
-.picon{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--bg2);color:var(--crim);margin-bottom:6px}.band p{font-size:clamp(1.2rem,2.6vw,1.8rem);text-wrap:balance}.next{width:min(360px,92%)}.next .nx-k{display:block;margin-top:14px;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--crim)}.next h3{margin:4px 0 8px}.next .nx-what{font-size:.86rem;color:var(--mut);line-height:1.5}.nx-facts{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.84rem;font-weight:600}.nx-facts li+li:before{content:"\00B7";margin-right:14px;color:var(--pink)}.nx-cta{display:flex;align-items:center;justify-content:space-between;gap:10px}.nx-cta a{font-size:.84rem;font-weight:600;color:var(--crim);text-decoration:none;border-bottom:1.5px solid var(--pink)}
+.fl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.ts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ts article{padding:40px 30px;border-left:1px solid var(--line)}.ts article:first-child{border-left:0}
+.ts p{margin:0;font-weight:300;font-size:1rem;line-height:1.65}.ts b{display:block;margin-top:20px;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600}.ts small{display:block;margin-top:4px;font-size:.7rem;color:var(--mut)}
+/* charlas */
+.ch{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ch article{position:relative;aspect-ratio:4/5;overflow:hidden}.ch img{width:100%;height:100%;object-fit:cover}
+.ch article:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(25,12,14,.75))}
+.ch div{position:absolute;z-index:1;left:20px;right:20px;bottom:20px;color:#fff}.ch h3{margin:0;font-weight:400;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase}.ch p{margin:8px 0 0;font-size:.8rem;line-height:1.5;color:rgba(255,255,255,.85)}
+.cc{text-align:center;margin-top:30px}
 /* blog */
-.feat{margin-bottom:28px}
-.fl{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--card);border:1.5px solid var(--ink);width:100%}
-.fl:focus-visible{outline:2px solid var(--crim);outline-offset:3px}
-.fl .ph{min-height:340px;background:var(--bg2) center/cover}
-.ft{padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;gap:14px;justify-content:center;min-width:0}
-.ft small{font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--crim)}
-.ft h3{font-size:clamp(1.5rem,2.8vw,2.1rem);font-weight:500;line-height:1.12;letter-spacing:-.02em}
-.ft p{color:var(--mut);font-size:1rem}
-.readm{font-weight:600;font-size:.9rem;color:var(--crim);border-bottom:1.5px solid var(--pink);align-self:flex-start;padding-bottom:2px}
-.fl:hover .readm{color:var(--deep)}
-.fl:hover h3{color:var(--crim)}
-@media(max-width:820px){.fl{grid-template-columns:1fr}.fl .ph{min-height:220px}}
-.posts.ups{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:820px){.posts.ups{grid-template-columns:1fr}}
-.pb{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:12px;width:100%}
-.pb:focus-visible{outline:2px solid var(--crim);outline-offset:3px}
-.pb small{font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--crim)}
-.pb:hover h3{color:var(--crim)}
-.posts.ups .post .ph{aspect-ratio:4/3}
-.posts.ups .post h3{font-size:1.2rem}
-.post.up{opacity:.78}
-.post.up .ph{filter:saturate(.7)}
-.post.up small{color:var(--mut)}
-.post.up h3{font-size:1.08rem}
-.comm .more{display:inline-block;margin-top:22px;font-weight:600;font-size:.92rem;color:var(--crim);text-decoration:none;border-bottom:1.5px solid var(--pink);padding-bottom:2px;background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;font-family:inherit}
-.comm .more:hover{color:var(--deep)}
+.bl{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.bl a{display:block}.bl .ph{aspect-ratio:4/5;overflow:hidden}.bl img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.bl a:hover img{transform:scale(1.04)}
+.bl small{display:block;margin-top:16px;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.bl h3{margin:8px 0 10px;font-weight:400;font-size:.92rem;line-height:1.5}
+/* instagram */
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:30px}.ig img{aspect-ratio:1;width:100%;object-fit:cover}
+/* pie */
+footer{margin-top:120px;border-top:1px solid var(--line)}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding:56px 0 40px}
+.ft h4{margin:0 0 14px;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.ft a.lg{display:flex!important}
+.ft a,.ft p{display:block;margin:0 0 9px;font-size:.82rem;color:var(--mut)}
+.cp{border-top:1px solid var(--line);padding:18px 0;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-align:center}
+@media(max-width:900px){
+ nav{display:none}.nv{grid-template-columns:1fr auto;padding:14px 18px}.ic{grid-column:2}.ic .ig2{display:none}
+ .w{padding:0 18px}.sp{margin-top:80px}
+ .tri{grid-template-columns:1fr}.tile{aspect-ratio:4/3}
+ .dp,.mc{grid-template-columns:1fr}.dp .tx,.mc .tx{padding:36px 22px}
+ .st{grid-template-columns:repeat(2,1fr)}.st div:nth-child(3){border-left:0}.st div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
+ .jr{grid-template-columns:1fr 1fr}.jr article:nth-child(3){border-left:0}.jr article:nth-child(n+3){border-top:1px solid var(--line)}.jr article{padding:26px 14px}
+ .ed{grid-template-columns:1fr;gap:24px}.pl{grid-template-columns:1fr}.pl div{border-left:0;padding:26px 0 0}
+ .ts{grid-template-columns:1fr}.ts article{border-left:0;border-top:1px solid var(--line);padding:30px 0}.ts article:first-child{border-top:0}
+ .ch{grid-template-columns:1fr 1fr}.bl{grid-template-columns:1fr 1fr;gap:22px 14px}
+ .ig{grid-template-columns:repeat(3,1fr)}
+ .ft{grid-template-columns:1fr 1fr}
+ .hd{padding:48px 20px 32px}
+}
+/* lector del blog */
+:root{--bg:#fff;--bg2:#FFF6F8;--pink:#EC96AC;--crim:#B0173D;--sage:#3B4C2E;--sage2:#E7ECE2;--head:var(--f);--body:var(--f)}
 /* lector */
 .rd{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
 .rd-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:max(12px,env(safe-area-inset-top,0px));padding-bottom:12px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
@@ -623,465 +187,134 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);c
 .rd-like svg{color:var(--crim)}
 .rd-like[aria-pressed="true"]{border-color:var(--pink);background:var(--bg2);color:var(--deep)}
 .rd-like[aria-pressed="true"] svg path{fill:var(--crim);stroke:var(--crim)}
-
-.us blockquote em.acc{font-style:normal;color:var(--crim)}
-.rest-in{display:block!important;max-width:900px!important;margin:0 auto}
-.rest-big em{font-style:normal;color:#F6C9D5}
-
-mark.hl{color:inherit;background:linear-gradient(transparent 58%,#F6C9D5 58%,#F6C9D5 92%,transparent 92%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.alt mark.hl{background:linear-gradient(transparent 58%,#F3B8C8 58%,#F3B8C8 92%,transparent 92%)}
-.comm .clead mark.hl{color:var(--ink)}.comm .clead2 mark.hl{color:var(--ink)}
-.rest{background:#640D14!important;color:#fff;text-align:left!important;padding-block:clamp(64px,8vw,104px)!important}
-.rest-in{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,48px);max-width:1000px;margin:0 auto}
-.rest-bar{width:6px;background:#EC96AC}
-.rest-ey{display:block;font:600 .78rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:#EC96AC;margin-bottom:18px}
-.rest .rest-big{margin:0;max-width:none;font:500 clamp(1.5rem,3.2vw,2.35rem)/1.32 var(--head);letter-spacing:-.02em;color:#fff}
-.rest-big mark{background:none;color:#fff;text-decoration:underline;text-decoration-color:#EC96AC;text-decoration-thickness:.2em;text-underline-offset:.14em;text-decoration-skip-ink:none}
-.rest .rest-sm{margin:22px 0 0;max-width:62ch;font:400 clamp(1rem,1.6vw,1.15rem)/1.65 var(--body);color:rgba(255,255,255,.82)}
-@media(max-width:560px){.rest-in{grid-template-columns:1fr}.rest-bar{width:56px;height:5px}}
-
-.rest{background:#EC96AC;padding-block:clamp(56px,8vw,96px);text-align:center}
-.rest p{margin:0 auto;max-width:60ch;font:500 clamp(1.2rem,2.3vw,1.6rem)/1.45 var(--head);letter-spacing:-.01em;color:#640D14}
-.rest p span{display:block;margin-top:14px;font:400 clamp(1rem,1.6vw,1.12rem)/1.6 var(--body);letter-spacing:0;color:#241C1F}
-.comm .clead2{font-size:.9rem;line-height:1.6;color:var(--mut);margin:12px 0 0;max-width:56ch}
-.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px;align-items:stretch}
-.tcard{background:var(--bg2);border-top:3px solid var(--pink);padding:26px 26px 22px;display:flex;flex-direction:column}
-.tcard header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.tav{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#640D14;color:#fff;font:600 .82rem var(--body);letter-spacing:.06em}
-.tcard header b{display:block;font:600 .98rem/1.25 var(--head);color:var(--ink)}
-.tcard header small{display:block;font-size:.8rem;color:var(--mut);margin-top:2px}
-.ttext p{margin:0 0 10px;font-size:.95rem;line-height:1.65;color:var(--ink)}
-.ttext.clamp{max-height:10.5em;overflow:hidden;position:relative}
-.ttext.clamp:after{content:"";position:absolute;inset:auto 0 0;height:3.2em;background:linear-gradient(rgba(255,246,248,0),var(--bg2))}
-.tcard .tbtn{align-self:flex-start;margin-top:auto;padding-top:6px}.tcard .ttext{margin-bottom:6px}
-.tcard .ttext{min-height:10.5em}
-.tcard .tbtn[hidden]{display:inline-block!important;visibility:hidden}
-.tfeat{margin-top:36px}
-@media(max-width:900px){.tgrid{grid-template-columns:1fr}}
-
-.thead h3{max-width:30ch;font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.25}
-.tfeat{margin:32px 0 8px;padding:clamp(28px,4vw,44px) clamp(24px,4vw,48px);background:#640D14;color:#fff;border-left:4px solid #EC96AC}
-.tfeat blockquote{margin:0;font:500 clamp(1.15rem,2.2vw,1.5rem)/1.45 var(--head);letter-spacing:-.01em;max-width:60ch}
-.tfeat blockquote:before{content:"\201C";display:block;font:500 3.4rem/.6 var(--head);color:#EC96AC;margin-bottom:12px}
-.tfeat blockquote span{color:#EC96AC}
-.tfeat figcaption{margin-top:18px;font-size:.88rem;color:rgba(255,255,255,.8)}.tfeat figcaption b{display:block;color:#fff;font-weight:600}
-.testis blockquote p{margin:0 0 10px;font:400 .97rem/1.6 var(--body);letter-spacing:0;color:var(--ink)}
-.tbtn{background:none;border:0;padding:0;margin-top:2px;font:600 .86rem var(--body);color:var(--crim);cursor:pointer;border-bottom:1.5px solid var(--pink)}
-.tbtn:hover,.tbtn:focus-visible{color:var(--deep);outline:none}
-
-footer{padding-bottom:0!important;border-top:1px solid var(--line)}footer .fbar{background:#640D14;color:rgba(255,255,255,.85);margin-top:clamp(36px,5vw,48px)}
-footer .fbar .fine{border:0;margin:0;padding-block:18px;color:inherit}
-footer .fbar .fine a{color:#fff;text-decoration:underline;text-decoration-color:#EC96AC;text-underline-offset:3px}
-
-.ftag b{display:block;font:600 .74rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--deep);margin:4px 0 6px}
-.fsimple .ftag{margin-top:16px}
-
-.fsimple{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;flex-wrap:wrap}
-.fsimple p{margin:10px 0 0;color:var(--mut);font-size:.9rem;max-width:48ch}
-.fcontact{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.92rem}
-.fcontact a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}.fcontact a:hover,.fcontact a:focus-visible{color:var(--crim);border-color:var(--pink)}
-.fcontact li:first-child a{font-weight:600;color:var(--crim)}
-
-.chb{align-items:start}
-.chb-lead{max-width:52ch;color:var(--mut);font-size:1.02rem;line-height:1.65}
-.chb-aud{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:18px}
-.chb-aud li{display:flex;gap:16px;align-items:flex-start}
-.chb-aud b{display:block;font:600 1.02rem var(--head);color:var(--ink);margin-bottom:2px}.chb-aud p{margin:0;color:var(--mut);font-size:.93rem;line-height:1.55}
-.chb-i{flex:none;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--bg);color:var(--crim);border:1.5px solid var(--line)}
-.chb-k{font:600 1.35rem/1.2 var(--head);margin:0 0 20px;color:#fff;letter-spacing:-.01em}
-.chb-r .chb-list li{display:flex;gap:14px;align-items:flex-start}
-.chb-r .chb-i{width:40px;height:40px;background:rgba(236,150,172,.15);border:0;color:#EC96AC}.chb-r .chb-i svg{width:20px;height:20px}
-.chb-note{font-size:.84rem;color:rgba(255,255,255,.75);margin:12px 0 0;text-align:center}
-
-.us .bio{margin-top:10px;font-size:.92rem;line-height:1.6;color:var(--mut)}.us .bio p{margin:0 0 8px;max-width:62ch}
-.mk{padding-block:clamp(48px,7vw,80px);border-top:1px solid var(--line)}
-.mk-h{text-align:center;margin-bottom:28px}.mk-h h2{font-size:clamp(1.5rem,3vw,2rem);margin-top:8px}
-.mk-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:center}
-.mk-grid li{display:grid;place-items:center;height:96px;padding:14px}
-.mk-grid img{max-width:100%;max-height:64px;object-fit:contain;filter:grayscale(1);opacity:.75;transition:.2s}.mk-grid li:hover img{filter:none;opacity:1}
-.mk-slot{border:1.5px dashed var(--line);border-radius:2px}.mk-slot span{font:600 .7rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);opacity:.6}
-@media(max-width:700px){.mk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mk-grid li:last-child:nth-child(odd){grid-column:1/-1}}
-
-.hchips a{color:inherit;text-decoration:none;display:block}.hchips li:has(a):hover,.hchips li:has(a:focus-visible){background:var(--deep);color:#fff}
-.nl-legal{grid-column:1/-1;font-size:.78rem;line-height:1.5;margin:4px 0 0;opacity:.85}.nl-legal a,.rg-legal a{color:inherit;text-decoration:underline}
-.fine a{color:inherit}
-
-.chb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
-.chb h2{margin:10px 0 16px}.chb-l p{max-width:46ch;color:var(--mut)}
-.chb-r{background:#640D14;color:#fff;padding:clamp(24px,4vw,36px);border-top:4px solid #EC96AC}
-.chb-list{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:14px}
-.chb-list li{font-size:.98rem;line-height:1.45;color:rgba(255,255,255,.9);padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.15)}
-.chb-list b{display:block;font:600 .72rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:#EC96AC;margin-bottom:3px}
-.chb-r .btn{background:#EC96AC;border-color:#EC96AC;color:#241C1F;width:100%;justify-content:center}
-.chb-r .btn:hover,.chb-r .btn:focus-visible{background:#fff;border-color:#fff;color:#640D14}
-@media(max-width:860px){.chb{grid-template-columns:1fr}}
-
-.rg select{width:100%;font:400 1rem var(--body);color:#241C1F;background:#fff;border:1.5px solid #EAD7DC;border-radius:2px;padding:13px 36px 13px 14px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#6A5E62 50%),linear-gradient(135deg,#6A5E62 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
-.rg select:focus{border-color:#640D14;outline:none;box-shadow:0 0 0 3px rgba(236,150,172,.35)}
-.rgc .rg-g{max-width:640px}
-.rgc .rg-f-in{border-top:0;padding:0;background:#FFF6F8}
-.rgc .rgc-hd{background:#640D14;color:#fff;padding:clamp(26px,4vw,36px) clamp(24px,4vw,40px) clamp(22px,3vw,28px)}
-.rgc .rgc-hd .rg-k2{color:#EC96AC}.rgc .rgc-hd h1{color:#fff}.rgc .rgc-hd .rg-sub{color:rgba(255,255,255,.85);margin:0}
-.rgc form,.rgc .rg-ok{padding:clamp(22px,4vw,32px) clamp(24px,4vw,40px) clamp(26px,4vw,36px)}
-.rgc .rg-x{color:#fff;z-index:1}.rgc .rg-x:hover,.rgc .rg-x:focus-visible{background:rgba(255,255,255,.15);color:#fff}
-.rgc-s{max-width:none;font:600 .74rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:#B0173D;margin:18px 0 10px;padding-bottom:6px;border-bottom:1px solid #F0D9E0}.rgc form .rgc-s:first-child{margin-top:0}
-.rgc textarea{min-height:120px}
-.rgc .ok-pad{padding:32px}
-
-.rg{position:fixed;inset:0;z-index:100;overflow-y:auto;-webkit-overflow-scrolling:touch;background:rgba(36,28,31,.6);display:flex;align-items:center;justify-content:center;padding:24px 16px;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
-.rg[hidden]{display:none!important}
-.rg-g{width:100%;max-width:540px;margin:auto}
-.rg-f-in{position:relative;background:#fff;border-top:4px solid #EC96AC;box-shadow:0 30px 80px rgba(36,28,31,.3);padding:clamp(28px,5vw,40px);color:#241C1F;text-align:left}
-.rg-x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;background:transparent;color:#6A5E62;font-size:1.7rem;line-height:1;cursor:pointer;border-radius:50%}
-.rg-x:hover,.rg-x:focus-visible{background:#FFF6F8;color:#241C1F;outline:none}
-.rg-k2{font:600 .78rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:#B0173D;margin:0 0 10px}
-.rg h1{font:600 clamp(1.7rem,4vw,2.1rem)/1.08 var(--head);letter-spacing:-.025em;color:#640D14;margin:0 0 10px;padding-right:30px}
-.rg-sub{color:#6A5E62;margin:0 0 18px;font-size:1rem;line-height:1.55}
-.rg .f{margin-bottom:12px}
-.rg label{display:block;font:600 .85rem var(--body);color:#241C1F;margin:0 0 6px}
-.rg input,.rg textarea{width:100%;font:400 1rem/1.4 var(--body);color:#241C1F;background:#fff;border:1.5px solid #EAD7DC;border-radius:2px;padding:13px 14px;appearance:none;-webkit-appearance:none}
-.rg textarea{resize:vertical;min-height:70px;padding:12px 14px}
-.rg input:focus,.rg textarea:focus{border-color:#640D14;outline:none;box-shadow:0 0 0 3px rgba(236,150,172,.35)}
-.rg [aria-invalid="true"]{border-color:#B0173D}
-.rg .opt{font-weight:400;color:#6A5E62}
-.rg .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.rg .err{color:#B0173D;font-size:.88rem;margin:0 0 12px;min-height:1.2em}
-.rg .btn{display:block;width:100%;text-align:center;cursor:pointer;background:#640D14;border:1.5px solid #640D14;color:#fff;padding:17px 24px;font:600 .9rem var(--body);letter-spacing:.06em}
-.rg .btn:hover,.rg .btn:focus-visible{background:#B0173D;border-color:#B0173D;color:#fff}
-.rg .btn[disabled]{opacity:.6;cursor:wait}
-.rg-legal{font-size:.8rem;line-height:1.5;color:#6A5E62;margin:14px 0 0}
-.rg-ok-i{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#EC96AC;color:#640D14;margin-bottom:16px}.rg-ok-i svg{width:28px;height:28px}
-.rg-ok .btn{margin-top:6px}
-.chs{border:0;margin:0 0 18px;padding:0}.chs legend{font:600 .85rem var(--body);color:#241C1F;margin:0 0 8px;padding:0}
-.ch{display:block;margin:0 0 8px;cursor:pointer}.rg .ch{margin:0 0 8px}.ch input{position:absolute;opacity:0;width:1px;height:1px}
-.ch span{display:flex;align-items:center;gap:10px;padding:11px 14px;border:1.5px solid #EAD7DC;border-radius:2px;font:500 .95rem var(--body);color:#241C1F;background:#fff}
-.ch span:before{content:"";flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid #B9A4AA;background:#fff}
-.ch input:checked+span{border-color:#640D14;background:#FFF6F8}
-.ch input:checked+span:before{border-color:#640D14;background:#640D14;box-shadow:inset 0 0 0 3px #fff}
-.ch input:focus-visible+span{outline:2px solid #640D14;outline-offset:2px}
-.ctwo{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
-@media(min-width:561px){.chs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.chs legend{grid-column:1/-1}.rg .ch{margin:0}.ch span{height:100%;padding:10px 12px;font-size:.9rem;line-height:1.3}}
-@media(max-width:560px){.ctwo{grid-template-columns:1fr}}
-@media(max-width:480px){.rg{padding:12px;align-items:flex-start}.rg-f-in{padding:26px 20px 24px}}
-
-.topbar{display:block;background:#640D14;color:#fff;border-bottom:1px solid rgba(255,255,255,.16);text-decoration:none;overflow:hidden;white-space:nowrap}
-.mq-t{display:inline-flex;animation:mq 40s linear infinite}
-.mq-g{display:inline-flex;flex:none}
-.mq-i{display:inline-block;padding:9px 0 9px 10px;font:600 .86rem/1.2 'Inter',system-ui,sans-serif;letter-spacing:.02em}
-.mq-i b{color:#EC96AC;font-weight:800;letter-spacing:.08em}
-.mq-d{color:#EC96AC;margin:0 6px}
-.topbar:hover .mq-t,.topbar:focus-visible .mq-t{animation-play-state:paused}
-.topbar:focus-visible{outline:2px solid #EC96AC;outline-offset:-2px}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:520px){.mq-i{font-size:.8rem;padding:8px 0 8px 8px}.mq-t{animation-duration:32s}}
-@media(prefers-reduced-motion:reduce){.mq-t{animation-duration:60s}}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
-.ha h1.lk{display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1}.lk1{font-weight:800;letter-spacing:.06em;margin-right:-.06em}.lk2{align-self:flex-start;font-size:.37em;font-weight:700;letter-spacing:.2em;margin-top:.45em;color:var(--crim);white-space:nowrap}.lk2 b{font-weight:700}@media(max-width:560px){.ha .row .btn{flex:1 1 100%;text-align:center;justify-content:center}}
-.ha .lead+.lead{margin-top:16px}.ha .l1,.ha .l1 strong{color:var(--deep);opacity:1}.ha .l2{color:var(--ink);opacity:1}.ha .l1{font-size:18px;line-height:1.55}.ha .l1 strong{font-weight:600}.ha .l2{font-size:16px;font-weight:400;line-height:1.65}
-.hq{margin:26px 0 0;max-width:46ch;padding-left:16px;border-left:3px solid var(--pink);color:var(--deep);font-weight:500;line-height:1.55}
-.tkey{margin:0 0 14px;font:600 1rem/1.45 var(--head);color:var(--deep);letter-spacing:-.005em}
-.tav{overflow:hidden;padding:0!important;background:none!important;box-shadow:0 0 0 1px rgba(0,0,0,.08)}.tav svg{display:block;width:100%;height:100%}
-.tloc{display:flex!important;align-items:center;gap:7px}.tflag{flex:none;width:21px;height:14px;border-radius:2px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.12)}.tflag svg{display:block;width:100%;height:100%}
-.jt2 li{align-items:start;padding:16px 0}.jt2 i{margin-top:1px}.jt2 b{display:block;font-weight:500}.jt2 small{display:block;margin-top:5px;font-size:.84rem;line-height:1.55;opacity:.78}
-#j1 .jf-main{grid-template-columns:minmax(0,1.05fr) 230px minmax(0,1fr);gap:28px 44px}
-#j1 .jvid{grid-column:2;grid-row:1;order:0}
-.jvid{position:relative;margin:0;width:230px;aspect-ratio:9/16;background:#3A0A10;overflow:hidden;box-shadow:0 0 0 1px rgba(236,150,172,.45)}
-.jvid video{width:100%;height:100%;object-fit:cover;display:block}
-.jv-play{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(transparent 55%,rgba(40,8,12,.72));cursor:pointer;display:grid;place-items:center;padding:0}
-.jv-play span{width:62px;height:62px;border-radius:50%;background:var(--pink);display:grid;place-items:center;transition:transform .2s}
-.jv-play span:after{content:"";margin-left:5px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #640D14}
-.jv-play:hover span,.jv-play:focus-visible span{transform:scale(1.08)}
-.jvid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;pointer-events:none}
-.jvid.on .jv-play,.jvid.on figcaption{display:none}
-@media(max-width:1100px){#j1 .jf-main{grid-template-columns:minmax(0,1fr) 230px}#j1 .jvid{grid-column:2;grid-row:1/3}#j1 .jf-r{grid-column:1}}
-@media(max-width:860px){#j1 .jf-main{grid-template-columns:1fr}#j1 .jvid{grid-column:auto;grid-row:auto;width:min(100%,300px);justify-self:center}#j1 .jf-r{grid-column:auto}}
-.dline{display:flex;flex-wrap:wrap;gap:6px 0;margin:30px 0 0;padding-top:18px;border-top:1.5px solid var(--pink);font-size:.95rem;font-weight:500}
-.dline span+span:before{content:"|";margin:0 9px;color:var(--pink);font-weight:400}
-@media(max-width:600px){.dline{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.dline span+span:before{content:none}.dline span{padding-left:10px;border-left:2px solid var(--pink)}}
-.dline span:last-child{flex-basis:100%}.dline span:last-child:before{content:none}
-@media(max-width:600px){.dline span:nth-child(n+3){grid-column:1/-1}}
-.dplat{margin-top:10px;font-size:.92rem;opacity:.85}
 .rd-art:not([hidden]){display:grid;grid-template-columns:460px minmax(0,1fr);gap:52px;max-width:1280px;margin:0 auto;padding:48px max(28px,env(safe-area-inset-right,0px)) 0 max(28px,env(safe-area-inset-left,0px));align-items:start}
 .rd-img{display:block;width:100%;height:auto;position:sticky;top:96px}
 .rd-art .rd-in{max-width:720px;margin:0;padding:0 0 90px}
-@media(max-width:900px){.rd-art:not([hidden]){display:block;padding:24px 20px 0}.rd-img{position:static;max-width:100%;width:auto;margin:0 auto 28px}.rd-art .rd-in{padding:0 0 70px}}
-/* Diplomado compacto */
-.dipl .in{padding-block:52px}
-.dipl h2{font-size:clamp(1.6rem,2.6vw,2.15rem)}
-.dipl .dline{margin-top:20px;padding-top:14px}
-.dipl .dplat{margin-top:6px}
-.dipl .dprice{margin-top:20px;padding:16px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 28px;align-items:center}
-.dipl .dprice>.dp-t,.dipl .dprice>.dp-m,.dipl .dprice>.dp-v{grid-column:1}
-.dipl .dprice>.dcd{grid-column:2;grid-row:1/4;margin:0}
-.dipl .dp-m b{font-size:1.95rem}.dipl .dp-u{display:inline;margin:0 0 0 6px}
-.dipl .dp-v{margin-top:6px;font-size:.86rem}
-.dipl .dcd div{padding:7px 0 5px}.dipl .dcd b{font-size:1.2rem}.dipl .dcd span{font-size:.6rem}
-.dipl .row{margin-top:18px}.dipl .dnote{margin-top:10px}
-.dipl .ph{min-height:0}
-@media(max-width:1100px){.dipl .dprice{grid-template-columns:1fr}.dipl .dprice>.dcd{grid-column:1;grid-row:auto;margin-top:12px}}
-@media(max-width:900px){.dipl .in{padding-block:40px}.dipl .ph{min-height:220px}}
-.dipl .dwho{margin:4px 0 12px;font-size:.95rem;font-weight:400;opacity:.9}
-.dipl .dp-t{letter-spacing:.04em}
-.dipl .dp-v{font-size:.78rem;margin-top:4px}
-@media(max-width:600px){.dipl .dp-t{font-size:.7rem}.dipl .dp-v{font-size:.72rem}.dipl .dp-u{font-size:.7rem;margin-left:4px}.dipl .dp-m b{font-size:1.8rem}}
-</style><style>
-.dv{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column}
-.dv[hidden]{display:none!important}
-.dv-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#640D14;color:#fff;padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.dv-bar button{background:#EC96AC;border:0;color:#241C1F;font:600 .82rem var(--body);letter-spacing:.04em;cursor:pointer;padding:10px 18px;border-radius:2px}
-.dv-bar button:hover,.dv-bar button:focus-visible{background:#fff;color:#640D14;outline:2px solid #EC96AC;outline-offset:2px}
-.dv-bar span{font:600 .74rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:#EC96AC}
-.dv iframe{flex:1;width:100%;border:0;background:#fff}
-@media(max-width:520px){.dv-bar span{display:none}}
+.rd-art:not([hidden]){display:block;padding:24px 20px 0}
+.rd-img{position:static;max-width:100%;width:auto;margin:0 auto 28px}
+.rd-art .rd-in{padding:0 0 70px}
+.rd .row{display:flex;gap:12px;flex-wrap:wrap}.rd .btn{display:inline-block;background:var(--deep);border:1px solid var(--deep);color:#fff;padding:11px 18px;font:600 .66rem var(--f);letter-spacing:.18em;text-transform:uppercase;cursor:pointer}.rd .btn:hover{background:var(--ink);border-color:var(--ink)}
+.rd-img{display:block;width:100%;max-height:440px;object-fit:cover}
 </style>
-
-
 </head>
 <body>
-<nav class="nav" aria-label="Principal"><div class="w" style="position:relative">
- <a class="logo" href="#inicio"><img src="img/logo.png" alt="" width="30" height="30"><span>NUTFEM<small>ACADEMIA</small></span></a>
- <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">Menú</button>
- <ul class="links" id="links">
-  <li><a href="#agenda">Jornadas</a></li>
-  <li><a href="#propuesta">Propuesta NUTFEM</a></li>
-  <li><a href="#charlas">Charlas</a></li>
-  <li><a href="#divulgacion">Blog</a></li>
-  <li><a href="https://contacto-nutfem.subscribepage.io/" target="_blank" rel="noopener">Contacto</a></li>
-  <li><a class="dip" href="diplomado.html">Diplomado NUTFEM 2027 <span aria-hidden="true">↗</span></a></li>
- </ul>
-</div></nav>
-
-<header class="ha" id="inicio"><div class="w ha1">
- <div>
-  <h1 class="lk" aria-label="NUTFEM, Nutrición Femenina"><span class="lk1" aria-hidden="true">NUTFEM</span><span class="lk2" aria-hidden="true"><b>N</b>UTRICIÓN <b>F</b>EMENINA</span></h1>
-  <p class="lead l1"><strong>Somos una academia dedicada a la formación y difusión de conocimiento especializado en nutrición femenina, desde una mirada clínica, integrativa, interdisciplinaria y no peso-céntrica.</strong></p>
-  <p class="lead l2">Entendemos la nutrición como un eje articulador y modulador de la salud hormonal de la mujer, que integra el cuerpo y las dimensiones fisiológicas, emocionales, intelectuales, sociales y cíclicas, considerando cada contexto y realidad clínica.</p>
-  <div class="row"><a class="btn" href="#agenda">JORNADAS CLÍNICAS NUTFEM</a><a class="btn o" href="#diplomado">DIPLOMADO NUTFEM 2027</a></div>
- </div>
- <div class="ph" role="img" aria-label="Cuatro mujeres diversas recostadas con las cabezas juntas" style="background-image:url(img/hero.webp)"></div>
+<header><div class="nv">
+ <a class="lg" href="#"><img src="img/logo.png" alt="">NUTFEM</a>
+ <nav><a href="/diplomado">Diplomado</a><a href="#agenda">Jornadas</a><a href="#propuesta">Propuesta</a><a href="#charlas">Charlas</a><a href="#blog">Blog</a><a href="#contacto">Contacto</a></nav>
+ <div class="ic"><a class="ig2" href="https://www.instagram.com/nutfem.academia/" target="_blank" rel="noopener">Instagram</a><a class="b" href="/diplomado">Diplomado 2027</a></div>
 </div></header>
-<section class="ha2" aria-label="Próxima actividad"><div class="w ha2in">
- <div class="ha2-date"><b>16</b><span>Dic 2026</span></div>
- <div class="ha2-mid">
-  <span class="eyebrow">Próxima actividad · Acceso liberado</span>
-  <h2>2.ª Jornada Clínica NUTFEM: Nutrición clínica como eje articulador en salud hormonal</h2>
-  <p>Un encuentro online de actualización clínica para profesionales de la salud. Miércoles 16 de diciembre · 12:00 h Chile · En vivo.</p>
+
+<section class="hd">
+ <p class="t1">NUTFEM</p>
+ <p class="t2">Nutrición femenina</p>
+ <p class="lead">Somos una academia dedicada a la formación y difusión de conocimiento especializado en nutrición femenina, desde una mirada clínica, integrativa, interdisciplinaria y no peso-céntrica.</p>
+ <div class="row"><a class="b f" href="/diplomado">Diplomado NUTFEM 2027</a><a class="b" href="#agenda">Jornadas clínicas</a></div>
+</section>
+<div class="w"><div class="tri">
+ <a class="tile" href="/diplomado"><img src="img/dip-hero-consulta.webp" alt="" style="object-position:68% center"><span>Diplomado 2027</span><small>Abril a septiembre</small></a>
+ <a class="tile" href="#agenda"><img src="img/bordado.webp" alt=""><span>Jornadas clínicas</span><small>Acceso liberado</small></a>
+ <a class="tile" href="#blog"><img src="img/hierro/acuarela.jpg" alt=""><span>Blog</span><small>Divulgación y noticias</small></a>
+</div></div>
+
+<section class="sp" id="propuesta"><div class="w">
+ <div class="ed">
+  <div><p class="k">La propuesta NUTFEM</p><h2>Una academia para pensar la salud hormonal femenina con criterio clínico.</h2>
+  <p>Ciclo, dolor, inflamación, metabolismo y salud mental conviven en cada caso, y la nutrición clínica es el eje que los conecta.</p>
+  <div class="words"><span>Integrativa</span><span>Biopsicosocial</span><span>Perspectiva de género</span><span>No peso-céntrica</span><span>Interdisciplinaria</span></div></div>
+  <div class="ph"><img src="img/field.webp" alt=""></div>
  </div>
- <div class="ha2-r" id="ha2r">
-  <small>Aún estás a tiempo de registrarte</small>
-  <div class="cd" id="cd"><div><b data-u="d">–</b><span>días</span></div><div><b data-u="h">–</b><span>horas</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>seg</span></div></div>
-  <div class="row"><a class="btn" href="https://jornadas-clinicas-nutfem.subscribepage.io" target="_blank" rel="noopener">Regístrate aquí ↗</a><a class="hlnk" href="#j1">Ver detalle</a></div>
- </div>
-</div></section>
-
-
-
-<section id="agenda" class="alt"><div class="w">
- <div class="shead">
-  <div><span class="eyebrow">Jornadas Clínicas NUTFEM</span><h2>Tu primer encuentro con la <span class="kw">formación clínica</span> NUTFEM</h2></div>
-  <p>Espacios de actualización clínica para promover la integración de la salud menstrual en la consulta y profundizar en el rol de la nutrición en la salud hormonal femenina.</p>
- </div>
-
- <div class="jfeat" id="j1">
-  <div class="jf-main">
-   <div class="jf-l">
-    <span class="jf-tag">Próxima jornada · Acceso liberado</span>
-    <div class="jf-date"><b>16</b><span>diciembre 2026<br>Miércoles · 12:00 h Chile · Online</span></div>
-    <small class="jf-lab">2.ª Jornada Clínica NUTFEM</small>
-    <h3>Nutrición clínica como eje articulador en salud hormonal</h3>
-    <p class="jf-desc">¿Cómo pasar de recomendaciones generales a decisiones clínicas con fundamento? En esta jornada revisamos cómo la nutrición clínica se conecta con los ejes hormonal, metabólico e inflamatorio, para integrarla con criterio en la evaluación y el acompañamiento de cada mujer.</p>
-    <div class="jf-cta"><a class="btn" href="https://jornadas-clinicas-nutfem.subscribepage.io" target="_blank" rel="noopener">Regístrate aquí ↗</a></div>
-   </div>
-   <figure class="jvid" id="jvid">
-    <video src="video/jornada2-marcela.mp4" poster="img/jornada2-poster.webp" preload="none" playsinline aria-label="Marcela Calderón invita a la 2.ª Jornada Clínica NUTFEM"></video>
-    <button type="button" class="jv-play" aria-label="Reproducir video de invitación"><span></span></button>
-    <figcaption>Marcela te invita · 27 s</figcaption>
-   </figure>
-   <div class="jf-r">
-    <small class="jf-lab">Temario</small>
-    <ol class="jtemas jt2" aria-label="Temario"><li><i>1</i><span><b>Tres nutrientes clave en el desarrollo folicular</b><small>Evaluación de nutrientes implicados en la maduración folicular, función ovárica y competencia ovocitaria.</small></span></li><li><i>2</i><span><b>La ovulación requiere suficiencia nutricional</b><small>Disponibilidad energética, ingesta nutricional y su relación con la función del eje hipotálamo-hipófisis-ovario y la ovulación.</small></span></li><li><i>3</i><span><b>Salud menstrual y patrones alimentarios</b><small>Cómo la calidad, variedad, distribución y suficiencia de la alimentación se relacionan con la regularidad menstrual.</small></span></li></ol>
-   </div>
-  </div>
- </div>
-
- <div class="rhead"><h3>Próximos encuentros</h3></div>
- <ol class="route"><li class="rr later">
-  <div class="rdate"><b>Ene</b><span>2027</span></div>
-  <div class="rbody"><small>3.ª Jornada Clínica</small><h4>El ciclo menstrual como signo vital</h4></div>
-  <div class="ract"><span class="st">Próximamente</span></div>
- </li><li class="rr later">
-  <div class="rdate"><b>Feb</b><span>2027</span></div>
-  <div class="rbody"><small>4.ª Jornada Clínica</small><h4>Ciclos irregulares: metabolismo, energía y criterio clínico</h4></div>
-  <div class="ract"><span class="st">Próximamente</span></div>
- </li><li class="rr later">
-  <div class="rdate"><b>Mar</b><span>2027</span></div>
-  <div class="rbody"><small>Masterclass</small><h4>Anamnesis menstrual: integrar la salud menstrual en la práctica clínica</h4></div>
-  <div class="ract"><span class="st">Próximamente</span></div>
- </li></ol>
-</div></section>
-
-
-
-
-
-
-
-<section id="propuesta"><div class="w">
- <div class="prop">
-  <div>
-   <span class="eyebrow">La propuesta NUTFEM</span>
-   <h2>Una academia para pensar la salud hormonal femenina con <span class="kw">criterio clínico</span></h2>
-   <p class="lead" style="margin-top:20px">NUTFEM nace de la consulta. Ciclo, dolor, inflamación, metabolismo y salud mental conviven en cada caso, y la nutrición clínica es el eje que los conecta. Formamos profesionales que interpretan, integran y deciden dentro de su ámbito, y que saben cuándo trabajar con otras disciplinas.</p>
-   <ul class="mirada"><li>Integrativa</li><li>Biopsicosocial</li><li>Perspectiva de género</li><li>No peso-céntrica</li><li>Interdisciplinaria</li></ul>
-  </div>
-  <div class="ill"><img src="img/bordado.webp" alt="Bordado en hilo rojo sobre tela clara que evoca el útero y el ciclo menstrual"></div>
- </div>
- <div class="pillars">
-  <div><span class="picon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M12 4l0 3"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/></svg></span><h4>La fisiología no se lee en la balanza</h4><p>La historia clínica, las señales del cuerpo y los indicadores fisiológicos dicen más que el peso.</p></div>
-  <div><span class="picon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c3.6 4.6 6 7.9 6 11a6 6 0 0 1-12 0c0-3.1 2.4-6.4 6-11z"/><path d="M9.5 15.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><h4>El dolor menstrual no es normal</h4><p>Cada experiencia de dolor pide una lectura clínica libre de sesgos y atenta a las señales de alerta.</p></div>
-  <div><span class="picon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5.5-13.5 14-14 0 8.5-5.5 14-14 14z"/><path d="M5 19l7.5-7.5"/></svg></span><h4>La nutrición conecta la salud hormonal</h4><p>Integra disciplinas para comprender la fisiología, orientar decisiones y derivar a tiempo.</p></div>
+ <div class="pl">
+  <div><small>01</small><h3>Evaluar la salud de la mujer va más allá del peso</h3><p>La historia clínica, las señales del cuerpo y su contexto dicen más que la balanza.</p></div>
+  <div><small>02</small><h3>El dolor menstrual no es normal</h3><p>Cada experiencia de dolor pide una lectura clínica libre de sesgos y atenta a las señales de alerta.</p></div>
+  <div><small>03</small><h3>La nutrición conecta la salud hormonal</h3><p>Integra disciplinas para comprender la fisiología, orientar decisiones y derivar a tiempo.</p></div>
  </div>
 </div></section>
-<section class="dipl" id="diplomado" aria-label="Diplomado NUTFEM"><div class="w">
- <div class="ph" role="img" aria-label="Dos profesionales revisan un modelo anatómico de la pelvis femenina" style="background-image:url(img/diplomado-pelvis.webp);background-position:center 58%"></div>
- <div class="in">
-  <span class="eyebrow">DIPLOMADO NUTFEM 2027</span>
-  <p class="dwho">Dirigido a Profesionales de la Salud</p>
+
+<section class="sp" id="diplomado"><div class="w"><div class="dp">
+ <div class="ph"><img src="img/dip-hero-estudio.webp" alt="" style="object-position:62% center"></div>
+ <div class="tx">
   <h2>Diplomado Clínico en Nutrición Hormonal Femenina Integrativa</h2>
-  <p class="dline"><span>100% online</span><span>6 módulos</span><span>+120 horas académicas</span><span>Clases en vivo y talleres prácticos</span></p>
-  <p class="dplat">Plataforma exclusiva NUTFEM para acceder a clases grabadas y material complementario.</p>
-  <div class="dprice" id="dprice">
-   <span class="dp-t" data-dp="tramo">Preventa · Hasta el 31 de diciembre de 2026</span>
-   <div class="dp-m"><b data-dp="clp">$970.000</b> <span>CLP</span> <span class="dp-u" data-dp="usd">≈ USD 990 (referencial)</span></div>
-   <p class="dp-v"><b data-dp="vence"></b><span data-dp="sig">(Desde el 1 de enero de 2027 cambia a $1.150.000)</span></p>
-   <div class="cd dcd" id="dcd"><div><b data-u="d">–</b><span>días</span></div><div><b data-u="h">–</b><span>horas</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>seg</span></div></div>
-  </div>
-  <div class="row"><a class="btn" href="https://encuadrado.com/s/consulta-marcela-paz-calderon/diplomado-nutfem-2027/" data-reserva data-dp="cta">Reservar mi cupo a precio preventa</a><a class="btn o" href="diplomado.html">Ver programa completo</a></div>
+  <p>Actualización clínica para integrar la salud menstrual en la consulta, con la nutrición como eje modulador de la salud hormonal femenina.</p>
+  <p class="dr">· Dirigido a profesionales de la salud</p>
+  <div class="st"><div><b>6</b><small>Módulos</small></div><div><b>42</b><small>Clases</small></div><div><b>+120</b><small>Horas</small></div><div><b>100 %</b><small>Online</small></div></div>
+  <div class="pr" id="dprice"><s data-dp="old">$1.390.000</s><b data-dp="clp">$970.000</b><small data-dp="t">Preventa hasta el 31 de diciembre de 2026</small></div>
+  <div class="row"><a class="b f" href="/diplomado">Conocer el Diplomado →</a><a class="b" href="/dossier">Revisar dossier</a></div>
  </div>
-</div></section>
-<script>
-(function(){
- var T=[
-  {t:"Preventa · Hasta el 31 de diciembre de 2026",clp:"$970.000",usd:"990",fin:"2026-12-31T23:59:59-03:00",v:"",sig:"(Desde el 1 de enero de 2027 cambia a $1.150.000)",cta:"Reservar mi cupo a precio preventa"},
-  {t:"Precio intermedio · Hasta el 28 de febrero de 2027",clp:"$1.150.000",usd:"1.173",fin:"2027-02-28T23:59:59-03:00",v:"",sig:"(Desde el 1 de marzo de 2027 cambia a $1.390.000)",cta:"Reservar mi cupo"},
-  {t:"Inscripciones abiertas",clp:"$1.390.000",usd:"1.418",fin:null,v:"Inicio: abril 2027",sig:"",cta:"Reservar mi cupo"}
- ];
- var box=document.getElementById("dprice");if(!box)return;
- var q=function(k){return document.querySelector('[data-dp="'+k+'"]')},cd=document.getElementById("dcd");
- function p2(n){return(n<10?"0":"")+n}
- function cur(){var n=Date.now();for(var i=0;i<T.length;i++)if(!T[i].fin||n<=Date.parse(T[i].fin))return T[i];return T[T.length-1]}
- function draw(){
-  var t=cur();q("tramo").textContent=t.t;q("clp").textContent=t.clp;q("usd").textContent="≈ USD "+t.usd+" (referencial)";
-  q("vence").textContent=t.v;q("sig").textContent=t.sig;q("cta").textContent=t.cta;
-  if(!t.fin){cd.style.display="none";return}
-  var s=Math.max(0,Math.floor((Date.parse(t.fin)-Date.now())/1000));
-  cd.querySelector('[data-u="d"]').textContent=Math.floor(s/86400);
-  cd.querySelector('[data-u="h"]').textContent=p2(Math.floor(s%86400/3600));
-  cd.querySelector('[data-u="m"]').textContent=p2(Math.floor(s%3600/60));
-  cd.querySelector('[data-u="s"]').textContent=p2(s%60);
- }
- draw();setInterval(draw,1000);
-})();
-</script>
-
-<section class="alt" id="nosotras"><div class="w">
- <div class="us">
-  <div class="ph" role="img" aria-label="Nut. Marcela Calderón Giroz, fundadora de NUTFEM" style="background-image:url(img/marcela.webp)"></div>
-  <div>
-   <span class="eyebrow">Hola, soy Marcela</span>
-   <blockquote>«Creo en una práctica clínica más humana, cercana y <em class="acc">con perspectiva de género.</em> Una práctica que cuestione los sesgos que hemos normalizado, especialmente la mirada peso-céntrica, y que integre una comprensión más amplia de la salud femenina.»</blockquote>
-   <p class="who">Nut. Marcela Calderón Giroz<span>Nutricionista clínica, diplomada en Psiconutrición y especializada en salud femenina y fertilidad.</span></p>
-   <div class="bio"><p>Soy fundadora y coordinadora académica de NUTFEM. Tengo cerca de 10 años de experiencia clínica y docente acompañando a mujeres y formando a profesionales de la salud.</p><p>Tengo formación de posgrado en Fisiología y Salud Hormonal en la Mujer, Nutrición en Ginecología, Nutrición y Medicina de Género y Salud Menstrual con enfoque de género. Además, me he formado en Acupuntura, con especialización en dolor, ginecología y fertilidad, entre otras áreas.</p></div>
-  </div>
- </div>
-</div></section>
-
-<section class="rest" aria-label="Equipo docente NUTFEM"><div class="w"><div class="rest-in">
- <span class="rest-ey">Equipo docente NUTFEM</span>
- <p class="rest-big">NUTFEM reúne a profesionales de distintas disciplinas de la salud que comparten una <em>mirada clínica integrativa y basada en evidencia.</em></p>
- <p class="rest-sm">Docentes que llevan el conocimiento a la práctica, enseñan desde su experiencia en consulta y promueven nuevas formas de comprender y acompañar la salud hormonal femenina.</p>
 </div></div></section>
 
-<section id="comunidad"><div class="w comm">
- <div class="ph" role="img" aria-label="Mujeres de distintas edades riendo juntas en la playa" style="background-image:url(img/beach.webp)"></div>
- <div>
-  <span class="eyebrow">Comunidad NUTFEM</span>
-  <h2>Una comunidad internacional que crece, conecta y <span class="kw">transforma la práctica clínica</span></h2>
-  <p class="clead">Profesionales de la salud de distintos países han encontrado en NUTFEM un espacio para aprender, compartir experiencias y fortalecer su mirada clínica sobre la salud hormonal femenina.</p>
-  <p class="clead2">Hoy nos une mucho más que una formación: compartimos conocimientos, experiencias clínicas y el compromiso de acompañar a las mujeres desde una mirada integral, interdisciplinaria, con perspectiva de género y basada en evidencia.</p>
-  <div class="countries" aria-label="Países de la comunidad NUTFEM"><span>Chile</span><span>México</span><span>Perú</span><span>Argentina</span><span>Uruguay</span><span>Puerto Rico</span><span>España</span></div>
- </div>
-</div>
-<div class="w"><div class="thead"><span class="eyebrow">Testimonios</span><h3>¿Qué ha cambiado en tu forma de comprender, evaluar o acompañar la salud hormonal femenina desde que comenzaste NUTFEM?</h3></div>
- <div class="tgrid">
-  <article class="tcard"><header><div><b>Alana Marrero González</b><small>Dietista/Nutricionista</small><small class="tloc"><span class="tflag" role="img" aria-label="Bandera de Puerto Rico"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#ED0000"/><rect y="4" width="30" height="4" fill="#fff"/><rect y="12" width="30" height="4" fill="#fff"/><polygon points="0,0 17,10 0,20" fill="#0050F0"/><polygon points="5.70,6.80 6.42,9.01 8.74,9.01 6.86,10.38 7.58,12.59 5.70,11.22 3.82,12.59 4.54,10.38 2.66,9.01 4.98,9.01" fill="#fff"/></svg></span>Gurabo, Puerto Rico</small></div></header>
-   <p class="tkey">«NUTFEM ha transformado la manera en que miro a mis pacientes…»</p><div class="ttext"><p>NUTFEM ha transformado la manera en que miro a mis pacientes y, sobre todo, la manera en que integro la información clínica para comprender lo que está ocurriendo en sus cuerpos. Aunque llevo años dedicándome a la nutrición clínica y acompañando a mujeres con SOP, endometriosis, alteraciones tiroideas y cambios hormonales durante la perimenopausia y menopausia, este diplomado me ha permitido conectar muchas piezas que antes evaluaba de manera más individual.</p></div><button type="button" class="tbtn" aria-expanded="false" hidden>Leer más</button></article>
-  <article class="tcard"><header><div><b>Javiera Castro Gómez</b><small>Nutricionista APS</small><small class="tloc"><span class="tflag" role="img" aria-label="Bandera de Chile"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.80 5.72,4.01 8.04,4.01 6.16,5.38 6.88,7.59 5.00,6.22 3.12,7.59 3.84,5.38 1.96,4.01 4.28,4.01" fill="#fff"/></svg></span>Atacama, Chile</small></div></header>
-   <p class="tkey">«…hoy no concibo abordar la salud de una mujer sin considerar su ciclo menstrual, independientemente del motivo de consulta.»</p><div class="ttext"><p>El ejemplo más concreto es que hoy no concibo abordar la salud de una mujer sin considerar su ciclo menstrual, independientemente del motivo de consulta. Comprendo que este nos entrega información profundamente valiosa sobre su salud y bienestar, por lo que integrarlo en el acompañamiento clínico se vuelve fundamental para comprenderla desde una mirada verdaderamente integral.</p></div><button type="button" class="tbtn" aria-expanded="false" hidden>Leer más</button></article>
-  <article class="tcard"><header><div><b>Pía Macarena Bustos Jofré</b><small>Kinesióloga</small><small class="tloc"><span class="tflag" role="img" aria-label="Bandera de Chile"><svg viewBox="0 0 30 20" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.80 5.72,4.01 8.04,4.01 6.16,5.38 6.88,7.59 5.00,6.22 3.12,7.59 3.84,5.38 1.96,4.01 4.28,4.01" fill="#fff"/></svg></span>Concepción, Chile</small></div></header>
-   <p class="tkey">«…una profesional con mayor confianza en el conocimiento que comparto con las mujeres que acompaño.»</p><div class="ttext"><p>Muchas veces pensé que mi propio abordaje profesional, al no ser convencional, era poco valorado. Pero llegar a un grupo de profesionales que habla un mismo idioma, y poder hacer preguntas con sentido, hizo que en mi práctica diaria sea una profesional con mayor confianza en el conocimiento que comparto con las mujeres que acompaño.</p></div><button type="button" class="tbtn" aria-expanded="false" hidden>Leer más</button></article>
- </div>
- <figure class="tfeat"><blockquote>NUTFEM no cambió mi pasión por la salud de la mujer; <span>la fortaleció.</span> Me ha enseñado a hacer mejores preguntas, a mirar con mayor profundidad y a acompañar con más conocimiento, empatía y seguridad. Hoy tengo aún más presente que cada mujer merece sentirse escuchada, comprendida y atendida desde su individualidad.</blockquote><figcaption><b>Alana Marrero González</b>Dietista/Nutricionista · Gurabo, Puerto Rico</figcaption></figure>
-</div></div></div></section>
+<section class="sp" id="agenda"><div class="w">
+ <div class="sh"><p class="k">Tu primer encuentro con NUTFEM</p><h2 class="h2">Jornadas Clínicas NUTFEM · Acceso liberado</h2><p class="lead">Espacios online de actualización clínica para integrar la salud menstrual en la consulta y profundizar en el rol de la nutrición en la salud hormonal femenina.</p></div>
 
-<section id="charlas" class="alt"><div class="w">
- <div class="chb">
-  <div class="chb-l">
-   <span class="eyebrow">Charlas y actividades formativas</span>
-   <h2>Lleva la salud hormonal femenina <span class="kw">a tu institución</span></h2>
-   <ul class="chb-aud">
-    <li><span class="chb-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><b>Universidades</b><p>Actualización clínica para estudiantes y equipos docentes de carreras de la salud.</p></div></li>
-    <li><span class="chb-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span><div><b>Empresas</b><p>Información clara y sin sesgos sobre salud menstrual y hormonal para cuidar a tus equipos.</p></div></li>
-    <li><span class="chb-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/><path d="M12 9v6M9 12h6"/></svg></span><div><b>Centros de salud</b><p>Criterio clínico compartido para equipos interdisciplinarios que acompañan a mujeres.</p></div></li>
-    <li><span class="chb-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1Z"/><path d="M17 9a4 4 0 0 1 0 6"/><path d="M20 6.5a8 8 0 0 1 0 11"/></svg></span><div><b>Eventos y difusión</b><p>Participación en congresos, jornadas, medios y espacios de divulgación sobre salud femenina.</p></div></li>
-   </ul>
+ <div class="jb">
+  <a class="jb-img" href="https://jornadas-clinicas-nutfem.subscribepage.io" target="_blank" rel="noopener"><img src="img/jornada3-ciclo.webp" width="1800" height="941" alt="3.ª Jornada Clínica NUTFEM, acceso gratuito: El ciclo menstrual como signo vital. Miércoles 20 de enero, 12:00 h Chile, online en vivo." loading="lazy"></a>
+  <div class="jb-bar">
+   <div><p class="jb-k">Próxima jornada · 3.ª Jornada Clínica NUTFEM</p><p class="jb-t">Miércoles 20 de enero · 12:00 h Chile · Online en vivo</p></div>
+   <a class="b f" href="https://jornadas-clinicas-nutfem.subscribepage.io" target="_blank" rel="noopener">Regístrate aquí →</a>
   </div>
-  <div class="chb-r">
-   <p class="chb-k">Una charla a la medida</p>
-   <ul class="chb-list">
-    <li><span class="chb-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><div><b>Temas</b>salud menstrual, dolor e inflamación, nutrición y ciclo, abordaje no peso-céntrico</div></li>
-    <li><span class="chb-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.7 3h10.6A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 14h9"/></svg></span><div><b>Enfoque</b>clínico, integrativo y basado en evidencia</div></li>
-    <li><span class="chb-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="1"/><path d="M8 21h8M12 17v4"/></svg></span><div><b>Modalidad</b>online o presencial</div></li>
-   </ul>
-   <a class="btn" href="https://contactocharlasnutfem.subscribepage.io/" target="_blank" rel="noopener">Conversemos</a>
-   <p class="chb-note">Cuéntanos sobre tu público y te enviamos una propuesta.</p>
-  </div>
+ </div>
+ <div class="jr">
+  <article class="past"><span class="d"><s>DIC</s></span><span class="m">2026 · Realizada</span><p class="tp">Jornada realizada</p><h3><s>2.ª Jornada Clínica<br>Nutrición clínica como eje articulador en salud hormonal</s></h3><span class="done">Finalizada</span></article>
+  <article class="on"><span class="d">ENE</span><span class="m">Miér 20 · 12:00 h</span><p class="tp">Próxima jornada</p><h3>3.ª Jornada Clínica<br>El ciclo menstrual como signo vital</h3><a class="b f" href="https://jornadas-clinicas-nutfem.subscribepage.io" target="_blank" rel="noopener">Regístrate</a></article>
+  <article><span class="d">FEB</span><span class="m">2027 · Online</span><p class="tp">Próximamente</p><h3>4.ª Jornada Clínica<br>Ciclos irregulares: metabolismo, energía y criterio clínico</h3><span class="done">Próximamente</span></article>
+  <article><span class="d">MAR</span><span class="m">2027 · Online</span><p class="tp">Masterclass</p><h3>Anamnesis menstrual: integrar la salud menstrual en la práctica clínica</h3><span class="done">Próximamente</span></article>
+ </div>
+ <p class="nt">Ya se realizaron la 1.ª Jornada, «Nutrición e inflamación en ginecología» (23 de noviembre), y la 2.ª Jornada (16 de diciembre).</p>
+</div></section>
+
+<section class="sp" id="nosotras"><div class="w"><div class="mc">
+ <div class="ph"><img src="img/marcela.webp" alt=""></div>
+ <div class="tx"><p class="k">Hola, soy Marcela</p>
+  <blockquote>«Creo en una práctica clínica más humana, cercana y con perspectiva de género, que cuestione los sesgos que hemos normalizado, especialmente la mirada peso-céntrica.»</blockquote>
+  <p class="n">Nut. Marcela Calderón Giroz<span>Fundadora y coordinadora académica</span></p>
+  <p>Nutricionista clínica especializada en salud femenina, con cerca de 10 años de experiencia clínica y docente. Junto a un equipo interdisciplinario de docentes que enseñan desde su experiencia en consulta.</p>
+ </div>
+</div></div></section>
+
+<section class="sp" id="comunidad"><div class="w">
+ <div class="sh"><p class="k">Comunidad NUTFEM</p><h2 class="h2">Una comunidad sin fronteras</h2></div>
+ <div class="fl"><span>Chile</span><span>México</span><span>Perú</span><span>Argentina</span><span>Uruguay</span><span>Puerto Rico</span><span>España</span></div>
+ <div class="ts">
+  <article><p>«NUTFEM ha transformado la manera en que miro a mis pacientes y en que integro la información clínica para comprender lo que ocurre en sus cuerpos.»</p><b>Alana Marrero González</b><small>Nutricionista · Puerto Rico</small></article>
+  <article><p>«…hoy no concibo abordar la salud de una mujer sin considerar su ciclo menstrual, independientemente del motivo de consulta.»</p><b>Javiera Castro Gómez</b><small>Nutricionista · Chile</small></article>
+  <article><p>«…tener acceso a docentes de referencia en estos temas con información totalmente actualizada e integrativa.»</p><b>Pía Bustos Jofré</b><small>Kinesióloga · Chile</small></article>
  </div>
 </div></section>
 
-
-
-<section id="divulgacion"><div class="w">
- <div class="shead">
-  <div><span class="eyebrow">Blog · Divulgación y noticias</span><h2>Lo que estamos leyendo, investigando y compartiendo</h2></div>
-  <p>Reflexiones clínicas, evidencia y noticias de la academia para profesionales de la salud. También en Instagram <a href="https://instagram.com/nutfem.academia" target="_blank" rel="noopener"><b>@nutfem.academia</b></a>.</p>
+<section class="sp" id="charlas"><div class="w">
+ <div class="sh"><p class="k">Charlas y actividades formativas</p><h2 class="h2">Lleva NUTFEM a tu institución</h2><p class="lead">Charlas a la medida sobre salud menstrual, dolor e inflamación, nutrición y ciclo, y abordaje no peso-céntrico. Online o presencial.</p></div>
+ <div class="ch">
+  <article><img src="img/notes.webp" alt=""><div><h3>Universidades</h3><p>Actualización clínica para estudiantes y equipos docentes.</p></div></article>
+  <article><img src="img/garden.webp" alt=""><div><h3>Empresas</h3><p>Salud menstrual y hormonal, clara y sin sesgos.</p></div></article>
+  <article><img src="img/dip-14cec206.webp" alt="" style="object-position:center 30%"><div><h3>Centros de salud</h3><p>Criterio clínico compartido para equipos interdisciplinarios.</p></div></article>
+  <article><img src="img/study.webp" alt=""><div><h3>Eventos</h3><p>Congresos, jornadas, medios y divulgación.</p></div></article>
  </div>
- <article class="feat">
-  <button class="fl" type="button" data-art="sin-fronteras" aria-label="Leer el artículo: La salud menstrual, sin fronteras ni sesgos: ¿qué cambia cuando aprendemos a mirar de otra manera?">
-   <div class="ph" role="img" aria-label="Estudiantes de NUTFEM sonriendo en una clase en vivo por videollamada" style="background-image:url(img/comunidad-zoom.webp);background-position:center"></div>
-   <div class="ft">
-    <small>Comunidad · 9 min de lectura</small>
-    <h3>La salud menstrual, sin fronteras ni sesgos: ¿qué cambia cuando aprendemos a mirar de otra manera?</h3>
-    <p>A veces, el siguiente paso en nuestra práctica clínica no consiste en encontrar una nueva respuesta, sino en aprender a formular una pregunta diferente.</p>
-    <span class="readm">Leer el artículo →</span>
-   </div>
-  </button>
- </article>
- <div class="posts ups"><article class="post"><button class="pb" type="button" data-art="dolor-menstrual"><div class="ph" role="img" aria-label="Manos sosteniendo una taza de infusión" style="background-image:url(img/tea.webp)"></div><small>Artículo · 9 min de lectura</small><h3>Dolor menstrual: por qué no deberíamos normalizarlo en la consulta</h3><p>El dolor menstrual es frecuente, pero eso no significa que debamos asumirlo como algo inevitable. Antes de pensar en cómo aliviarlo, necesitamos aprender a escucharlo.</p><span class="readm">Leer el artículo →</span></button></article><article class="post"><button class="pb" type="button" data-art="no-peso-centrico"><div class="ph" role="img" aria-label="Profesional pensativa frente a sus apuntes" style="background-image:url(img/notes.webp)"></div><small>Artículo · 10 min de lectura</small><h3>Abordaje no peso-céntrico: ¿qué cambia en la consulta y en cómo acompañamos?</h3><p>¿Cuánto tiempo puede pasar una persona postergando una consulta porque teme ser juzgada en lugar de acompañada? La salud necesita ser comprendida, no inferida a partir de la apariencia.</p><span class="readm">Leer el artículo →</span></button></article><article class="post"><button class="pb" type="button" data-art="jornadas-clinicas"><div class="ph" role="img" aria-label="Profesional estudiando en su notebook" style="background-image:url(img/study.webp)"></div><small>Noticia · 3 min de lectura</small><h3>Llegan las Jornadas Clínicas NUTFEM: de noviembre a marzo</h3><p>Espacios de actualización clínica en salud hormonal femenina, con la nutrición como base. Acceso liberado, previo registro. La 1.ª es el 23 de noviembre, 11:00 h.</p><span class="readm">Leer el artículo →</span></button></article></div>
+ <div class="cc"><a class="b" href="https://contactocharlasnutfem.subscribepage.io/" target="_blank" rel="noopener">Conversemos</a></div>
 </div></section>
 
-<footer id="footer"><div class="w">
- <div class="fsimple">
-  <div><a class="logo" href="#inicio"><img src="img/logo.png" alt="" width="30" height="30"><span>NUTFEM<small>ACADEMIA</small></span></a><p class="ftag"><b>Nutrición femenina</b>Desde la mirada clínica, para profesionales de la salud.</p></div>
-  <ul class="fcontact">
-   <li><a href="https://contacto-nutfem.subscribepage.io/" target="_blank" rel="noopener">Contacto</a></li>
-   <li><a href="mailto:academianutfem@gmail.com">academianutfem@gmail.com</a></li>
-   <li><a href="https://instagram.com/nutfem.academia" target="_blank" rel="noopener">@nutfem.academia</a></li>
-   <li><a href="https://instagram.com/alimentatufertilidad" target="_blank" rel="noopener">@alimentatufertilidad</a></li>
-  </ul>
+<section class="sp" id="blog"><span id="divulgacion"></span><div class="w">
+ <div class="sh"><p class="k">Blog · Divulgación y noticias</p><h2 class="h2">Lo que estamos leyendo</h2></div>
+ <div class="bl">
+  <a href="#sin-fronteras" data-art="sin-fronteras"><div class="ph"><img src="img/beach.webp" alt=""></div><small>Comunidad · 9 min</small><h3>La salud menstrual, sin fronteras ni sesgos</h3><span class="lk">Leer →</span></a>
+  <a href="#dolor-menstrual" data-art="dolor-menstrual"><div class="ph"><img src="img/hierro/pomelo.jpg" alt=""></div><small>Artículo · 9 min</small><h3>Dolor menstrual: por qué no deberíamos normalizarlo en la consulta</h3><span class="lk">Leer →</span></a>
+  <a href="#no-peso-centrico" data-art="no-peso-centrico"><div class="ph"><img src="img/hierro/despensa.jpg" alt=""></div><small>Artículo · 10 min</small><h3>Abordaje no peso-céntrico: ¿qué cambia en la consulta?</h3><span class="lk">Leer →</span></a>
+  <a href="#jornadas-clinicas" data-art="jornadas-clinicas"><div class="ph"><img src="img/hierro/n-envivo.jpg" alt="" style="object-position:30% center"></div><small>Noticia · 3 min</small><h3>Llegan las Jornadas Clínicas NUTFEM: de noviembre a marzo</h3><span class="lk">Leer →</span></a>
  </div>
-</div>
-<div class="fbar"><div class="w"><div class="fine"><span>© 2026 Academia NUTFEM · Todos los derechos reservados · <a href="privacidad.html" target="_blank" rel="noopener">Política de privacidad</a></span><span>El contenido de este sitio es educativo y no reemplaza la consulta con un profesional de la salud.</span></div></div></div></footer>
+</div></section>
+
+<section class="sp"><div class="w" style="text-align:center">
+ <p class="k">Síguenos</p><a class="h2" href="https://www.instagram.com/nutfem.academia/" target="_blank" rel="noopener" style="font-size:1.3rem">@nutfem.academia</a>
+ <div class="ig"><img src="img/garden.webp" alt=""><img src="img/hierro/higo.jpg" alt=""><img src="img/hierro/legumbres.jpg" alt=""><img src="img/hierro/desayuno.jpg" alt=""><img src="img/hero.webp" alt=""><img src="img/tea.webp" alt=""></div>
+</div></section>
+
+<footer id="contacto"><div class="w">
+ <div class="ft">
+  <div><a class="lg" href="#" style="color:var(--ink);margin-bottom:14px"><img src="img/logo.png" alt="">NUTFEM</a><p>Academia de nutrición femenina. Desde la mirada clínica, para profesionales de la salud.</p></div>
+  <div><h4>Formación</h4><a href="/diplomado">Diplomado 2027</a><a href="#agenda">Jornadas clínicas</a><a href="#charlas">Charlas</a></div>
+  <div><h4>Academia</h4><a href="#propuesta">Propuesta</a><a href="#nosotras">Quiénes somos</a><a href="#blog">Blog</a></div>
+  <div><h4>Contacto</h4><a href="https://contacto-nutfem.subscribepage.io/" target="_blank" rel="noopener">Formulario de contacto</a><a href="mailto:academianutfem@gmail.com">academianutfem@gmail.com</a><a href="https://www.instagram.com/nutfem.academia/" target="_blank" rel="noopener">@nutfem.academia</a><a href="/terminos">Términos y condiciones</a><a href="/privacidad">Política de privacidad</a></div>
+ </div>
+ <div class="cp">© 2026 Academia NUTFEM · Todos los derechos reservados · El contenido de este sitio es educativo y no reemplaza la consulta con un profesional de la salud.</div>
+</div></footer>
 
 <div class="rd" id="reader" role="dialog" aria-modal="true" aria-label="Artículo del blog NUTFEM" hidden>
  <div class="rd-bar"><button class="rd-back" type="button" id="rdClose">← Volver a la academia</button></div>
@@ -1360,67 +593,42 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)!important}
  </article>
 </div>
 
-
 <script>
 (function(){
- var INFO={"j1": ["1.ª Jornada NUTFEM 2027", "Nutrición e inflamación en ginecología", "23 de noviembre de 2026 · 11:00 h Chile · Online · Acceso liberado", "Registro", "Confirmar registro"], "j2": ["2.ª Jornada NUTFEM 2027", "Nutrición clínica como eje articulador en salud hormonal", "16 de diciembre de 2026 · 12:00 h Chile · Online · Acceso liberado", "Registro", "Confirmar registro"]};
- var mb=document.getElementById('menuBtn'),ln=document.getElementById('links');
- mb.addEventListener('click',function(){var o=ln.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
- ln.addEventListener('click',function(e){if(e.target.closest('a')){ln.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+ // precio del Diplomado según la fecha
+ var T=[
+  {t:"Preventa hasta el 31 de diciembre de 2026",clp:"$970.000",fin:"2026-12-31T23:59:59-03:00"},
+  {t:"Valor intermedio hasta el 28 de febrero de 2027",clp:"$1.150.000",fin:"2027-02-28T23:59:59-03:00"},
+  {t:"Inscripciones abiertas · Inicio en abril de 2027",clp:"$1.390.000",fin:null}
+ ];
+ var n=Date.now(),t=T[T.length-1];
+ for(var i=0;i<T.length;i++){if(!T[i].fin||n<=Date.parse(T[i].fin)){t=T[i];break}}
+ var q=function(k){return document.querySelector('[data-dp="'+k+'"]')};
+ if(q("clp")){q("clp").textContent=t.clp;q("t").textContent=t.t;q("old").style.display=t.fin?"":"none"}
 
- var target=new Date('2026-12-16T12:00:00-03:00').getTime(),cd=document.getElementById('cd');
- function tick(){var d=Math.max(0,target-Date.now()),s=Math.floor(d/1000),v={d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60};
-  cd.querySelectorAll('b').forEach(function(b){var n=v[b.dataset.u];b.textContent=b.dataset.u==='d'?n:String(n).padStart(2,'0')})}
- var ENDJ1=new Date('2026-12-16T14:30:00-03:00').getTime();
- function after(){var r=document.getElementById('ha2r'),sec=r&&r.closest('section');if(!sec)return;
-  sec.querySelector('.ha2-date').innerHTML='<b>Ene</b><span>2027</span>';
-  sec.querySelector('.eyebrow').textContent='Próxima actividad · Acceso liberado';
-  sec.querySelector('h2').textContent='3.ª Jornada Clínica NUTFEM: El ciclo menstrual como signo vital';
-  sec.querySelector('.ha2-mid p').textContent='Muy pronto anunciaremos la fecha. Síguenos en Instagram @nutfem.academia para enterarte primero.';
-  r.innerHTML='<div class="row"><a class="btn" href="https://instagram.com/nutfem.academia" target="_blank" rel="noopener">Seguir en Instagram ↗</a><a class="hlnk" href="#agenda">Ver próximos encuentros</a></div>'}
- if(Date.now()>ENDJ1){after()}else{tick();var iv=setInterval(function(){tick();if(Date.now()>ENDJ1){clearInterval(iv);after()}},1000)}
+ var h=(location.hash||'').slice(1);
+ if(h==='programa-diplomado'){location.replace('/diplomado');return}
 
- var ring=document.getElementById('ring');if(ring){var tiers=[].slice.call(document.querySelectorAll('.tier'));
- function sel(i){ring.classList.add('has-on');ring.querySelectorAll('[data-t]').forEach(function(p){p.classList.toggle('on',+p.dataset.t===i)});
-  tiers.forEach(function(t){var on=+t.dataset.t===i;t.classList.toggle('on',on);t.querySelector('button').setAttribute('aria-expanded',on)})}
- ring.querySelectorAll('[data-t]').forEach(function(p){p.addEventListener('click',function(){sel(+p.dataset.t)})});
- tiers.forEach(function(t){t.querySelector('button').addEventListener('click',function(){sel(+t.dataset.t)})});
- sel(3);}
-
-
- (function(){var hs=[].slice.call(document.querySelectorAll('.tcard header'));var ks=[].slice.call(document.querySelectorAll('.tcard .tkey'));function eqH(){hs.forEach(function(h){h.style.minHeight=''});ks.forEach(function(k){k.style.minHeight=''});var mk0=Math.max.apply(null,ks.map(function(k){return k.offsetHeight}));ks.forEach(function(k){k.style.minHeight=mk0+'px'});var g=document.querySelector('.tgrid');if(!g||getComputedStyle(g).gridTemplateColumns.split(' ').length<2)return;var m=Math.max.apply(null,hs.map(function(h){return h.offsetHeight}));hs.forEach(function(h){h.style.minHeight=m+'px'});ks.forEach(function(k){k.style.minHeight=''});var mk=Math.max.apply(null,ks.map(function(k){return k.offsetHeight}));ks.forEach(function(k){k.style.minHeight=mk+'px'})}eqH();window.addEventListener('resize',eqH);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(eqH)})();
- document.querySelectorAll('.tcard').forEach(function(c){var x=c.querySelector('.ttext'),b=c.querySelector('.tbtn');x.classList.add('clamp');if(x.scrollHeight>x.clientHeight+4){b.hidden=false;b.addEventListener('click',function(){var o=x.classList.toggle('clamp');b.setAttribute('aria-expanded',!o);b.textContent=o?'Leer más':'Mostrar menos'})}else{x.classList.remove('clamp')}});
- /* Contacto y charlas ahora abren las páginas de MailerLite (enlaces directos) */
-
-
- (function(){var f=document.getElementById('jvid');if(!f)return;var v=f.querySelector('video'),b=f.querySelector('.jv-play');
-  b.addEventListener('click',function(){f.classList.add('on');v.controls=true;v.play()});
-  v.addEventListener('ended',function(){f.classList.remove('on');v.controls=false;v.load()})})();
- // lector de artículos
- var rd=document.getElementById('reader'),rdLast=null;
+ // lector de artículos del blog
+ var rd=document.getElementById('reader'),rdLast=null;if(!rd)return;
  function openArt(id,push){var a=document.getElementById('art-'+id);if(!a)return;rdLast=document.activeElement;
   rd.querySelectorAll('.rd-art').forEach(function(x){x.hidden=x!==a});rd.hidden=false;rd.scrollTop=0;document.body.style.overflow='hidden';
   try{if(push!==false)history.replaceState(null,'','#'+id)}catch(e){}
   setTimeout(function(){document.getElementById('rdClose').focus()},30)}
  function closeArt(){rd.hidden=true;document.body.style.overflow='';try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}if(rdLast)rdLast.focus()}
- document.querySelectorAll('[data-art]').forEach(function(b){b.addEventListener('click',function(){openArt(b.dataset.art)})});
+ document.querySelectorAll('[data-art]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();openArt(b.dataset.art)})});
  document.getElementById('rdClose').addEventListener('click',closeArt);
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!rd.hidden)closeArt()});
- rd.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){var t=b.dataset.goto;closeArt();setTimeout(function(){var el=document.getElementById(t);if(el)el.scrollIntoView({behavior:'smooth'})},50)})});
- function artUrl(el){var a=el.closest('.rd-art');return location.href.split(String.fromCharCode(35))[0]+String.fromCharCode(35)+(a?a.dataset.id:'')}
+ rd.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){var g=b.dataset.goto;closeArt();setTimeout(function(){var el=document.getElementById(g);if(el)el.scrollIntoView({behavior:'smooth'})},50)})});
+ function artUrl(el){var a=el.closest('.rd-art');return location.href.split('#')[0]+'#'+(a?a.dataset.id:'')}
  rd.querySelectorAll('.rd-like').forEach(function(b){var id='nf-like-'+b.closest('.rd-art').dataset.id,on=false;try{on=localStorage.getItem(id)==='1'}catch(e){}
   function paint(){b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'Te gustó':'Me gusta'}paint();
   b.addEventListener('click',function(){on=!on;try{localStorage.setItem(id,on?'1':'0')}catch(e){}paint()})});
  rd.querySelectorAll('.rd-sh').forEach(function(b){var lab=b.querySelector('span');b.addEventListener('click',function(){var u=artUrl(b),ti=b.closest('.rd-art').querySelector('.rd-title').textContent;
   if(navigator.share){navigator.share({title:ti,text:ti+' · Academia NUTFEM',url:u}).catch(function(){});return}
   try{navigator.clipboard.writeText(u).then(function(){lab.textContent='Enlace copiado';setTimeout(function(){lab.textContent='Compartir'},1800)},function(){lab.textContent=u})}catch(e){lab.textContent=u}})});
- var h=(location.hash||'').slice(1);if(h&&document.getElementById('art-'+h))openArt(h,false);
-
+ if(h&&document.getElementById('art-'+h))openArt(h,false);
 })();
 </script>
-<script>if((location.hash||'').slice(1)==='programa-diplomado')location.replace('diplomado.html');</script>
-<script>(function(){var h=document.querySelector('.ha h1.lk');if(!h)return;var a=h.querySelector('.lk1'),b=h.querySelector('.lk2');
-function fit(){b.style.letterSpacing='0px';b.style.marginRight='0px';var w1=a.getBoundingClientRect().width,w2=b.getBoundingClientRect().width,n=b.textContent.length-1;if(n<1)return;var ls=Math.max(0,(w1-w2)/n);b.style.letterSpacing=ls+'px';b.style.marginRight=(-ls)+'px';}
-fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);})();</script>
 </body>
 </html>
